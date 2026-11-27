@@ -1,7 +1,9 @@
 long-but-shallow-agentsynth-audit
 Copyright 2026 Athira Gopal, Niharika Singh, Aswanth Krishnan
 
-This repository contains excerpts of task text from AgentSynth
-(https://github.com/sunblaze-ucb/AgentSynth), licensed under the Apache License 2.0.
-Those excerpts appear in data/blinded_sample_*.csv, data/human-annotated/*.csv
-and results/audit_per_rung.csv. The AgentSynth release itself is not redistributed.
+This repository contains material derived from AgentSynth
+(https://github.com/sunblaze-ucb/AgentSynth), licensed under the Apache License 2.0:
+task text and labels in analysis/data/, analysis/pack/, analysis/release/,
+audit/data/ and audit/results/audit_per_rung.csv. No trajectory screenshots are
+included, and the AgentSynth release itself is not
+redistributed.

@@ -1,0 +1,1752 @@
+[
+ {
+  "family_id": 578,
+  "level": 6,
+  "zip": "600.zip",
+  "worst_severity": "total",
+  "n_contaminated": 2,
+  "history_rewritten": [
+   "Search for a review of Furtw\u00e4ngler's 1954 Beethoven Ninth Symphony performance on Google.",
+   "Find and listen to a recording of Furtw\u00e4ngler's 1954 Beethoven Ninth Symphony performance on YouTube.",
+   "Scroll through the YouTube comments on the Furtw\u00e4ngler 1954 Beethoven Ninth Symphony video and read at least three different listener opinions about the performance.",
+   "Research reviews and community opinions on the best recordings of Beethoven's Ninth Symphony, including Wilhelm Furtw\u00e4ngler's 1954 performance, by searching Google for reviews and exploring relevant Reddit threads.",
+   "Find and listen to a sample of Herbert von Karajan's 1962 recording of Beethoven's Ninth Symphony on YouTube for comparison with Furtw\u00e4ngler's 1954 performance.",
+   "Watch Beethoven's 9th Symphony (Herbert Von Karajan, 1962) and Mozart's Symphony No. 25 in G minor, K. 183 on YouTube using Google Chrome."
+  ],
+  "history_original": [
+   "Search for a review of Furtw\u00e4ngler's 1954 Beethoven Ninth Symphony performance on Google.",
+   "Find and listen to a recording of Furtw\u00e4ngler's 1954 Beethoven Ninth Symphony performance on YouTube.",
+   "Scroll through the YouTube comments on the Furtw\u00e4ngler 1954 Beethoven Ninth Symphony video and read at least three different listener opinions about the performance.",
+   "Search for a review comparing Furtw\u00e4ngler's 1954 Beethoven Ninth Symphony performance to Karajan's 1962 Beethoven Ninth Symphony.",
+   "Find and listen to a sample of Herbert von Karajan's 1962 recording of Beethoven's Ninth Symphony on YouTube for comparison with Furtw\u00e4ngler's 1954 performance.",
+   "Find and compare the duration of the first movement in Furtw\u00e4ngler's 1954 and Karajan's 1962 Beethoven Ninth Symphony recordings on YouTube."
+  ],
+  "released_instruction": "Research and compare major classical recordings by: 1) Searching for and reading reviews and listener opinions about Wilhelm Furtw\u00e4ngler's 1954 Beethoven Ninth Symphony performance using Google and YouTube (including at least three YouTube comments), 2) Researching community opinions on the best recordings of Beethoven's Ninth Symphony, including Furtw\u00e4ngler's 1954 version, by looking up reviews on Google and Reddit threads, 3) Finding and listening to Herbert von Karajan's 1962 recording of Beethoven's Ninth Symphony on YouTube to compare with Furtw\u00e4ngler's, and 4) Listening to Mozart's Symphony No. 25 in G minor, K. 183 on YouTube for additional context\u2014all steps to be performed using Google Chrome.",
+  "repeat": 0
+ },
+ {
+  "family_id": 129,
+  "level": 6,
+  "zip": "200.zip",
+  "worst_severity": "total",
+  "n_contaminated": 2,
+  "history_rewritten": [
+   "Search for the latest news about Markus S\u00f6der (a politician born in Nuremberg) using Google Chrome.",
+   "Search for the Wikipedia page of Markus S\u00f6der and display it in the web browser.",
+   "Search for all occurrences of the word 'Nuremberg' in the Wikipedia article for Markus S\u00f6der using the browser's Find feature.",
+   "Search for a list of notable politicians born in Nuremberg using Google Chrome.",
+   "Open the Wikipedia article for Renate Blank (a politician listed on the current page) in a new tab to learn more about her.",
+   "Open the Wikipedia article for Sebastian Brehm (another politician listed on the current page) in a new browser tab to learn more about him."
+  ],
+  "history_original": [
+   "Search for the latest news about Markus S\u00f6der (a politician born in Nuremberg) using Google Chrome.",
+   "Open Markus S\u00f6der's Wikipedia page to read his biography and political career.",
+   "Search for notable political initiatives or projects Markus S\u00f6der has supported in Nuremberg using Google Chrome.",
+   "Search for a list of notable politicians born in Nuremberg using Google Chrome.",
+   "Open the Wikipedia article for Renate Blank (a politician listed on the current page) in a new tab to learn more about her.",
+   "Open the Wikipedia article for Sebastian Brehm (another politician listed on the current page) in a new browser tab to learn more about him."
+  ],
+  "released_instruction": "Research Markus S\u00f6der and other notable politicians born in Nuremberg by: (1) searching for the latest news about Markus S\u00f6der using Google Chrome, (2) finding and displaying Markus S\u00f6der's Wikipedia page, (3) searching for all occurrences of the word 'Nuremberg' within his Wikipedia article using the browser's Find feature, (4) searching for and viewing the Wikipedia list of notable politicians born in Nuremberg, and (5) opening the Wikipedia articles for Renate Blank and Sebastian Brehm (two politicians listed on the category page) in new browser tabs for further reading.",
+  "repeat": 0
+ },
+ {
+  "family_id": 980,
+  "level": 6,
+  "zip": "1000.zip",
+  "worst_severity": "total",
+  "n_contaminated": 5,
+  "history_rewritten": [
+   "Search for an episode guide for 'Star Trek: The Original Series' using Google Chrome.",
+   "Search for and browse the IMDb trivia page for the Star Trek: The Original Series episode 'The City on the Edge of Forever' to find trivia and behind-the-scenes facts.",
+   "Browse IMDb to view information, trivia, cast list, and related editorial content for the Star Trek episode 'The City on the Edge of Forever,' including the profile of actor Leonard Nimoy.",
+   "Open the IMDb list of the Top 15 'Star Trek' episodes, and view the details of the episode 'The City on the Edge of Forever' by clicking its image to display its full information (including plot, air date, rating, and cast) in the media viewer.",
+   "Search for and view quotes from the 'Star Trek' episode 'The City on the Edge of Forever' on IMDb.",
+   "View user reviews and ratings for the 'Star Trek' episode 'The City on the Edge of Forever' on IMDb."
+  ],
+  "history_original": [
+   "Search for an episode guide for 'Star Trek: The Original Series' using Google Chrome.",
+   "Search for trivia and behind-the-scenes facts about the 'The City on the Edge of Forever' episode of Star Trek: The Original Series using Google Chrome.",
+   "Browse user reviews for the 'Star Trek: The Original Series' episode 'The City on the Edge of Forever' on IMDb to see what other fans have said about it.",
+   "View the 'Top 15 \"Star Trek\" Episodes as Ranked by IMDb Users' editorial list to discover more highly rated episodes from the series.",
+   "Search for a list of memorable quotes from the 'Star Trek: The Original Series' episode 'The City on the Edge of Forever' using Google Chrome, and view at least three quotes.",
+   "View the IMDb user ratings breakdown (star distribution) for 'The City on the Edge of Forever' episode to see how fans rate it."
+  ],
+  "released_instruction": "Gather comprehensive information about the 'Star Trek: The Original Series' episode 'The City on the Edge of Forever' by using Google Chrome to search for and review its episode guide, trivia, plot, air date, IMDb rating (currently 9.2/10 from 7,100 votes), cast list including Leonard Nimoy, quotes, user reviews, and its inclusion in the IMDb Top 15 'Star Trek' episodes list, with all details sourced from IMDb.",
+  "repeat": 0
+ },
+ {
+  "family_id": 118,
+  "level": 6,
+  "zip": "200.zip",
+  "worst_severity": "total",
+  "n_contaminated": 2,
+  "history_rewritten": [
+   "Create a new LibreOffice Writer document titled 'Gratitude Journaling Worksheet' and add the instruction: 'Take a few moments each day to reflect and write down things you are grateful for.'",
+   "Create a 'Gratitude Journaling Worksheet' in LibreOffice Writer by entering a title, an instructional sentence, and inserting a 2-column, 7-row table below the instruction for users to record their entries.",
+   "Add headers 'Date' and 'Things I Am Grateful For' to the first row of the table to guide users on how to fill in their gratitude entries.",
+   "Add an encouraging closing statement below the table, such as: 'Remember, even on challenging days, there is always something to be grateful for.'",
+   "Export the Gratitude Journaling Worksheet as a PDF file named 'Gratitude_Journaling_Worksheet.pdf' so it can be shared or printed for clients.",
+   "Open the exported 'Gratitude_Journaling_Worksheet.pdf' file to review its layout and content for correctness before sharing or printing."
+  ],
+  "history_original": [
+   "Create a gratitude journaling worksheet for clients using LibreOffice Writer.",
+   "Add a table with seven rows (one for each day of the week) and two columns labeled 'Date' and 'What I am Grateful For' below the instruction in the 'Gratitude Journaling Worksheet' document.",
+   "Add headers 'Date' and 'Things I Am Grateful For' to the first row of the table to guide users on how to fill in their gratitude entries.",
+   "Add an encouraging closing statement below the table, such as: 'Remember, even on challenging days, there is always something to be grateful for.'",
+   "Export the Gratitude Journaling Worksheet as a PDF file named 'Gratitude_Journaling_Worksheet.pdf' so it can be shared or printed for clients.",
+   "Open the exported 'Gratitude_Journaling_Worksheet.pdf' file to review its layout and content for correctness before sharing or printing."
+  ],
+  "released_instruction": "Create a printable 'Gratitude Journaling Worksheet' in LibreOffice Writer by entering the title 'Gratitude Journaling Worksheet,' the instruction 'Take a few moments each day to reflect and write down things you are grateful for.', then inserting a 2-column, 7-row table below the instruction. In the first row of the table, add the headers 'Date' and 'Things I Am Grateful For.' Below the table, add the closing statement 'Remember, even on challenging days, there is always something to be grateful for.' Export the document as a PDF named 'Gratitude_Journaling_Worksheet.pdf' and open the exported PDF to review its layout and content for correctness before sharing or printing.",
+  "repeat": 0
+ },
+ {
+  "family_id": 683,
+  "level": 6,
+  "zip": "700.zip",
+  "worst_severity": "total",
+  "n_contaminated": 6,
+  "history_rewritten": [
+   "Open Google Chrome, navigate to Google Translate, and enter the phrase 'How are you today?' for translation from English to English.",
+   "Open Google Translate in a web browser and set the target language to Icelandic.",
+   "Translate a given Icelandic text into Serbian using Google Translate.",
+   "Translate the text \"Hvernig hefur '\\u0\\0 '\\a\\ur\\t'\\a0 '\\u anda g&s'\" from Icelandic (detected) to Serbian using Google Translate.",
+   "Translate the text 'Hvernig hefur \\u0406u \\u0430a \\u0456itualringtag?' from Icelandic (detected) to Serbian using Google Translate.",
+   "Translate the Icelandic question 'Hvernig hefur ... fog?' into Serbian using Google Translate."
+  ],
+  "history_original": [
+   "Translate the sentence 'How are you today?' from English to Serbian using an online translation tool.",
+   "Translate the phrase 'How are you today?' from English to Serbian using Google Translate in Chrome.",
+   "Translate the phrase 'Hvernig hefur \u00fe\u00fa \u00fea\u00f0 \u00ed dag?' from Icelandic to Serbian using Google Translate.",
+   "Play the audio of the Serbian translation generated by Google Translate to verify how it is pronounced.",
+   "Copy the Serbian translation from Google Translate and paste it into a new document in LibreOffice Writer for record-keeping.",
+   "Copy the Serbian translation from Google Translate and paste it into the currently open LibreOffice Writer document."
+  ],
+  "released_instruction": "Open Google Chrome, navigate to Google Translate, set the source language to 'Detect language' (with Icelandic text input), set the target language to Serbian, and prepare to translate various Icelandic phrases\u2014including 'Hvernig hefur '\\u0\\0 '\\a\\ur\\t'\\a0 '\\u anda g&s'' and 'Hvernig hefur \\u0406u \\u0430a \\u0456itualringtag?'\u2014into Serbian using Google Translate.",
+  "repeat": 0
+ },
+ {
+  "family_id": 608,
+  "level": 6,
+  "zip": "700.zip",
+  "worst_severity": "total",
+  "n_contaminated": 4,
+  "history_rewritten": [
+   "Search Google for recent articles published in 2024 about indigenous representation in Canadian cinema.",
+   "Copy the title and URL of the article 'Indigenous Filmmaking in Canada - Indigenous Film & Media ...' from a Google search about 'indigenous representation in Canadian cinema articles 2024' into a text document.",
+   "Add a 2-3 sentence summary of the main points from the article 'Indigenous Filmmaking in Canada - Indigenous Film & Media ...' to the open text document beneath the title and URL.",
+   "Research and summarize information about Indigenous filmmaking in Canada from the Sheridan College LibGuides and Google Search, and compile the summary along with the source link into a text document.",
+   "Write a summary note about an article on Indigenous filmmaking in Canada, including the article's URL and the main points covered in the article in a text editor.",
+   "Search for and view academic articles and YouTube videos about Indigenous filmmaking in Canada and take summary notes in a text document."
+  ],
+  "history_original": [
+   "Search Google for recent articles published in 2024 about indigenous representation in Canadian cinema.",
+   "Create a text file listing the titles and URLs of the top three 2024 articles about indigenous representation in Canadian cinema from the search results.",
+   "Add a 2-3 sentence summary of the main points from the article 'Indigenous Filmmaking in Canada - Indigenous Film & Media ...' to the open text document beneath the title and URL.",
+   "Add a direct quote from the article 'Indigenous Filmmaking in Canada - Indigenous Film & Media ...' that illustrates a key argument about decolonization in Canadian media, and insert it beneath your summary in the text document. Use quotation marks and cite the source.",
+   "Add the title, URL, and a 2-3 sentence summary of the article 'From stereotypes to sovereignty: How Indigenous media ...' (April 25, 2024, Don't Call Me Resilient) from the current Google results into the text document.",
+   "Click the 'Influential filmmakers react to state of Indigenous film in Canada' link, read the section or article, and add a 2-3 sentence summary along with its URL to the open text document."
+  ],
+  "released_instruction": "Compile a research summary document on Indigenous filmmaking and representation in Canadian cinema by: (1) searching for and selecting at least one recent (2024) article, one academic source (such as from Sheridan College LibGuides), and one relevant YouTube video; (2) for each source, copying the title and URL, and writing a 2-3 sentence summary of its main points; and (3) organizing all this information into a single text document with clear separation and attribution for each source.",
+  "repeat": 0
+ },
+ {
+  "family_id": 718,
+  "level": 6,
+  "zip": "800.zip",
+  "worst_severity": "total",
+  "n_contaminated": 3,
+  "history_rewritten": [
+   "Search for the most influential Colombian actors in the history of Colombian cinema using Google.",
+   "Search for the most influential Colombian actors in history, identify Gustavo Angarita as a prominent figure, then find and view information about his most notable films, particularly by navigating to his IMDb page.",
+   "Watch a trailer or a scene from one of Gustavo Angarita's most notable films via a video link on his IMDb page.",
+   "Search for the keyword 'Estrategia' on the IMDb page for Gustavo Angarita using the browser's Find (Ctrl+F) function.",
+   "View and scroll through the IMDb profile page of Gustavo Angarita to review the information and media available on the page.",
+   "Search on Google for a summary and character analysis of Gustavo Angarita's role in 'Estrategia del Caracol' and review one reputable result."
+  ],
+  "history_original": [
+   "Search for the most influential Colombian actors in the history of Colombian cinema using Google.",
+   "Search for the most notable films of Gustavo Angarita, one of the influential Colombian actors you just discovered.",
+   "Watch a trailer or a scene from one of Gustavo Angarita's most notable films via a video link on his IMDb page.",
+   "Find and read a brief synopsis or review of one of Gustavo Angarita's most notable films listed on his IMDb page (e.g., 'La Estrategia del Caracol').",
+   "On IMDb, locate and open the full filmography of Gustavo Angarita, find the movie 'La Estrategia del Caracol' (if listed), and read its plot summary.",
+   "Search on Google for a summary and character analysis of Gustavo Angarita's role in 'Estrategia del Caracol' and review one reputable result."
+  ],
+  "released_instruction": "Research the career of influential Colombian actor Gustavo Angarita by identifying his most notable films using Google and IMDb, watch a trailer or scene from one of his key works, and then conduct a detailed analysis of his character Guzm\u00e1n in 'Estrategia del Caracol' by searching for and reviewing a summary and character analysis of this role online.",
+  "repeat": 0
+ },
+ {
+  "family_id": 819,
+  "level": 6,
+  "zip": "900.zip",
+  "worst_severity": "total",
+  "n_contaminated": 3,
+  "history_rewritten": [
+   "Search for a funny meme about 'school friends getting into trouble' using Google Images.",
+   "Download a meme image from Google Images about 'school friends getting into trouble' and save it to your 'Downloads' folder with the filename 'trouble_meme.png'.",
+   "Open the 'trouble_meme.png' image from the 'Downloads' folder to view the meme you just saved.",
+   "Set 'trouble_meme.png' as the desktop wallpaper to keep the school friends trouble meme as a fun background.",
+   "Open the file 'trouble_meme.png' from the Home directory in the GNU Image Manipulation Program (GIMP) for editing.",
+   "Open a screenshot image file in GIMP for editing."
+  ],
+  "history_original": [
+   "Search for a funny meme about 'school friends getting into trouble' using Google Images.",
+   "Download the first meme image about 'school friends getting into trouble' from the Google Images search results and save it to the Home directory as 'trouble_meme.png'.",
+   "Open the 'trouble_meme.png' image from the 'Downloads' folder to view the meme you just saved.",
+   "Set 'trouble_meme.png' as the desktop wallpaper to keep the school friends trouble meme as a fun background.",
+   "Add the caption 'Good times with Fabi\u00e1n!' to the bottom of the 'trouble_meme.png' image using an image editor.",
+   "Add a funny caption to 'trouble_meme.png' in GIMP that says 'Remember that time in Mrs. Diaz's class, Fabi\u00e1n? Classic troublemakers!' at the top of the image."
+  ],
+  "released_instruction": "Search for a funny meme about 'school friends getting into trouble' on Google Images, download the meme and save it as 'trouble_meme.png' in your Downloads folder, view the meme, set it as your desktop wallpaper, then open both 'trouble_meme.png' from your Home directory and a screenshot image in GIMP for editing.",
+  "repeat": 0
+ },
+ {
+  "family_id": 880,
+  "level": 6,
+  "zip": "900.zip",
+  "worst_severity": "total",
+  "n_contaminated": 2,
+  "history_rewritten": [
+   "Create a document in LibreOffice Writer titled 'Best Practices for COVID-19 Management' and add a section about enforcing mask mandates, including communication strategies and compliance guidance.",
+   "Add a section in the document titled 'Vaccination Campaigns' detailing effective methods for increasing vaccination rates, including strategies to counteract misinformation and reach vulnerable populations.",
+   "Add a section to the document titled 'Testing and Contact Tracing' outlining practical strategies for implementing widespread COVID-19 testing and efficient contact tracing, including recommended protocols and community engagement tips.",
+   "Add a section to the document titled 'Quarantine and Isolation Protocols' that outlines recommended guidelines for quarantining exposed individuals and isolating confirmed cases, with details about duration, support services, and logistics.",
+   "Add a section to the document titled 'Public Communication and Education' detailing strategies for crafting effective, multilingual health messages to inform the public about COVID-19 measures and counter misinformation.",
+   "Add and correctly format an 'Executive Summary' heading above the main title in a document, ensuring both headings use appropriate heading styles."
+  ],
+  "history_original": [
+   "Open LibreOffice Writer to create a new document summarizing best practices for COVID-19 management (e.g., mask mandates, vaccination drives, testing protocols).",
+   "Add a section in the document titled 'Vaccination Campaigns' detailing effective methods for increasing vaccination rates, including strategies to counteract misinformation and reach vulnerable populations.",
+   "Add a section to the document titled 'Testing and Contact Tracing' outlining practical strategies for implementing widespread COVID-19 testing and efficient contact tracing, including recommended protocols and community engagement tips.",
+   "Add a section to the document titled 'Quarantine and Isolation Protocols' that outlines recommended guidelines for quarantining exposed individuals and isolating confirmed cases, with details about duration, support services, and logistics.",
+   "Add a section to the document titled 'Public Communication and Education' detailing strategies for crafting effective, multilingual health messages to inform the public about COVID-19 measures and counter misinformation.",
+   "Add an 'Executive Summary' section at the beginning of the document that briefly highlights the key strategies from each major section (mask mandates, vaccination campaigns, testing and contact tracing, quarantine/isolation protocols, public communication)."
+  ],
+  "released_instruction": "Create a LibreOffice Writer document titled 'Best Practices for COVID-19 Management' that includes: an 'Executive Summary' heading formatted above the main title using appropriate heading styles; and main sections covering (1) enforcing mask mandates with communication and compliance strategies, (2) effective vaccination campaigns with methods to counter misinformation and reach vulnerable populations, (3) strategies for widespread COVID-19 testing and efficient contact tracing, (4) quarantine and isolation protocols detailing guidelines, duration, support, and logistics, and (5) public communication and education strategies, including multilingual messaging and misinformation countermeasures. Ensure all sections are clearly titled and appropriately formatted.",
+  "repeat": 0
+ },
+ {
+  "family_id": 548,
+  "level": 6,
+  "zip": "600.zip",
+  "worst_severity": "total",
+  "n_contaminated": 3,
+  "history_rewritten": [
+   "Search for the winners of the 2023 International Booker Prize using Chrome.",
+   "Search for the 2023 International Booker Prize winning book ('Time Shelter' by Georgi Gospodinov), and find and view its synopsis on The Booker Prizes website.",
+   "Search for and view a major critical review of 'Time Shelter' by Georgi Gospodinov, for example from The Guardian, using Chrome.",
+   "Scroll through a Guardian website review article ('Time Shelter by Georgi Gospodinov') from the top to the bottom and back.",
+   "Review the reading guide for 'Time Shelter' by Georgi Gospodinov on the Booker Prizes website, including information available in the site's footer such as terms, policies, and contact details.",
+   "Click on the 'Contact us' link in the footer of the Booker Prizes website to view the contact details for the Booker Prize Foundation."
+  ],
+  "history_original": [
+   "Search for the winners of the 2023 International Booker Prize using Chrome.",
+   "Find and read a brief synopsis or review of 'Time Shelter' by Georgi Gospodinov using Chrome.",
+   "Search for and view a major critical review of 'Time Shelter' by Georgi Gospodinov, for example from The Guardian, using Chrome.",
+   "Search for and identify the English-language publisher of 'Time Shelter' by Georgi Gospodinov using Chrome.",
+   "Check who translated 'Time Shelter' by Georgi Gospodinov into English and identify the English-language publisher.",
+   "Click on the 'Contact us' link in the footer of the Booker Prizes website to view the contact details for the Booker Prize Foundation."
+  ],
+  "released_instruction": "Research the 2023 International Booker Prize, focusing on the winning book 'Time Shelter' by Georgi Gospodinov: use Chrome to (1) find out the winners of the 2023 prize; (2) locate and read the synopsis of 'Time Shelter' on the Booker Prizes website; (3) search for and carefully review a major critical review of the book, such as one from The Guardian, scrolling through it fully; (4) examine the reading guide for 'Time Shelter' and review the footer of the Booker Prizes website for policies and contact info; and (5) click and open the 'Contact us' link in the footer to view the Booker Prize Foundation\u2019s contact details.",
+  "repeat": 0
+ },
+ {
+  "family_id": 357,
+  "level": 6,
+  "zip": "400.zip",
+  "worst_severity": "total",
+  "n_contaminated": 3,
+  "history_rewritten": [
+   "Search for the lyrics of 'Flowers' by Miley Cyrus on Google Chrome.",
+   "Search for a list of popular songs about self-empowerment for further inspiration.",
+   "Search for popular self-empowerment songs and obtain information and lyrics for 'Roar' by Katy Perry using Google.",
+   "Search for the lyrics of 'Roar' by Katy Perry online and initiate the insertion of a 2x2 table in a LibreOffice Writer document.",
+   "Create headers in the newly inserted 2x2 table in LibreOffice Writer, labeling the first row with the song names 'Flowers' and 'Roar', and the first column with 'Theme' and 'Key Lyrics'.",
+   "Create a comparison table in LibreOffice Writer listing the themes of the songs 'Flowers' and 'Roar.'"
+  ],
+  "history_original": [
+   "Search for the lyrics of 'Flowers' by Miley Cyrus on Google Chrome.",
+   "Search for a list of popular songs about self-empowerment for further inspiration.",
+   "Search for the lyrics of 'Roar' by Katy Perry in Google Chrome to analyze its empowering message for inspiration.",
+   "Open a text editor (e.g., Gedit) and copy the lyrics of 'Flowers' by Miley Cyrus and 'Roar' by Katy Perry side by side for thematic comparison.",
+   "Create headers in the newly inserted 2x2 table in LibreOffice Writer, labeling the first row with the song names 'Flowers' and 'Roar', and the first column with 'Theme' and 'Key Lyrics'.",
+   "Fill in the 'Theme' row of the table with brief descriptions of the main themes of 'Flowers' by Miley Cyrus and 'Roar' by Katy Perry in LibreOffice Writer. For example, for 'Flowers' enter 'Self-love and independence after heartbreak' and for 'Roar' enter 'Empowerment and finding your voice'."
+  ],
+  "released_instruction": "Using Google Chrome, search for and collect information and lyrics for 'Flowers' by Miley Cyrus and 'Roar' by Katy Perry, then create a 2x2 comparison table in LibreOffice Writer. Label the first row with the song titles 'Flowers' and 'Roar', and the first column with 'Theme' and 'Key Lyrics'. Fill in the corresponding cells with each song's main theme and key lyrics.",
+  "repeat": 0
+ },
+ {
+  "family_id": 20,
+  "level": 6,
+  "zip": "100.zip",
+  "worst_severity": "total",
+  "n_contaminated": 1,
+  "history_rewritten": [
+   "Search for the latest news about Keremcem and copy the title of the most recent news article you find.",
+   "Search for and view the latest news and online fan communities related to Keremcem using Google and Chrome browser.",
+   "Post the news article title 'Fans who want to see Keremcem in TV series will be very upset by this news!' as a new comment or forum post in the Keremcem fan community forum you previously visited.",
+   "Reply to your forum post about the news article with a question asking other fans what they think about Keremcem not returning to TV series.",
+   "Create a poll in the Keremcem fan forum asking members whether they want Keremcem to return to TV series, with options such as 'Yes, absolutely!', 'No, I support his other projects', and 'I'm not sure'.",
+   "Check the results of the poll you created about Keremcem returning to TV series and post a summary comment in the same thread, stating which option is currently leading and encouraging fans to continue voting."
+  ],
+  "history_original": [
+   "Search for the latest news about Keremcem and copy the title of the most recent news article you find.",
+   "Create a new post on a Keremcem fan forum sharing the latest news article title you just copied.",
+   "Post the news article title 'Fans who want to see Keremcem in TV series will be very upset by this news!' as a new comment or forum post in the Keremcem fan community forum you previously visited.",
+   "Reply to your forum post about the news article with a question asking other fans what they think about Keremcem not returning to TV series.",
+   "Create a poll in the Keremcem fan forum asking members whether they want Keremcem to return to TV series, with options such as 'Yes, absolutely!', 'No, I support his other projects', and 'I'm not sure'.",
+   "Check the results of the poll you created about Keremcem returning to TV series and post a summary comment in the same thread, stating which option is currently leading and encouraging fans to continue voting."
+  ],
+  "released_instruction": "Search for the latest news about Keremcem on Google using Chrome, copy the title of the most recent news article you find ('Fans who want to see Keremcem in TV series will be very upset by this news!'), and post this title as a new forum post or comment in an online Keremcem fan community you visit. Next, reply to your post with a question asking other fans what they think about Keremcem not returning to TV series. Then, create a poll in the same forum asking members whether they want Keremcem to return to TV series, with options: 'Yes, absolutely!', 'No, I support his other projects', and 'I'm not sure'. Finally, check the poll results and post a summary comment in the thread, stating which option is currently leading and encouraging fans to continue voting.",
+  "repeat": 0
+ },
+ {
+  "family_id": 120,
+  "level": 6,
+  "zip": "200.zip",
+  "worst_severity": "total",
+  "n_contaminated": 5,
+  "history_rewritten": [
+   "Search for and open an article listing the best AR simulation platforms for employee training in 2024, specifically the 'Top Content Providers For Immersive Learning (2024 Update)' on the eLearning Industry website.",
+   "Search for and access the 'Top Content Providers For Immersive Learning (2024 Update)' page on eLearning Industry using Google.",
+   "View and scroll through the article 'Top Content Providers For Immersive Learning (2024 Update)' on elearningindustry.com.",
+   "View and scroll through the article 'Top Content Providers For Immersive Learning (2024 Update)' on the eLearning Industry website.",
+   "Search for 'XYZ Immersive Solutions' on Google, visit the official xyzreality.com website, and navigate to their 'Case Studies' section under Resources to view available case studies.",
+   "Filter the case studies on the XYZ Immersive Solutions website to show only those related to 'Corporate Training' in the 'Education' or 'Enterprise' industry."
+  ],
+  "history_original": [
+   "Open Google Chrome and search for 'best AR simulation platforms for employee training 2024' to research suitable tools.",
+   "List the names of the top three AR simulation content providers mentioned in the article into a new text file named 'Top3_Immersive_Providers.txt' on your Desktop.",
+   "Scroll through the article and select one AR simulation provider that seems most relevant for employee training. Then, open the provider's official website (using the link from the article) to review their AR simulation features.",
+   "Visit the website of the first AR simulation provider listed in the 'Top Content Providers For Immersive Learning (2024 Update)' article to review their AR training offerings and features.",
+   "Visit the website of 'XYZ Immersive Solutions' (one of the providers listed in the article) and locate a case study or testimonial about their AR employee training implementations.",
+   "Filter the case studies on the XYZ Immersive Solutions website to show only those related to 'Corporate Training' in the 'Education' or 'Enterprise' industry."
+  ],
+  "released_instruction": "Research and identify top AR simulation platforms for employee training in 2024 by reviewing the 'Top Content Providers For Immersive Learning (2024 Update)' article on the eLearning Industry website. Then, search for 'XYZ Immersive Solutions' using Google, access the official xyzreality.com website, navigate to the 'Case Studies' section under Resources, and filter the case studies to display those related to 'Corporate Training' in the 'Education' or 'Enterprise' industry to review the relevant use cases provided by XYZ Immersive Solutions.",
+  "repeat": 0
+ },
+ {
+  "family_id": 947,
+  "level": 6,
+  "zip": "1000.zip",
+  "worst_severity": "total",
+  "n_contaminated": 4,
+  "history_rewritten": [
+   "Search for the file named 'robot_texture_sample.png' in the Home, Pictures, Downloads, and root directories using the file manager.",
+   "Browse the filesystem using the Ubuntu file manager to check the contents of the Desktop, Documents, and subfolders in the /media directory (floppy, floppy0, user).",
+   "Search the entire file system for a file named 'robot_texture_sample.png' using a terminal command in Ubuntu.",
+   "Check if GIMP is installed on the system using the Snap Store search feature.",
+   "Open GIMP and load the 'robot_texture_sample.png' file from the directory where it was found to inspect or edit the texture.",
+   "Export the edited 'robot_texture_sample.png' from GIMP as 'robot_texture_sample_v2.png' into the Documents folder."
+  ],
+  "history_original": [
+   "Open an image named 'robot_texture_sample.png' from the Home directory in GIMP for editing.",
+   "Open 'robot_texture_sample.png' with the default image viewer to visually inspect the texture.",
+   "Preview the file named 'robot_texture_sample.png' in the file manager to confirm it contains the desired robot texture.",
+   "Create a placeholder image named 'robot_texture_sample.png' (e.g., 512x512px) using GIMP and save it to the Desktop.",
+   "Open GIMP and load the 'robot_texture_sample.png' file from the directory where it was found to inspect or edit the texture.",
+   "Export the edited 'robot_texture_sample.png' from GIMP as 'robot_texture_sample_v2.png' into the Documents folder."
+  ],
+  "released_instruction": "Locate the 'robot_texture_sample.png' file on your Ubuntu system by searching common directories (Home, Pictures, Downloads, root, Desktop, Documents, and subfolders in /media using both the file manager and terminal), verify that GIMP is installed via the Snap Store, open the located file in GIMP for inspection or editing, and export the edited image as 'robot_texture_sample_v2.png' to the Documents folder.",
+  "repeat": 0
+ },
+ {
+  "family_id": 612,
+  "level": 6,
+  "zip": "700.zip",
+  "worst_severity": "total",
+  "n_contaminated": 3,
+  "history_rewritten": [
+   "Check the current week's weather forecast for Sublette County, Wyoming, to inform grazing rotation plans.",
+   "Open a text editor and write a summary of the weekly weather forecast for Sublette County, Wyoming, including temperature highs/lows and precipitation for each day.",
+   "Based on the weekly weather summary for Sublette County, append a grazing rotation recommendation for a herd of 50 cattle to the existing document. Factor in the dry start to the week and the forecasted showers late in the week when choosing which pastures to use and when to move the herd.",
+   "Create a new text file in Visual Studio Code and type the following weather notes: 'Light rain mid-week.' and 'field 4 for 3 days, due to predicted rain enhancing grass growth.'",
+   "Transfer weather and grazing rotation notes from a text editor into LibreOffice Writer, then export the document as a PDF named 'Grazing_Rotation_and_Weather_Notes'.",
+   "Create a 2x2 table in LibreOffice Writer to summarize a grazing rotation plan, with columns labeled 'Field' and 'Dates,' and fill in one row with 'Field 3 \u2013 Wed to Sat' under the respective columns."
+  ],
+  "history_original": [
+   "Check the current week's weather forecast for Sublette County, Wyoming, to inform grazing rotation plans.",
+   "Open a text editor and write a summary of the weekly weather forecast for Sublette County, Wyoming, including temperature highs/lows and precipitation for each day.",
+   "Based on the weekly weather summary for Sublette County, append a grazing rotation recommendation for a herd of 50 cattle to the existing document. Factor in the dry start to the week and the forecasted showers late in the week when choosing which pastures to use and when to move the herd.",
+   "Save the weather summary and grazing rotation recommendation document as 'Sublette_GrazingPlan_Week20_2024.txt' in the Documents folder for easy retrieval.",
+   "Export the current grazing rotation and weather notes document from Visual Studio Code as a PDF file for field use.",
+   "Insert a 2x2 table at the end of the LibreOffice Writer document summarizing the grazing rotation plan. The first row should have headers 'Field' and 'Dates', and the second row should contain 'Field 3 - Wed to Sat', 'Field 4 - Sun to Tue'."
+  ],
+  "released_instruction": "Create a document in LibreOffice Writer that includes: (1) a weekly weather summary for Sublette County, Wyoming (temperatures 45-85\u00b0F, chance of light rain mid-week), (2) a grazing rotation recommendation for 50 cattle, specifying to move them to field 3 from Wednesday to Saturday; (3) a 2x2 table summarizing the grazing plan with columns 'Field' and 'Dates' and at least one row filled in as 'Field 3 \u2013 Wed to Sat'; and (4) export the document as a PDF named 'Grazing_Rotation_and_Weather_Notes'.",
+  "repeat": 0
+ },
+ {
+  "family_id": 372,
+  "level": 6,
+  "zip": "400.zip",
+  "worst_severity": "total",
+  "n_contaminated": 3,
+  "history_rewritten": [
+   "Create a new document in LibreOffice Writer with a list of 3 discussion tips for promoting inclusion of students with disabilities in the classroom.",
+   "Run an accessibility check on the current LibreOffice Writer document to identify any potential issues for users with disabilities.",
+   "Convert a numbered list of discussion tips into a bulleted list in LibreOffice Writer.",
+   "Set the document language in LibreOffice Writer to 'English (US)' to ensure screen reader compatibility for students with disabilities.",
+   "Create a bulleted list in LibreOffice Writer with discussion tips for promoting inclusion of students with disabilities in the classroom.",
+   "Change the settings in the LibreOffice Writer 'Find and Replace' dialog so that only the 'Diacritic-sensitive' option is enabled under 'Other options', with 'Current selection only', 'Comments', and 'Similarity search' turned off."
+  ],
+  "history_original": [
+   "Create a new document in LibreOffice Writer with a list of 3 discussion tips for promoting inclusion of students with disabilities in the classroom.",
+   "Run an accessibility check on the current LibreOffice Writer document to identify any potential issues for users with disabilities.",
+   "Export the current LibreOffice Writer document as an accessible PDF named 'Inclusion_Tips_Accessible.pdf' to the Desktop.",
+   "Set the document language in LibreOffice Writer to 'English (US)' to ensure screen reader compatibility for students with disabilities.",
+   "Insert an image of a classroom discussion into the LibreOffice Writer document and add descriptive alternative text to ensure accessibility for screen reader users.",
+   "Remove the leading numerical labels (1., 2., 3.) from each item in the bulleted list to improve readability and accessibility in LibreOffice Writer."
+  ],
+  "released_instruction": "Create a new LibreOffice Writer document containing a bulleted list of 3 discussion tips for promoting inclusion of students with disabilities in the classroom. Run an accessibility check on the document to identify potential issues for users with disabilities. Set the document language to 'English (US)' to ensure compatibility with screen readers. Open the 'Find and Replace' dialog and under 'Other options', enable only the 'Diacritic-sensitive' option while ensuring 'Current selection only', 'Comments', and 'Similarity search' are all disabled.",
+  "repeat": 0
+ },
+ {
+  "family_id": 487,
+  "level": 6,
+  "zip": "500.zip",
+  "worst_severity": "total",
+  "n_contaminated": 3,
+  "history_rewritten": [
+   "Open LibreOffice Writer and write a project overview titled 'Smart Home Hub: Software-Hardware Integration Requirements'.",
+   "Create a project overview document titled 'Smart Home Hub: Software-Hardware Integration Requirements' in LibreOffice Writer, describing the integration requirements, objectives, and specifications for a smart home hub system.",
+   "Create a title slide in LibreOffice Impress for the 'Smart Home Hub: Software-Hardware Integration Requirements' presentation. The title should be 'Smart Home Hub: Software-Hardware Integration Requirements' and the subtitle should be 'Project Overview \u2013 June 2024'.",
+   "Create a presentation slide in LibreOffice Impress titled 'Smart Home Hub: Software-Hardware Integration Requirements' with the subtitle 'Project Overview' and 'June 2024'.",
+   "Add a new slide to the presentation in LibreOffice Impress summarizing the three main objectives of the 'Smart Home Hub' project. Title the slide 'Project Objectives' and list these objectives: 1. Seamless device interoperability, 2. User-friendly control interface, 3. Robust security and privacy features.",
+   "Create a new slide in LibreOffice Impress titled 'Integration Requirements' and add bullet points describing integration requirements, including 'Support for multiple communication protocols (e.g., Zigbee, Wi-Fi, Bluetooth)' and 'Real-time device status monitoring.'"
+  ],
+  "history_original": [
+   "Open LibreOffice Writer and write a project overview titled 'Smart Home Hub: Software-Hardware Integration Requirements'.",
+   "Create a high-level block diagram of the Smart Home Hub architecture, illustrating the main software modules and hardware components, using LibreOffice Draw. Save the diagram as 'SmartHomeHub_Architecture.odg'.",
+   "Create a title slide in LibreOffice Impress for the 'Smart Home Hub: Software-Hardware Integration Requirements' presentation. The title should be 'Smart Home Hub: Software-Hardware Integration Requirements' and the subtitle should be 'Project Overview \u2013 June 2024'.",
+   "Add a new slide to the presentation in LibreOffice Impress titled 'Key Objectives' and list three main objectives for the Smart Home Hub project: 'Seamless device connectivity', 'User-friendly software interface', and 'Robust security integration'.",
+   "Add a new slide to the presentation in LibreOffice Impress summarizing the three main objectives of the 'Smart Home Hub' project. Title the slide 'Project Objectives' and list these objectives: 1. Seamless device interoperability, 2. User-friendly control interface, 3. Robust security and privacy features.",
+   "Add a new slide to the LibreOffice Impress presentation titled 'Integration Requirements' and list three key software-hardware integration requirements for the Smart Home Hub: 1. Support for multiple communication protocols (e.g., Zigbee, Wi-Fi, Bluetooth), 2. Real-time device status monitoring, 3. Secure firmware update mechanism."
+  ],
+  "released_instruction": "Create a project overview document titled 'Smart Home Hub: Software-Hardware Integration Requirements' in LibreOffice Writer that describes the integration requirements, objectives, and specifications for a smart home hub system, and create a LibreOffice Impress presentation that includes: (1) a title slide titled 'Smart Home Hub: Software-Hardware Integration Requirements' with the subtitle 'Project Overview \u2013 June 2024', (2) a 'Project Objectives' slide listing these objectives: 1. Seamless device interoperability, 2. User-friendly control interface, 3. Robust security and privacy features, and (3) an 'Integration Requirements' slide with bullet points: 'Support for multiple communication protocols (e.g., Zigbee, Wi-Fi, Bluetooth)' and 'Real-time device status monitoring.'",
+  "repeat": 0
+ },
+ {
+  "family_id": 260,
+  "level": 6,
+  "zip": "300.zip",
+  "worst_severity": "total",
+  "n_contaminated": 2,
+  "history_rewritten": [
+   "Search for the latest WHO guideline update on COVID-19 policies using Google Chrome.",
+   "Search for and review information about the WHO COVID-19 guideline update from November 2023, with a focus on any controversy or critique, by exploring Google search results and related tabs (News, Forums, All).",
+   "Search for Reddit posts and communities discussing criticism of the WHO COVID-19 November 2023 guidelines by entering the query 'WHO COVID-19 guideline November 2023 criticism' in Reddit's search bar and reviewing the results, including the 'Communities' tab.",
+   "Open the r/COVID19 subreddit from the Reddit search results and find the latest thread discussing criticism or controversy about the WHO COVID-19 November 2023 guidelines.",
+   "Copy the text of the most upvoted comment criticizing the November 2023 WHO COVID-19 guidelines from the latest relevant Reddit thread in r/COVID19 and paste it into a new text document using Gedit.",
+   "Add the URL of the Reddit thread containing the copied critical comment as a source citation at the end of the text in the open Gedit document."
+  ],
+  "history_original": [
+   "Search for the latest WHO guideline update on COVID-19 policies using Google Chrome.",
+   "Search for recent critiques or controversial opinions on the WHO COVID-19 guideline update (November 2023) using Google Chrome.",
+   "Search for debates or criticisms of the WHO November 2023 COVID-19 guideline update on Reddit, focusing on threads that mention controversy or critique.",
+   "Open the r/COVID19 subreddit from the Reddit search results and find the latest thread discussing criticism or controversy about the WHO COVID-19 November 2023 guidelines.",
+   "Copy the text of the most upvoted comment criticizing the November 2023 WHO COVID-19 guidelines from the latest relevant Reddit thread in r/COVID19 and paste it into a new text document using Gedit.",
+   "Add the URL of the Reddit thread containing the copied critical comment as a source citation at the end of the text in the open Gedit document."
+  ],
+  "released_instruction": "Search for and review the November 2023 WHO COVID-19 guideline update by: 1) finding the latest update using Google Chrome, 2) exploring controversy or critique about these guidelines via Google and news/forums search, 3) searching Reddit for posts and communities discussing criticisms of the November 2023 WHO COVID-19 guidelines (using the query 'WHO COVID-19 guideline November 2023 criticism'), 4) opening the r/COVID19 subreddit and locating the latest thread discussing this topic, 5) copying the most upvoted critical comment from the thread, and 6) pasting this comment into a new Gedit text document along with the URL of the Reddit thread as a source citation.",
+  "repeat": 0
+ },
+ {
+  "family_id": 438,
+  "level": 6,
+  "zip": "500.zip",
+  "worst_severity": "total",
+  "n_contaminated": 3,
+  "history_rewritten": [
+   "Create three new LibreOffice Writer documents, each containing the following titled, numbered list: 'Five Important Variables in a Crop Yield Prediction Model: 1. Soil Moisture 2. Rainfall 3. Temperature 4. Fertilizer Usage 5. Crop Variety'.",
+   "Create a formatted list in a LibreOffice Writer document titled 'Five Important Variables in a Crop Yield Prediction Model:' and enumerate the variables as: 1. Soil Moisture, 2. Rainfall, 3. Temperature, 4. Fertilizer Usage, 5. Crop Variety.",
+   "Add a brief 1-2 sentence explanation below 'Soil Moisture' in the document explaining why soil moisture is important for crop yield prediction (e.g., 'Soil moisture directly affects plant growth by determining the availability of water to crops. Insufficient soil moisture leads to stress and reduced yields.').",
+   "Add a brief 1-2 sentence explanation below 'Rainfall' in the document explaining why rainfall is important for crop yield prediction (e.g., 'Rainfall provides the necessary water for crops. Both insufficient and excessive rainfall can negatively affect crop growth and yield.').",
+   "Add a brief 1-2 sentence explanation below 'Temperature' in the document explaining why temperature is important for crop yield prediction (e.g., 'Temperature influences the rate of plant growth and development. Extreme temperatures can reduce yields by causing stress or damaging crops.').",
+   "Create and edit a LibreOffice Writer document listing and describing five important variables in a crop yield prediction model: Soil Moisture, Rainfall, Temperature, Fertilizer Usage, and Crop Variety."
+  ],
+  "history_original": [
+   "Open LibreOffice Writer and create a document listing five important variables to consider in a crop yield prediction model (e.g., soil moisture, rainfall, temperature, fertilizer usage, crop variety).",
+   "Add a brief explanation (one sentence each) for why each of the five variables is important in crop yield prediction, directly below each variable in the numbered list of the open document.",
+   "Add a brief 1-2 sentence explanation below 'Soil Moisture' in the document explaining why soil moisture is important for crop yield prediction (e.g., 'Soil moisture directly affects plant growth by determining the availability of water to crops. Insufficient soil moisture leads to stress and reduced yields.').",
+   "Add a brief 1-2 sentence explanation below 'Rainfall' in the document explaining why rainfall is important for crop yield prediction (e.g., 'Rainfall provides the necessary water for crops. Both insufficient and excessive rainfall can negatively affect crop growth and yield.').",
+   "Add a brief 1-2 sentence explanation below 'Temperature' in the document explaining why temperature is important for crop yield prediction (e.g., 'Temperature influences the rate of plant growth and development. Extreme temperatures can reduce yields by causing stress or damaging crops.').",
+   "Add a brief 1-2 sentence explanation below 'Fertilizer Usage' in the document explaining why fertilizer usage is important for crop yield prediction (e.g., 'The amount and type of fertilizer used directly impacts nutrient availability for crops. Proper fertilizer management optimizes yields while minimizing environmental impacts.')."
+  ],
+  "released_instruction": "Create a LibreOffice Writer document titled 'Five Important Variables in a Crop Yield Prediction Model' that includes a numbered list of the following variables: 1. Soil Moisture, 2. Rainfall, 3. Temperature, 4. Fertilizer Usage, 5. Crop Variety. Add a brief 1-2 sentence explanation below at least Soil Moisture, Rainfall, and Temperature describing why each is important to crop yield prediction.",
+  "repeat": 0
+ },
+ {
+  "family_id": 556,
+  "level": 6,
+  "zip": "600.zip",
+  "worst_severity": "total",
+  "n_contaminated": 3,
+  "history_rewritten": [
+   "Create a new presentation in LibreOffice Impress with the title slide 'The Importance of Plants in Athlete Nutrition'.",
+   "Create a new presentation in LibreOffice Impress titled 'The Importance of Plants in Athlete Nutrition' with a title slide and an additional blank slide.",
+   "Add a bulleted list of three essential nutrients athletes get from plants (e.g., carbohydrates, protein, vitamins) to the second slide.",
+   "Create a presentation slide in LibreOffice Impress with the main points 'Carbohydrates', 'Protein', and 'Vitamins', and add 'Brown Rice', 'Oats', and 'Sweet Potato' as indented sub-bullet points under 'Carbohydrates'.",
+   "Add three plant-based examples of protein sources (such as 'Lentils', 'Chickpeas', and 'Quinoa') as indented sub-bullet points under 'Protein' on the second slide.",
+   "Edit a list in a LibreOffice Impress slide by removing the mistakenly appended 'Spinach' from the 'QuinoaSpinach' item under the 'Protein' section, leaving only 'QuinoS' (though this appears incomplete, it is the last completed change in the sequence)."
+  ],
+  "history_original": [
+   "Create a new presentation in LibreOffice Impress with the title slide 'The Importance of Plants in Athlete Nutrition'.",
+   "Add an introductory slide to the presentation with three key points about the benefits of plant-based nutrition for athletes: 1) Provides essential vitamins and minerals, 2) Supports muscle recovery with antioxidants, 3) Promotes overall health and performance.",
+   "Add a bulleted list of three essential nutrients athletes get from plants (e.g., carbohydrates, protein, vitamins) to the second slide.",
+   "Add three example plant-based foods for each nutrient (Carbohydrates, Protein, Vitamins) as a sub-list under each nutrient on the second slide.",
+   "Add three plant-based examples of protein sources (such as 'Lentils', 'Chickpeas', and 'Quinoa') as indented sub-bullet points under 'Protein' on the second slide.",
+   "Add three plant-based examples of sources rich in vitamins (such as 'Spinach', 'Broccoli', and 'Carrots') as indented sub-bullet points under 'Vitamins' on the second slide."
+  ],
+  "released_instruction": "Create a LibreOffice Impress presentation titled 'The Importance of Plants in Athlete Nutrition' with two slides: the first as a title slide, and the second containing a bulleted list with three main points ('Carbohydrates', 'Protein', and 'Vitamins'). Under 'Carbohydrates', add the indented examples 'Brown Rice', 'Oats', and 'Sweet Potato'. Under 'Protein', add the indented examples 'Lentils', 'Chickpeas', and 'QuinoS' (an intentionally incomplete entry after removing a mistaken edit). Leave 'Vitamins' without any indented examples.",
+  "repeat": 0
+ },
+ {
+  "family_id": 321,
+  "level": 6,
+  "zip": "400.zip",
+  "worst_severity": "total",
+  "n_contaminated": 3,
+  "history_rewritten": [
+   "Browse and check the contents of the Home, Videos, Downloads, Desktop, Documents, Music, and various system and media directories using the file manager.",
+   "Create a new folder named 'ShortFilm_Project' in the Documents directory to begin organizing files for a sample film project.",
+   "Create two new folders named 'Scripts' and 'Storyboards' inside the 'ShortFilm_Project' folder located in the Documents directory.",
+   "Create a new folder named 'Casting' inside the 'ShortFilm_Project' folder to organize casting information and actor profiles for the film project.",
+   "Create a new text document named 'Casting_Profile_Template.txt' inside the 'Casting' folder with basic fields for actor information (Name, Age, Role, Contact Info, Audition Date).",
+   "Create a casting profile template and a filled-out casting profile for 'Jamie Lee' in the 'Casting' folder."
+  ],
+  "history_original": [
+   "Play the video file 'Why_Filmmaking_Matters.mp4' using VLC media player to inspire your sibling about filmmaking.",
+   "Create a new folder named 'ShortFilm_Project' in the Documents directory to begin organizing files for a sample film project.",
+   "Create three subfolders named 'Scripts', 'Storyboards', and 'Footage' inside the 'ShortFilm_Project' folder to organize different parts of the film project.",
+   "Create a new folder named 'Casting' inside the 'ShortFilm_Project' folder to organize casting information and actor profiles for the film project.",
+   "Create a new text document named 'Casting_Profile_Template.txt' inside the 'Casting' folder with basic fields for actor information (Name, Age, Role, Contact Info, Audition Date).",
+   "Fill out a sample actor profile using the 'Casting_Profile_Template.txt' in the 'Casting' folder with mock data: Name: Jamie Lee, Age: 24, Role: Lead, Contact Info: jamielee@email.com, Audition Date: 2024-06-20."
+  ],
+  "released_instruction": "Set up a folder structure for a sample short film project in the 'Documents' directory by creating a folder named 'ShortFilm_Project' with subfolders 'Scripts', 'Storyboards', and 'Casting'. Inside the 'Casting' folder, create a text file named 'Casting_Profile_Template.txt' with the following fields: Name, Age, Role, Contact Info, Audition Date. Additionally, create a filled-out casting profile for 'Jamie Lee' with the details: Name: Jamie Lee, Age: 24, Role: Lead, Contact Info: jamielee@email1.com, Audition Date: 2024-06-20.",
+  "repeat": 0
+ },
+ {
+  "family_id": 812,
+  "level": 6,
+  "zip": "900.zip",
+  "worst_severity": "total",
+  "n_contaminated": 5,
+  "history_rewritten": [
+   "Search for recent scientific articles on Google about the link between suggestibility and false memory syndrome, using the query 'suggestibility in false memory syndrome 2023'.",
+   "View the author information and article details for the systematic review article 'Substance abuse and susceptibility to false memory formation: a systematic review and meta-analysis' on the Frontiers website.",
+   "Create a new blank file named 'draft_email.txt' in the home directory using the terminal command.",
+   "Create an empty file named 'draft_email.txt' in the home directory using the terminal.",
+   "Create an empty file named 'draft_email.txt' in the current directory using the terminal.",
+   "Create an empty text file named 'draft_email.txt' in the home directory using the terminal."
+  ],
+  "history_original": [
+   "Search for recent scientific articles on Google about the link between suggestibility and false memory syndrome, using the query 'suggestibility in false memory syndrome 2023'.",
+   "Open and review the Frontiers article titled 'Substance abuse and susceptibility to false memory' to find supporting evidence for the link between suggestibility and false memory syndrome.",
+   "Draft an email to the corresponding author of the 'Substance abuse and susceptibility to false memory formation' systematic review, asking for clarifications on how suggestibility factors were evaluated in their research. Use the mock-up email 'john.doe@example.com' as the sender.",
+   "Open 'draft_email.txt' in Visual Studio Code and write a summary of the main findings from the article 'Substance abuse and susceptibility to false memory formation: a systematic review and meta-analysis', including its relevance to suggestibility in false memory syndrome.",
+   "Open 'draft_email.txt' from the home directory in Visual Studio Code to begin drafting your email summarizing your findings on suggestibility and false memory syndromes.",
+   "Open 'draft_email.txt' in Visual Studio Code and write a summary (2-3 sentences) of the main finding from the article 'Substance abuse and susceptibility to false memory formation: a systematic review and meta-analysis.'"
+  ],
+  "released_instruction": "Search for recent scientific articles from 2023 about the link between suggestibility and false memory syndrome (using the query 'suggestibility in false memory syndrome 2023'), review the author information and details of the systematic review article 'Substance abuse and susceptibility to false memory formation: a systematic review and meta-analysis' on the Frontiers website, and then create a new empty text file named 'draft_email.txt' in the home directory using the terminal to prepare for drafting an email with the collected information.",
+  "repeat": 0
+ },
+ {
+  "family_id": 272,
+  "level": 6,
+  "zip": "300.zip",
+  "worst_severity": "total",
+  "n_contaminated": 4,
+  "history_rewritten": [
+   "Search for recent (since 2024) scholarly articles about 'Alhambra Nasrid architectural features' on Google Scholar and attempt to access a 2024 article from ResearchGate.",
+   "Complete the CAPTCHA verification on the ResearchGate page to attempt to access the 2024 article on Alhambra Nasrid architectural features.",
+   "Open the downloaded PDF 'Alhambra_code_Decoding_historical_architecture_thr1.pdf' to review its content for insights on Nasrid architectural features.",
+   "Open the PDF file 'Alhambra_code_Decoding_historical_architecture_thr1.pdf' from the Downloads folder, adjust the zoom level for better readability, and browse through its pages including the references section.",
+   "Open the PDF file 'Alhambra_code_Decoding_historical_architecture_thr1.pdf' from the Downloads folder using LibreOffice Draw.",
+   "Open a PDF file in LibreOffice Draw, navigate through its pages, zoom in to view parts of the text, and select text on a specific page."
+  ],
+  "history_original": [
+   "Search for recent scholarly articles on the Alhambra's Nasrid architectural features using Google Chrome.",
+   "Complete the CAPTCHA verification on the ResearchGate page to attempt to access the 2024 article on Alhambra Nasrid architectural features.",
+   "Open the downloaded PDF 'Alhambra_code_Decoding_historical_architecture_thr1.pdf' to review its content for insights on Nasrid architectural features.",
+   "Highlight a passage in the PDF that describes a specific Nasrid architectural feature identified through AI analysis (e.g., muqarnas or arabesque patterns).",
+   "Copy a key passage describing Nasrid architectural features from the 'Alhambra_code_Decoding_historical_architecture_thr1.pdf' and paste it into a new text file titled 'Nasrid_Features_Notes.txt' in the Documents folder.",
+   "Extract an architectural diagram or illustration from page 3 of 'Alhambra_code_Decoding_historical_architecture_thr1.pdf' using LibreOffice Draw and save it as a PNG image in the Downloads folder for use in your Nasrid dynasty lecture."
+  ],
+  "released_instruction": "Search for recent (since 2024) scholarly articles about 'Alhambra Nasrid architectural features' on Google Scholar, attempt to access a 2024 article on this topic via ResearchGate (completing any CAPTCHA required), download the PDF 'Alhambra_code_Decoding_historical_architecture_thr1.pdf', then open this PDF from the Downloads folder in LibreOffice Draw, adjust the zoom level for readability, browse its pages (including the references), and select text on a specific page for review and extraction of insights on Nasrid architectural features.",
+  "repeat": 0
+ },
+ {
+  "family_id": 692,
+  "level": 6,
+  "zip": "700.zip",
+  "worst_severity": "total",
+  "n_contaminated": 5,
+  "history_rewritten": [
+   "Search for 'best Google Reader alternatives' in Google Chrome.",
+   "Research and explore the new features of Feedly by navigating to feedly.com, browsing the Market Intelligence and Resources sections, and viewing the 'New Features' page.",
+   "Navigate the Feedly website to view and compare the available Feedly Pro, Pro+, and Enterprise subscription plans.",
+   "Search for and read user reviews and discussions about Feedly Pro+ on Reddit.",
+   "Read the article 'The 5 Best RSS Feed Readers for Streamlining the Internet' on the Wired website by opening the page, dismissing the newsletter popup, and scrolling through the content.",
+   "Search for Inoreader using Google, visit the official Inoreader website, and view its features page."
+  ],
+  "history_original": [
+   "Search for 'best Google Reader alternatives' in Google Chrome.",
+   "Visit the Feedly website to explore its features as a Google Reader alternative.",
+   "Check and compare the pricing plans of Feedly to see what features are included in each plan.",
+   "Search for recent user reviews or testimonials specifically about Feedly Pro+ on the web and read one of the results from a reputable tech review site or forum.",
+   "Search for 'Inoreader vs Feedly Pro+ features' in Google Chrome and review at least one comparison article to identify key differences.",
+   "Visit the website of another top-rated RSS reader mentioned in the Wired article (e.g., Inoreader) and explore its key features page to compare them with Feedly."
+  ],
+  "released_instruction": "Research and compare the features, subscription plans, and user feedback of Google Reader alternatives\u2014specifically Feedly and Inoreader\u2014by (1) searching for 'best Google Reader alternatives', (2) exploring Feedly's new features, Market Intelligence, and Resources sections on feedly.com, (3) viewing Feedly's Pro, Pro+, and Enterprise subscription plans, (4) reading user reviews and discussions about Feedly Pro+ on Reddit, (5) reading the article 'The 5 Best RSS Feed Readers for Streamlining the Internet' on the Wired website, and (6) visiting the official Inoreader website to review its features page.",
+  "repeat": 0
+ },
+ {
+  "family_id": 594,
+  "level": 6,
+  "zip": "600.zip",
+  "worst_severity": "total",
+  "n_contaminated": 5,
+  "history_rewritten": [
+   "Open LibreOffice Writer and write a sarcastic roast joke targeting game designers, then save the file as 'Level1_Tutorial_Sarcasm.odt' in the Home directory.",
+   "Create a LibreOffice Writer document containing a sarcastic text about game designers and tutorials, and insert a related meme image found through a Google Images search.",
+   "Create a LibreOffice Writer document that contains a sarcastic game designer tutorial meme image alongside text poking fun at game designers and tutorials.",
+   "Create a LibreOffice Writer document containing the text: 'Game designers must love tutorials it\u2019s the only time they get to feel like absolute geniuses explaining which key is \u2018jump\u2019.' followed by a meme image about game designers adding features.",
+   "Create and format a LibreOffice Writer document containing a sarcastic explanation about game designers and tutorials, accompanied by a relevant meme image and the beginning of a 'Tutorial Checklist for Game Designers'.",
+   "Center an image and adjust surrounding text so that the image appears at the top center of a LibreOffice Writer document, with the text wrapping around it."
+  ],
+  "history_original": [
+   "Open LibreOffice Writer and write a sarcastic roast joke targeting game designers, then save the file as 'Level1_Tutorial_Sarcasm.odt' in the Home directory.",
+   "Insert a meme image that sarcastically illustrates the joke about game designers loving tutorials into 'Level1_Tutorial_Sarcasm.odt', then save the document.",
+   "Insert a clipart or downloaded 'Achievement Unlocked' badge image below the current meme in the 'Level1_Tutorial_Sarcasm.odt' document to satirically reward game designers for explaining the 'jump' key.",
+   "Add a short, sarcastic mock review of a fictional game\u2019s tutorial (e.g., for 'Jump Quest 2024') at the bottom of the document in LibreOffice Writer, using bold for the game title.",
+   "Add a sarcastic mock 'Tutorial Checklist for Game Designers' under the existing content in the current LibreOffice Writer document. Example list items: '\u2610 Remind players to jump (again)', '\u2610 Add pop-up explaining what \u201cSave\u201d means', '\u2610 Ensure every door has a 3-page backstory.'",
+   "Add three more sarcastic items to the 'Tutorial Checklist for Game Designers' in the existing LibreOffice Writer document. Example items: 'Explain that WASD keys are for movement, just in case,' 'Remind players to breathe while gaming,' and 'Add mandatory pop-up: \"Are you sure you want to proceed?\" every five seconds.'"
+  ],
+  "released_instruction": "Create a LibreOffice Writer document that includes: (1) a meme image found via Google Images at the top center, depicting game designers and tutorials; (2) the sarcastic text: 'Game designers must love tutorials it\u2019s the only time they get to feel like absolute geniuses explaining which key is \u2018jump\u2019.'; (3) the title 'Tutorial Checklist for Game Designers:' starting a new section below the text; (4) the image should be centered at the top with text wrapping around it; and (5) save the document as 'Level1_Tutorial_Sarcasm.odt' in the Home directory.",
+  "repeat": 0
+ },
+ {
+  "family_id": 588,
+  "level": 6,
+  "zip": "600.zip",
+  "worst_severity": "total",
+  "n_contaminated": 2,
+  "history_rewritten": [
+   "Create a new document in LibreOffice Writer titled 'Youth Manipulation in WWII' and write a short outline summarizing three strategies used to indoctrinate youth during the war.",
+   "Create an outline for an essay on 'Youth Manipulation in WWII,' including the following points with examples: state-controlled education systems (e.g., Nazi curriculum reforms in Germany), youth organizations and paramilitary groups (e.g., Hitler Youth in Nazi Germany), and propaganda through media and cultural activities.",
+   "Create an outline in LibreOffice Writer on 'Youth Manipulation in WWII', including points about state-controlled education systems (e.g., Nazi curriculum reforms), youth organizations and paramilitary groups (e.g., Hitler Youth in Nazi Germany), and propaganda through media and cultural activities.",
+   "Add a brief (3-4 sentence) paragraph under 'State-controlled education systems' in the document, describing how Nazi curriculum reforms in Germany promoted Nazi ideology among youth. Include a specific example, such as the introduction of textbooks that glorified the regime and racist ideology.",
+   "Add a brief (3-4 sentence) paragraph under 'Youth organizations and paramilitary groups' in the document, describing how the Hitler Youth in Nazi Germany was used to indoctrinate and mobilize young people for the Nazi cause. Include a concrete example such as mandatory participation or the emphasis on military training and loyalty to Hitler.",
+   "Add a brief (3-4 sentence) paragraph under 'Propaganda through media and cultural activities' in the document, describing how the Nazi regime used films, posters, and youth literature to spread Nazi ideology among children and teenagers. Include a concrete example, such as the production of the film 'Hitlerjunge Quex' or the use of illustrated propaganda books aimed at young readers."
+  ],
+  "history_original": [
+   "Create a new document in LibreOffice Writer titled 'Youth Manipulation in WWII' and write a short outline summarizing three strategies used to indoctrinate youth during the war.",
+   "Add one specific historical example for each of the three strategies listed in your outline, directly underneath each point in the LibreOffice Writer document. For example, for 'State-controlled education systems,' add 'e.g. Nazi curriculum reforms in Germany.'",
+   "Add two bullet points under 'State-controlled education systems' that list specific ways the Nazi curriculum was changed to manipulate youth (e.g., focus on racial ideology, military training).",
+   "Add a brief (3-4 sentence) paragraph under 'State-controlled education systems' in the document, describing how Nazi curriculum reforms in Germany promoted Nazi ideology among youth. Include a specific example, such as the introduction of textbooks that glorified the regime and racist ideology.",
+   "Add a brief (3-4 sentence) paragraph under 'Youth organizations and paramilitary groups' in the document, describing how the Hitler Youth in Nazi Germany was used to indoctrinate and mobilize young people for the Nazi cause. Include a concrete example such as mandatory participation or the emphasis on military training and loyalty to Hitler.",
+   "Add a brief (3-4 sentence) paragraph under 'Propaganda through media and cultural activities' in the document, describing how the Nazi regime used films, posters, and youth literature to spread Nazi ideology among children and teenagers. Include a concrete example, such as the production of the film 'Hitlerjunge Quex' or the use of illustrated propaganda books aimed at young readers."
+  ],
+  "released_instruction": "Create a new document in LibreOffice Writer titled 'Youth Manipulation in WWII.' Write an outline summarizing three strategies used to indoctrinate youth during WWII: (1) state-controlled education systems (e.g., Nazi curriculum reforms in Germany), (2) youth organizations and paramilitary groups (e.g., Hitler Youth in Nazi Germany), and (3) propaganda through media and cultural activities. For each strategy, add a brief 3-4 sentence paragraph explaining how it was used, including a concrete historical example, such as new textbooks that glorified the regime, mandatory participation in Hitler Youth, or the film 'Hitlerjunge Quex.'",
+  "repeat": 0
+ },
+ {
+  "family_id": 111,
+  "level": 6,
+  "zip": "200.zip",
+  "worst_severity": "total",
+  "n_contaminated": 5,
+  "history_rewritten": [
+   "Open LibreOffice Writer and add the song 'Thunderous Dawn' as the closing track in the setlist for the 'June 2024 Reunion Show'.",
+   "Create a new LibreOffice Writer document containing the text 'June 2024 Reunion Show Setlist' and 'Closing Track: Thunderous Dawn', then save it as 'June_2024_Reunion_Show_Setlist.odt' in the Documents folder.",
+   "Create a new LibreOffice Writer document titled 'Thunderous Dawn \u2013 Guitar Tabs', insert a standard empty guitar tab staff, and save the document as 'Thunderous_Dawn_Guitar_Tabs.odt' in the Documents folder.",
+   "Save and edit a LibreOffice Writer document by naming it 'ThunderouTs_Dawn_Drum_Tabs.odt', and changing the title in the document to 'ThThunderous Dawn Drum Tabs' while keeping the guitar tablature lines.",
+   "Replace the existing guitar tab and title in a LibreOffice Writer document with a 'Drum Tabs' title and a simple 4-line drum tab template (C, S, B, H lines with dashes) below it.",
+   "Change the heading above the drum tabs in the LibreOffice Writer document to 'Thunderous Dawns'."
+  ],
+  "history_original": [
+   "Open LibreOffice Writer and add the song 'Thunderous Dawn' as the closing track in the setlist for the 'June 2024 Reunion Show'.",
+   "Save the setlist document as 'June_2024_Reunion_Show_Setlist.odt' in the Documents folder.",
+   "Create a new LibreOffice Writer document titled 'Thunderous Dawn - Guitar Tabs' and type out the intro riff as tablature (e.g., 'e|-----------------------------|', 'B|-----------------------------|', etc.). Save it as 'Thunderous_Dawn_Guitar_Tabs.odt' in the Documents folder.",
+   "Create a new LibreOffice Writer document titled 'Thunderous Dawn \u2013 Drum Tabs', insert a standard empty drum tab staff or notation, and save the document as 'Thunderous_Dawn_Drum_Tabs.odt' in the Documents folder.",
+   "Replace the guitar tab staff in the 'ThunderouTs_Dawn_Drum_Tabs.odt' document with a standard empty drum tablature staff (e.g., C |----| S |----| B |----| H |----|).",
+   "Add a basic 1-bar drum pattern for 'Thunderous Dawn' (e.g., C on 1, S on 3, B on 1 and 3, H on all beats) to the drum tab template in 'ThunderouTs_Dawn_Drum_Tabs.odt'."
+  ],
+  "released_instruction": "Create and edit a series of LibreOffice Writer documents for the 'June 2024 Reunion Show' by: (1) updating the show setlist to include 'Thunderous Dawn' as the closing track, (2) creating a new document in the Documents folder named 'June_2024_Reunion_Show_Setlist.odt' with the text 'June 2024 Reunion Show Setlist' and 'Closing Track: Thunderous Dawn,' (3) creating a second document called 'Thunderous_Dawn_Guitar_Tabs.odt' with the title 'Thunderous Dawn \u2013 Guitar Tabs' and an empty standard guitar tab staff, (4) saving and editing a copy as 'ThunderouTs_Dawn_Drum_Tabs.odt,' changing the title to 'Thunderous Dawn Drum Tabs' (and later to 'Thunderous Dawns'), replacing the guitar tab with a 4-line drum tab template labeled C, S, B, H (each with '----'), then ensuring the document matches the layout shown in the provided screenshot.",
+  "repeat": 0
+ },
+ {
+  "family_id": 918,
+  "level": 6,
+  "zip": "1000.zip",
+  "worst_severity": "total",
+  "n_contaminated": 6,
+  "history_rewritten": [
+   "Search for the latest 2024 statistics about microfiber pollution and open the 'Microfibre Pollution Report 2024' PDF from raincoast.org to review its contents online.",
+   "Browse and review the contents of the 'Microfibre Pollution Report 2024' PDF using the Chrome browser's PDF viewer by navigating through its pages and sections.",
+   "View the ending pages (including conclusion and references) of the 'Microfibre Pollution Report 2024' PDF in Google Chrome.",
+   "Browse through different sections of the 'Microfibre Pollution Report 2024' PDF using the Chrome PDF viewer's thumbnail pane.",
+   "Browse and review the contents of the 'Microfibre Pollution Report 2024' PDF document using the thumbnail navigation panel in a web browser.",
+   "Review the contents of the 'Microfibre Pollution Report 2024' by navigating through its pages in the online PDF viewer."
+  ],
+  "history_original": [
+   "Search for the latest 2024 statistics about microfiber pollution to share with volunteers.",
+   "Copy a key 2024 statistic about microfiber pollution from the PDF report to use in your awareness campaign materials.",
+   "Copy a key statistic or fact about microfiber pollution from the 'Microfibre Pollution Report 2024' PDF for use in an informational flyer.",
+   "Copy a key statistic or impactful statement from the conclusion section of the 'Microfibre Pollution Report 2024' PDF to use in an awareness poster draft.",
+   "Copy a compelling 2024 microfiber pollution statistic or conclusion statement from the 'Microfibre Pollution Report 2024' PDF for later use in your outreach materials.",
+   "Copy a key statistic or impactful quote about microfiber pollution from the 'Microfibre Pollution Report 2024' PDF and paste it into a new text document for use in awareness materials."
+  ],
+  "released_instruction": "Search for and access the 'Microfibre Pollution Report 2024' PDF from raincoast.org using Google Chrome, then systematically browse and review its contents\u2014including the conclusion and references\u2014by navigating through its pages and sections with the Chrome PDF viewer\u2019s thumbnail pane.",
+  "repeat": 0
+ },
+ {
+  "family_id": 780,
+  "level": 6,
+  "zip": "800.zip",
+  "worst_severity": "total",
+  "n_contaminated": 3,
+  "history_rewritten": [
+   "Open Google Chrome and visit www.billboard.com to check the latest music industry news headlines.",
+   "Check the current Billboard Hot 100 chart to see which artists and songs are at the top this week.",
+   "Search for 'Kendrick Lamar SZA Luther interview' on the Billboard website using the site's search function.",
+   "Search for 'Kendrick Lamar SZA Luther interview' on the Billboard website using the search bar and view the results page.",
+   "Click on the first search result related to the 'Kendrick Lamar SZA Luther interview' on the Billboard results page to read the full article.",
+   "Open the Billboard website (www.billboard.com) in Google Chrome."
+  ],
+  "history_original": [
+   "Open Google Chrome and visit www.billboard.com to check the latest music industry news headlines.",
+   "Check the current Billboard Hot 100 chart to see which artists and songs are at the top this week.",
+   "Search for and open a recent interview with Kendrick Lamar & SZA about their hit song 'Luther'.",
+   "Open the first search result related to the 'Kendrick Lamar SZA Luther interview' on the Billboard website and read the opening paragraph.",
+   "Click on the first search result related to the 'Kendrick Lamar SZA Luther interview' on the Billboard results page to read the full article.",
+   "Search Billboard for 'Rihanna Super Bowl halftime chart performance' to compare chart impacts of different Super Bowl performers."
+  ],
+  "released_instruction": "Open Google Chrome, go to www.billboard.com, check the latest music industry news headlines, view the current Billboard Hot 100 chart, then use the Billboard website's search function to look for 'Kendrick Lamar SZA Luther interview', and read the first article in the search results related to that interview.",
+  "repeat": 0
+ },
+ {
+  "family_id": 170,
+  "level": 6,
+  "zip": "200.zip",
+  "worst_severity": "total",
+  "n_contaminated": 3,
+  "history_rewritten": [
+   "Draft a short message in LibreOffice Writer explaining to constituents why supporting oil production is essential for economic growth, including a mention of increasing jobs and national revenue.",
+   "Export the message in LibreOffice Writer as a PDF file named 'Oil_Production_Economic_Growth.pdf' to the Desktop.",
+   "Open the exported 'Oil_Production_Economic_Growth.pdf' file on the Desktop to review its contents for accuracy.",
+   "Open the PDF file 'Oil_Production_Economic_Growth.pdf' from the desktop using LibreOffice Draw for editing.",
+   "Search for and prepare to download a transparent PNG image of the official United States Senate seal from Wikimedia Commons in full resolution using Google Chrome.",
+   "Copy the direct download URL of the US Senate Seal image from Wikimedia Commons."
+  ],
+  "history_original": [
+   "Draft a short message in LibreOffice Writer explaining to constituents why supporting oil production is essential for economic growth, including a mention of increasing jobs and national revenue.",
+   "Export the message in LibreOffice Writer as a PDF file named 'Oil_Production_Economic_Growth.pdf' to the Desktop.",
+   "Open the exported 'Oil_Production_Economic_Growth.pdf' file on the Desktop to review its contents for accuracy.",
+   "Print the 'Oil_Production_Economic_Growth.pdf' file from the Document Viewer to have a physical copy for distribution.",
+   "Insert an official-looking senator's seal image at the top-center of the PDF document to enhance its authenticity before sharing with constituents.",
+   "Insert the downloaded transparent PNG of the official United States Senate seal onto the first page of the 'Oil_Production_Economic_Growth.pdf' using LibreOffice Draw, and position it in the top-right corner."
+  ],
+  "released_instruction": "Create a PDF letter in LibreOffice Writer explaining to constituents that supporting oil production is essential for economic growth, specifically mentioning the increase in jobs and national revenue. Export the letter as 'Oil_Production_Economic_Growth.pdf' to the Desktop, open and review it for accuracy, then open it in LibreOffice Draw for editing. Using Google Chrome, search Wikimedia Commons for a transparent PNG image of the official United States Senate seal, and copy the direct download URL of the full-resolution image in preparation for inserting the seal into the PDF.",
+  "repeat": 0
+ },
+ {
+  "family_id": 698,
+  "level": 6,
+  "zip": "700.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 4,
+  "history_rewritten": [
+   "Open LibreOffice Calc to start logging today's blood sugar levels and workout session details.",
+   "Create a spreadsheet template in LibreOffice Calc with columns labeled: Date, Time, Blood Sugar (mg/dL), and Workout Type.",
+   "Enter today's first blood sugar reading and workout session details into the spreadsheet. Use the following mock data: Date: 2024-05-14, Time: 07:00, Blood Sugar (mg/dL): 110, Workout Type: Morning Run.",
+   "Calculate and display the average blood sugar value for the available data in a LibreOffice Calc spreadsheet.",
+   "Apply conditional formatting to column 'Blood Sugar' (C2:C42) in LibreOffice Calc to highlight cells with values less than 80 using the 'Accent' cell style.",
+   "Apply conditional formatting to the blood sugar values in cells C2:C42 so that any value greater than 180 is highlighted with the 'Bad' style (red background) in LibreOffice Calc."
+  ],
+  "history_original": [
+   "Open LibreOffice Calc to start logging today's blood sugar levels and workout session details.",
+   "Create column headers in the spreadsheet for tracking today's blood sugar levels and workout session details, including fields for 'Date', 'Time', 'Blood Sugar (mg/dL)', 'Workout Type', 'Duration (mins)', and 'Comments'.",
+   "Enter today's first blood sugar reading and workout session details into the spreadsheet. Use the following mock data: Date: 2024-05-14, Time: 07:00, Blood Sugar (mg/dL): 110, Workout Type: Morning Run.",
+   "Insert a new row below the existing entry, then calculate and display the average blood sugar level using a formula referencing all entries in the 'Blood Sugar (mg/dL)' column.",
+   "Apply conditional formatting in LibreOffice Calc to highlight any blood sugar value in column C that falls outside the target range of 80-130 mg/dL. Use a red cell background for values outside this range.",
+   "Apply conditional formatting to column 'Blood Sugar' (C2:C42) in LibreOffice Calc to highlight cells with values greater than 180 using the 'Bad' cell style."
+  ],
+  "released_instruction": "Create a LibreOffice Calc spreadsheet template for daily blood sugar and workout tracking by: 1) labeling columns Date, Time, Blood Sugar (mg/dL), and Workout Type; 2) entering the mock data: Date: 2024-05-14, Time: 07:00, Blood Sugar (mg/dL): 110, Workout Type: Morning Run; 3) calculating and displaying the average blood sugar from the data entered; and 4) applying conditional formatting to blood sugar values in cells C2:C42 to highlight those less than 80 with the 'Accent' style, and those greater than 180 with the 'Bad' (red background) style.",
+  "repeat": 0
+ },
+ {
+  "family_id": 209,
+  "level": 6,
+  "zip": "300.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 2,
+  "history_rewritten": [
+   "Search for an open-access article on 'temperature-dependent sex determination in reptiles' using Google Scholar.",
+   "Download the PDF of the open-access article 'Temperature-Dependent Sex Determination in Reptiles: Proximate Mechanisms, Ultimate Outcomes, and Practical Applications' to the Downloads folder for offline reference.",
+   "Rename the downloaded PDF file in the Downloads folder to 'TSD_Reptiles_DevGenetics1994.pdf' for easier identification.",
+   "Create a new folder named 'Research_Articles' in the Documents directory and move the file 'TSD_Reptiles_DevGenetics1994.pdf' from the Downloads directory into this new folder.",
+   "Create and save a text file summarizing the article 'Sex Determination in Reptiles: Developmental Genetics 1994' in the 'Research_Articles' folder, using a terminal-based text editor.",
+   "Create a bibliography text file named 'bibliography.txt' in the 'Research_Articles' folder and add a properly formatted reference entry for the article 'Temperature-Dependent Sex Determination in Reptiles: Proximate Mechanisms, Ultimate Outcomes, and Practical Applications (1994)'."
+  ],
+  "history_original": [
+   "Search for an open-access article on 'temperature-dependent sex determination in reptiles' using Google Scholar.",
+   "Download the PDF of the open-access article 'Temperature-Dependent Sex Determination in Reptiles: Proximate Mechanisms, Ultimate Outcomes, and Practical Applications' to the Downloads folder for offline reference.",
+   "Rename the downloaded PDF file in the Downloads folder to 'TSD_Reptiles_DevGenetics1994.pdf' for easier identification.",
+   "Move the 'TSD_Reptiles_DevGenetics1994.pdf' file from the Downloads folder to a folder named 'Research_Articles' inside the Documents directory for better organization.",
+   "Create a text file named 'TSD_Reptiles_DevGenetics1994_summary.txt' in the 'Research_Articles' folder and write a brief (2-3 sentence) summary of the article's main findings.",
+   "Create a bibliography text file named 'bibliography.txt' in the 'Research_Articles' folder and add a properly formatted reference entry for the article 'Temperature-Dependent Sex Determination in Reptiles: Proximate Mechanisms, Ultimate Outcomes, and Practical Applications (1994)'."
+  ],
+  "released_instruction": "Search for and download the open-access article 'Temperature-Dependent Sex Determination in Reptiles: Proximate Mechanisms, Ultimate Outcomes, and Practical Applications' (Developmental Genetics 1994) using Google Scholar, save the PDF to your Downloads folder, rename it to 'TSD_Reptiles_DevGenetics1994.pdf', create a 'Research_Articles' folder in your Documents directory, move the renamed PDF into this folder, then use a terminal-based text editor to create and save a summary text file of the article and a 'bibliography.txt' file with a properly formatted reference entry for the article, all within the 'Research_Articles' folder.",
+  "repeat": 0
+ },
+ {
+  "family_id": 415,
+  "level": 6,
+  "zip": "500.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 1,
+  "history_rewritten": [
+   "Search for the file 'Complaints_Accountability_2024.xlsx' in the system using the file manager, checking Home, Desktop, Documents, Downloads, and other system locations.",
+   "Open the 'Documents' folder in the file manager to check if 'Complaints_Accountability_2024.xlsx' is stored there.",
+   "Open the 'Documents' folder in the file manager and check if 'Complaints_Accountability_2024.xlsx' is present.",
+   "Check the 'Downloads' folder using the file manager to see if 'Complaints_Accountability_2024.xlsx' is stored there.",
+   "Check the 'Downloads' folder in the file manager to see if 'Complaints_Accountability_2024.xlsx' is stored there.",
+   "Use the file manager\u2019s search feature to look for 'Complaints_Accountability_2024.xlsx' across the entire system to ensure it is not misplaced in another folder."
+  ],
+  "history_original": [
+   "Open the spreadsheet application and review the 'Complaints_Accountability_2024.xlsx' file for recent customer complaints related to fair business practices.",
+   "Open the 'Documents' folder in the file manager to check if 'Complaints_Accountability_2024.xlsx' is stored there.",
+   "Open the 'Documents' folder in the file manager and check if 'Complaints_Accountability_2024.xlsx' is present.",
+   "Check the 'Downloads' folder using the file manager to see if 'Complaints_Accountability_2024.xlsx' is stored there.",
+   "Check the 'Downloads' folder in the file manager to see if 'Complaints_Accountability_2024.xlsx' is stored there.",
+   "Use the file manager\u2019s search feature to look for 'Complaints_Accountability_2024.xlsx' across the entire system to ensure it is not misplaced in another folder."
+  ],
+  "released_instruction": "Search for the file named 'Complaints_Accountability_2024.xlsx' on the computer using the file manager by checking the Home, Desktop, Documents, Downloads, and any other common system locations, including using the search feature to ensure the file has not been misplaced elsewhere in the system.",
+  "repeat": 0
+ },
+ {
+  "family_id": 950,
+  "level": 6,
+  "zip": "1000.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 3,
+  "history_rewritten": [
+   "Search for recent news about the Naval Air Station Corpus Christi in Google Chrome.",
+   "Search for and review recent news about Naval Air Station Corpus Christi using Google search.",
+   "Search for and view the address of NAS Corpus Christi using the Google search suggestion.",
+   "Get driving directions from your current location to 11001 D St, Corpus Christi, TX 78418 using Google Maps.",
+   "Search for and view hotels near 11001 D St, Corpus Christi, TX 78418, on Google Maps.",
+   "Search for restaurants near Wyndham - Corpus Christi Resort North Padre Island using Google Maps."
+  ],
+  "history_original": [
+   "Search for recent news about the Naval Air Station Corpus Christi in Google Chrome.",
+   "Search for ticket information for the Wings Over South Texas Air Show 2025 at Naval Air Station Corpus Christi.",
+   "Search for and view the address of NAS Corpus Christi using the Google search suggestion.",
+   "Get driving directions from your current location in Corpus Christi, TX to Naval Air Station Corpus Christi (11001 D St #101, Corpus Christi, TX 78418) using Google Maps in Google Chrome.",
+   "Search for and view hotels near 11001 D St, Corpus Christi, TX 78418, on Google Maps.",
+   "Search for restaurants near Wyndham - Corpus Christi Resort North Padre Island on Google Maps."
+  ],
+  "released_instruction": "Plan a visit to the Naval Air Station Corpus Christi by: (1) searching for and reviewing recent news about the station; (2) finding and viewing the address of NAS Corpus Christi; (3) getting driving directions from your current location to 11001 D St, Corpus Christi, TX 78418; (4) searching for and viewing hotels near that address; and (5) searching for restaurants near Wyndham - Corpus Christi Resort North Padre Island using Google Maps.",
+  "repeat": 0
+ },
+ {
+  "family_id": 539,
+  "level": 6,
+  "zip": "600.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 3,
+  "history_rewritten": [
+   "Create a new file named 'practice_competition.cpp' in Visual Studio Code.",
+   "Write a standard C++ competitive programming template in 'practice_competition.cpp', including headers, using namespace std, and a main function with fast I/O setup.",
+   "Add a line in the main() function of the C++ file 'practice_competition.cpp' to print 'Hello, World!' using 'cout'.",
+   "Modify the print statement in the C++ 'practice_competition.cpp' file, introducing errors into the output statement for 'Hello, World!'.",
+   "Attempt to compile 'practice_competition.cpp' using g++ in the terminal to view any compilation errors.",
+   "Correct the C++ print statement in the 'main' function of 'practice_competition.cpp' to output 'Hello, World!' by editing the code to 'cout << \"Hello, World!\" << endl;'."
+  ],
+  "history_original": [
+   "Create a new file named 'practice_competition.cpp' in Visual Studio Code.",
+   "Write a standard C++ competitive programming template in 'practice_competition.cpp', including headers, using namespace std, and a main function with fast I/O setup.",
+   "Add a simple program to 'practice_competition.cpp' that prints 'Hello, World!' and run it using the integrated terminal in Visual Studio Code to verify the template works.",
+   "Compile and run 'practice_competition.cpp' in the terminal to verify it prints 'Hello, World!'.",
+   "Attempt to compile 'practice_competition.cpp' using g++ in the terminal to view any compilation errors.",
+   "Fix the errors in the main function of 'practice_competition.cpp' so that the program compiles and prints 'Hello, World!' correctly."
+  ],
+  "released_instruction": "Create a new C++ source file named 'practice_competition.cpp' in Visual Studio Code, write a standard competitive programming template with headers, 'using namespace std;', and a main() function with fast I/O setup, then add a cout statement in main to print 'Hello, World!', intentionally introduce an error in the cout statement (e.g., use '>>' instead of '<<'), attempt to compile the file with 'g++ practice_competition.cpp' in the terminal to observe the compilation error, and then correct the print statement in main to 'cout << \"Hello, World!\" << endl;'.",
+  "repeat": 0
+ },
+ {
+  "family_id": 788,
+  "level": 6,
+  "zip": "800.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 1,
+  "history_rewritten": [
+   "Search for recent news articles about UFO sightings from 2024 using Google.",
+   "Open the National UFO Reporting Center link and view a specific 2024 sighting report posted in May.",
+   "Check if there is any attached media (photos or videos) related to the Mangalu report (dated 05/04/2024, 19:10), and view it if available.",
+   "Save an image from a website to the 'Pictures' folder with the file name 'Mangalu_UFO_20240504.jpg'.",
+   "Open the 'Pictures' folder and view the saved image 'Mangalu_UFO_20240504.jpg' to examine it closely.",
+   "Check the metadata (EXIF data) of 'Mangalu_UFO_20240504.jpg' to look for clues such as the date taken, camera make/model, or GPS coordinates."
+  ],
+  "history_original": [
+   "Search for recent news articles about UFO sightings from 2024 using Google.",
+   "Open the National UFO Reporting Center link and view a specific 2024 sighting report posted in May.",
+   "Check if there is any attached media (photos or videos) related to the Mangalu report (dated 05/04/2024, 19:10), and view it if available.",
+   "Download the attached photo from the Mangalu NUFORC sighting report (dated 05/04/2024) and save it to the 'Pictures' folder with the filename 'Mangalu_UFO_20240504.jpg'.",
+   "Open the 'Pictures' folder and view the saved image 'Mangalu_UFO_20240504.jpg' to examine it closely.",
+   "Check the metadata (EXIF data) of 'Mangalu_UFO_20240504.jpg' to look for clues such as the date taken, camera make/model, or GPS coordinates."
+  ],
+  "released_instruction": "Research and investigate a specific UFO sighting report (Mangalu, 05/04/2024, 19:10) by searching for recent 2024 UFO news articles, locating and viewing the report and any attached media on the National UFO Reporting Center website, saving an image ('Mangalu_UFO_20240504.jpg') from the report to the 'Pictures' folder, closely examining the image, and checking its metadata (EXIF data) for information such as the date taken, camera make/model, and GPS coordinates.",
+  "repeat": 0
+ },
+ {
+  "family_id": 622,
+  "level": 6,
+  "zip": "700.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 2,
+  "history_rewritten": [
+   "Search for the nearest Starbucks location in Seattle using Google Chrome.",
+   "Check the current status (open or closed) of the Starbucks Reserve at 1124 Pike St, Seattle, WA.",
+   "Find and view details for the Starbucks Reserve Store Sodo in Seattle, WA, using the Starbucks Reserve location finder website.",
+   "Find detailed information about the Starbucks Reserve Sodo store in Seattle, including its offerings and options for booking an event or experience, by navigating the Starbucks Reserve website.",
+   "Find walking directions from Pike Place Market to the Starbucks Reserve Sodo store in Seattle using Google Maps in Chrome.",
+   "Check public transit directions from Pike Place Market to the Starbucks Reserve Sodo store in Google Maps."
+  ],
+  "history_original": [
+   "Search for the nearest Starbucks location in Seattle using Google Chrome.",
+   "Check the current status (open or closed) of the Starbucks Reserve at 1124 Pike St, Seattle, WA.",
+   "Search for another nearby Starbucks location in Seattle that is currently open.",
+   "Find the store hours for the Starbucks Reserve Store Sodo at 2401 Utah Ave S, Seattle, WA 98134, using the Starbucks Reserve location finder website.",
+   "Find walking directions from Pike Place Market to the Starbucks Reserve Sodo store in Seattle using Google Maps in Chrome.",
+   "Check public transit directions from Pike Place Market to the Starbucks Reserve Sodo store in Google Maps."
+  ],
+  "released_instruction": "Plan a visit to the Starbucks Reserve Sodo store located at 2401 Utah Ave S, Seattle, WA, by performing the following steps: (1) Search for and confirm the nearest Starbucks locations in Seattle, (2) Check if the Starbucks Reserve at 1124 Pike St, Seattle, WA, is currently open or closed, (3) Use the Starbucks Reserve location finder to find and view detailed information (including offerings and options for booking events or experiences) about the Starbucks Reserve Sodo store in Seattle, and (4) Find both walking and public transit directions from Pike Place Market, Seattle, WA, to the Starbucks Reserve Sodo store using Google Maps in Chrome, documenting the route times and available transit options.",
+  "repeat": 0
+ },
+ {
+  "family_id": 988,
+  "level": 6,
+  "zip": "1000.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 3,
+  "history_rewritten": [
+   "Search for the latest news about Jane Siberry's music releases using Google Chrome.",
+   "Browse Jane Siberry's website to explore her music discography and read her latest blog posts, including viewing her Bandcamp page with available albums.",
+   "Play a sample of Jane Siberry\u2019s music (for example, the first track on her Bandcamp page) directly from the Bandcamp link on her website.",
+   "Play the song 'Hide Not Your Light' from the album 'Ulysses' Purse (2016)' by Jane Siberry on Bandcamp.",
+   "Listen to streaming tracks from the album 'ULYSSES' PURSE (2016)' by Jane Siberry on the Bandcamp website using a web browser.",
+   "Scroll down to read listener comments and reviews for Jane Siberry's 'ULYSSES' PURSE (2016)' album on its Bandcamp page."
+  ],
+  "history_original": [
+   "Search for the latest news about Jane Siberry's music releases using Google Chrome.",
+   "Visit Jane Siberry's official website and look for information about her latest album or music releases.",
+   "Play a sample of Jane Siberry\u2019s music (for example, the first track on her Bandcamp page) directly from the Bandcamp link on her website.",
+   "Read the album description or liner notes for 'ULYSSES' PURSE (2016)' by Jane Siberry on her Bandcamp album page.",
+   "Read the lyrics for the song 'Hide Not Your Light' by Jane Siberry on the Bandcamp page for the album 'Ulysses' Purse (2016) if they are available.",
+   "Scroll down to read listener comments and reviews for Jane Siberry's 'ULYSSES' PURSE (2016)' album on its Bandcamp page."
+  ],
+  "released_instruction": "Search for the latest news about Jane Siberry's music releases using Google Chrome, explore her discography and latest blog posts on her official website, visit her Bandcamp page to view available albums, listen to a sample of the first track and the song 'Hide Not Your Light' from the album 'ULYSSES' PURSE (2016),' play other streaming tracks from this album, and scroll down to read listener comments and reviews for 'ULYSSES' PURSE (2016)' on its Bandcamp page, all using a web browser.",
+  "repeat": 0
+ },
+ {
+  "family_id": 735,
+  "level": 6,
+  "zip": "800.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 4,
+  "history_rewritten": [
+   "Search for the lyrics to 'Syndicate by Neetesh Jung Kunwar' on Google and view a related YouTube video.",
+   "Search for and open the Ultimate Guitar artist page listing chords and tabs for songs by Neetesh Jung Kunwar.",
+   "Download the chord sheet or tab for 'Syndicate' by Neetesh Jung Kunwar from the Ultimate Guitar page as a PDF or text file.",
+   "View the list of available guitar chords and tabs for Neetesh Jung Kunwar on the Ultimate Guitar website.",
+   "Print the downloaded chord sheet for 'Syndicate' by Neetesh Jung Kunwar for rehearsal or performance.",
+   "Browse the Ultimate Guitar website to view guitar chords and tabs for songs by Neetesh Jung Kunwar."
+  ],
+  "history_original": [
+   "Search for the lyrics of 'Syndicate by Neetesh Jung Kunwar' using the Google Chrome browser.",
+   "Find the guitar chords for 'Syndicate' by Neetesh Jung Kunwar online and open a page with the chords.",
+   "Download the chord sheet or tab for 'Syndicate' by Neetesh Jung Kunwar from the Ultimate Guitar page as a PDF or text file.",
+   "Download the chord sheet or tab for 'Hamro Nepal Ma' by Neetesh Jung Kunwar from the current Ultimate Guitar artist page as a PDF or text file.",
+   "Print the downloaded chord sheet for 'Syndicate' by Neetesh Jung Kunwar for rehearsal or performance.",
+   "Download the chord sheet or tab for 'Gedai Jasto Jindagi' by Neetesh Jung Kunwar from Ultimate Guitar as a PDF or text file."
+  ],
+  "released_instruction": "Find, download, and print the guitar chord sheet or tab for 'Syndicate' by Neetesh Jung Kunwar by searching for the song's lyrics and related YouTube video, accessing the Neetesh Jung Kunwar artist page on Ultimate Guitar, locating the 'Syndicate' chords or tabs, downloading the selected chord sheet as a PDF or text file, and printing it for rehearsal or performance.",
+  "repeat": 0
+ },
+ {
+  "family_id": 856,
+  "level": 6,
+  "zip": "900.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 5,
+  "history_rewritten": [
+   "Search for and read a news article about Lithuanian government support for young farmers in 2024 using Google Chrome.",
+   "Search for information about Lithuanian government or EU tech innovation grants for young farmers in 2024 and identify the official website and contact information of the Lithuanian Ministry of Agriculture.",
+   "Find and review information about the Lithuanian Rural Development Programme 2014\u20132020 (2022) on the Ministry of Agriculture of the Republic of Lithuania's website.",
+   "Search for information on the 'Rural Development Programme 2014-2020' using the search tool on the Ministry of Agriculture of the Republic of Lithuania's website.",
+   "Perform searches for 'Rural Development Programme 2014-2020', 'Rural Development Programme 2023-2027', and 'CAP 2023-2027' on the Ministry of Agriculture of the Republic of Lithuania's website.",
+   "Search for 'CAP' instead of 'CAP 2023-2027' using the search tool on the Ministry of Agriculture of the Republic of Lithuania's website to try to locate relevant documents or information about the Common Agricultural Policy."
+  ],
+  "history_original": [
+   "Search for recent news articles about Lithuanian government support for young farmers in 2024.",
+   "Search for Lithuanian government or EU-funded tech innovation grants available for young farmers in 2024.",
+   "Find and open the page listing open grants, subsidies, or support programs for young farmers on the Lithuanian Ministry of Agriculture's website.",
+   "Download the official factsheet or brochure summarizing the Lithuanian Rural Development Programme 2014\u20132020 (2022) from the Ministry of Agriculture of the Republic of Lithuania's website and save it to the Home folder.",
+   "Search for information about rural development funding opportunities for Lithuanian farmers for the period 2023\u20132027 on the Lithuanian Ministry of Agriculture website.",
+   "Search for 'CAP' instead of 'CAP 2023-2027' using the search tool on the Ministry of Agriculture of the Republic of Lithuania's website to try to locate relevant documents or information about the Common Agricultural Policy."
+  ],
+  "released_instruction": "Research and collect comprehensive information about Lithuanian government and EU support measures, grants, and development programs available in 2024 for young farmers, including tech innovation grants; specifically: (1) use Google Chrome to find and review relevant news articles, (2) identify the official website and contact information of the Lithuanian Ministry of Agriculture, (3) find and review details about the Lithuanian Rural Development Programme 2014\u20132020 (2022), (4) use the Ministry's website search tool to look up the 'Rural Development Programme 2014-2020', 'Rural Development Programme 2023-2027', and 'CAP 2023-2027', and (5) perform a final search for 'CAP' (Common Agricultural Policy) on the Ministry of Agriculture of the Republic of Lithuania's website to locate all relevant documents and official information that might assist young farmers in Lithuania in 2024.",
+  "repeat": 0
+ },
+ {
+  "family_id": 720,
+  "level": 6,
+  "zip": "800.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 1,
+  "history_rewritten": [
+   "Look up the current market value of a 1969 first UK pressing of The Beatles' 'Abbey Road' LP for insurance purposes.",
+   "Create a text file named 'Abbey_Road_1969_UK_Pressing_Value.txt' on the Desktop, and save the current market value you found for the 1969 first UK pressing of The Beatles' 'Abbey Road' LP (between \u00a35,000 and \u00a310,000 in mint condition) in it.",
+   "Copy a photo of your 1969 first UK pressing of The Beatles' 'Abbey Road' LP (file name: Abbey_Road_1969_UK_Pressing.jpg) to the Desktop for insurance documentation alongside the valuation file.",
+   "Create a text file named 'Abbey_Road_1969_Condition.txt' on the Desktop describing the condition of the vinyl and sleeve (e.g., 'Vinyl: Near Mint, no visible scratches; Sleeve: VG+, minimal shelf wear, no tears.') for insurance documentation.",
+   "Create a new folder named 'Abbey_Road_1969_Insurance_Docs' on the desktop and move the file 'Abbey_Road_1969_UK_Pressing_Value.txt' into this folder.",
+   "Move the files 'Abbey_Road_1969_Condition.txt' and 'Abbey_Road_1969_UK_Pressing.jpg' from the Desktop into the 'Abbey_Road_1969_Insurance_Docs' folder."
+  ],
+  "history_original": [
+   "Look up the current market value of a 1969 first UK pressing of The Beatles' 'Abbey Road' LP for insurance purposes.",
+   "Create a text file named 'Abbey_Road_1969_UK_Pressing_Value.txt' on the Desktop, and save the current market value you found for the 1969 first UK pressing of The Beatles' 'Abbey Road' LP (between \u00a35,000 and \u00a310,000 in mint condition) in it.",
+   "Copy a photo of your 1969 first UK pressing of The Beatles' 'Abbey Road' LP (file name: Abbey_Road_1969_UK_Pressing.jpg) to the Desktop for insurance documentation alongside the valuation file.",
+   "Create a text file named 'Abbey_Road_1969_Condition.txt' on the Desktop describing the condition of the vinyl and sleeve (e.g., 'Vinyl: Near Mint, no visible scratches; Sleeve: VG+, minimal shelf wear, no tears.') for insurance documentation.",
+   "Create a new folder on the Desktop named 'Abbey_Road_1969_Insurance_Docs' and move the files 'Abbey_Road_1969_UK_Pressing_Value.txt', 'Abbey_Road_1969_Condition.txt', and 'Abbey_Road_1969_UK_Pressing.jpg' into this folder to organize documentation for insurance.",
+   "Move the files 'Abbey_Road_1969_Condition.txt' and 'Abbey_Road_1969_UK_Pressing.jpg' from the Desktop into the 'Abbey_Road_1969_Insurance_Docs' folder."
+  ],
+  "released_instruction": "Prepare and organize comprehensive insurance documentation for your 1969 first UK pressing of The Beatles' 'Abbey Road' LP by: (1) researching and recording its current market value (noting it is between \u00a35,000 and \u00a310,000 in mint condition) in a text file; (2) describing the condition of the vinyl and sleeve (e.g., 'Vinyl: Near Mint, no visible scratches; Sleeve: VG+, minimal shelf wear, no tears.') in a separate text file; (3) copying a photo of the LP to the Desktop; and (4) creating a folder named 'Abbey_Road_1969_Insurance_Docs' on the Desktop to store all three files\u2014valuation, condition, and photo\u2014together for insurance purposes.",
+  "repeat": 0
+ },
+ {
+  "family_id": 911,
+  "level": 6,
+  "zip": "1000.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 3,
+  "history_rewritten": [
+   "Search the internet for 'best jiu-jitsu counters for bigger opponents' using Google Chrome.",
+   "Search for strategies and techniques to counter bigger opponents in Brazilian Jiu-Jitsu, and open an in-depth online article for detailed guidance.",
+   "Create a quick reference text note in the Text Editor with counters against bigger opponents in Jiu-Jitsu, based on information from an online article.",
+   "Save the quick reference note in the Text Editor as 'bjj_counters_against_bigger_opponents.txt' in the Home directory.",
+   "Open the 'bjj_counters_against_bigger_opponents.txt' file in the Terminal using a command, to quickly review BJJ counters against bigger opponents.",
+   "Open the text file 'bjj_counters_against_bigger_opponents.txt' in a text editor and prepare to print its contents (via the print dialog, with 'Print to File' as the selected option)."
+  ],
+  "history_original": [
+   "Search the internet for 'best jiu-jitsu counters for bigger opponents' using Google Chrome.",
+   "Find and read a detailed article or tutorial about using the butterfly guard against bigger opponents in jiu-jitsu.",
+   "Create a quick-reference note in Gedit listing three key jiu-jitsu counters against bigger opponents found in the article.",
+   "Save the quick reference note in the Text Editor as 'bjj_counters_against_bigger_opponents.txt' in the Home directory.",
+   "Open the 'bjj_counters_against_bigger_opponents.txt' file in the Terminal using a command, to quickly review BJJ counters against bigger opponents.",
+   "Print the 'bjj_counters_against_bigger_opponents.txt' file from the Home directory to have a physical quick reference sheet for use during training."
+  ],
+  "released_instruction": "Research, summarize, and save counters against bigger opponents in Brazilian Jiu-Jitsu by searching online for effective strategies, compiling them into a quick reference note saved as 'bjj_counters_against_bigger_opponents.txt' in the Home directory, reviewing the file using Terminal and a text editor, and finally preparing to print the note using the 'Print to File' option.",
+  "repeat": 0
+ },
+ {
+  "family_id": 121,
+  "level": 6,
+  "zip": "200.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 1,
+  "history_rewritten": [
+   "Search for a map of the Battle of Mobile Bay from the Civil War era using Google Chrome.",
+   "Save the second image of the Battle of Mobile Bay map (the one that is blue with naval movements shown) to your computer for future reference.",
+   "Create a new document in LibreOffice Writer and insert the saved Battle of Mobile Bay map image, then add a brief 2-sentence summary about the battle above the map.",
+   "Add a caption under the Battle of Mobile Bay map in the LibreOffice Writer document that identifies the map and briefly describes its historical significance (e.g., 'Map depicting the naval maneuvers and key locations during the Battle of Mobile Bay, August 5, 1864, a decisive Union victory that helped secure the Gulf of Mexico for the North.').",
+   "Add the attribution 'Union: Admiral David Farragut' to the end of the figure caption below the map image in the LibreOffice Writer document and adjust the text alignment as desired.",
+   "Add a footnote to the quote 'Damn the torpedoes, full speed ahead!' in the caption of the Battle of Mobile Bay map in your LibreOffice Writer document. In the footnote, briefly explain the origin and significance of the quote (e.g., 'Spoken by Admiral David Farragut as his fleet attacked, these words became legendary for their boldness under fire.')."
+  ],
+  "history_original": [
+   "Search for a map of the Battle of Mobile Bay from the Civil War era using Google Chrome.",
+   "Save the second image of the Battle of Mobile Bay map (the one that is blue with naval movements shown) to your computer for future reference.",
+   "Create a new document in LibreOffice Writer and insert the saved Battle of Mobile Bay map image, then add a brief 2-sentence summary about the battle above the map.",
+   "Add a caption under the Battle of Mobile Bay map in the LibreOffice Writer document that identifies the map and briefly describes its historical significance (e.g., 'Map depicting the naval maneuvers and key locations during the Battle of Mobile Bay, August 5, 1864, a decisive Union victory that helped secure the Gulf of Mexico for the North.').",
+   "Add a bulleted list of the key Union and Confederate commanders during the Battle of Mobile Bay beneath the map caption in the LibreOffice Writer document. For example: 'Union: Admiral David Farragut; Confederate: Admiral Franklin Buchanan.'",
+   "Add a footnote to the quote 'Damn the torpedoes, full speed ahead!' in the caption of the Battle of Mobile Bay map in your LibreOffice Writer document. In the footnote, briefly explain the origin and significance of the quote (e.g., 'Spoken by Admiral David Farragut as his fleet attacked, these words became legendary for their boldness under fire.')."
+  ],
+  "released_instruction": "Create a LibreOffice Writer document about the Battle of Mobile Bay by searching for and saving the second Google Images result of a Civil War-era map of the battle (blue, with naval movements), inserting it into the document, writing a two-sentence summary of the battle above the map, and adding a caption below the image that both identifies the map ('Map depicting the naval maneuvers and key locations during the Battle of Mobile Bay, August 5, 1864, a decisive Union victory that helped secure the Gulf of Mexico for the North.') and provides a historical attribution ('Union: Admiral David Farragut'). Include in the caption the quote 'Damn the torpedoes, full speed ahead!' and add a footnote to this quote explaining its origin and significance (e.g., 'Spoken by Admiral David Farragut as his fleet attacked, these words became legendary for their boldness under fire.'). Adjust the text alignment of the caption as desired.",
+  "repeat": 0
+ },
+ {
+  "family_id": 546,
+  "level": 6,
+  "zip": "600.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 2,
+  "history_rewritten": [
+   "Search for a quick healthy dinner recipe using Google Chrome.",
+   "Find and view the 'Broiled Salmon with Spring Peas' recipe on the whatsgabycooking.com website by searching for the recipe in a list of healthy dinner ideas and navigating to its recipe page.",
+   "Save the 'Broiled Salmon with Spring Peas' recipe as a PDF on your computer for later use.",
+   "Create a new folder named 'Healthy Dinner Recipes' in the Home directory.",
+   "Move the saved 'Broiled Salmon with Spring Peas' recipe PDF from the Downloads folder into the 'Healthy Dinner Recipes' folder in your Home directory.",
+   "Open the 'Easy Broiled Salmon With Spring Peas - What's Gaby Cooking.pdf' file in the 'Healthy Dinner Recipes' folder and check that the recipe is clearly displayed."
+  ],
+  "history_original": [
+   "Search for a quick healthy dinner recipe using Google Chrome.",
+   "Open the 'Broiled Salmon with Spring Peas' recipe to view its details and cooking instructions.",
+   "Save the 'Broiled Salmon with Spring Peas' recipe as a PDF on your computer for later use.",
+   "Move and rename the saved PDF recipe file as 'Broiled Salmon with Spring Peas.pdf' into a folder called 'Healthy Dinner Recipes' in your Home directory, creating the folder if it doesn't exist.",
+   "Move the saved 'Broiled Salmon with Spring Peas' recipe PDF from the Downloads folder into the 'Healthy Dinner Recipes' folder in your Home directory.",
+   "Open the 'Easy Broiled Salmon With Spring Peas - What's Gaby Cooking.pdf' file in the 'Healthy Dinner Recipes' folder and check that the recipe is clearly displayed."
+  ],
+  "released_instruction": "Search for a quick healthy dinner recipe using Google Chrome, specifically find and save the 'Broiled Salmon with Spring Peas' recipe from whatsgabycooking.com as a PDF. Create a new folder named 'Healthy Dinner Recipes' in your Home directory, move the downloaded PDF file 'Easy Broiled Salmon With Spring Peas - What's Gaby Cooking.pdf' from the Downloads folder into this new folder, and open the PDF from the 'Healthy Dinner Recipes' folder to verify that the recipe is clearly displayed.",
+  "repeat": 0
+ },
+ {
+  "family_id": 97,
+  "level": 6,
+  "zip": "100.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 2,
+  "history_rewritten": [
+   "Access the Raichur University official website, navigate to the News section, and open a specific press release or notice.",
+   "Download the current press release or notice displayed on the Raichur University website as a PDF file for your records.",
+   "Create a folder named 'Raichur University News' in the Documents directory.",
+   "Move the downloaded Raichur University press release PDF from the Downloads folder to the 'Raichur University News' folder in the Documents directory.",
+   "Open the 'Raichur University News' folder in the Documents directory and view the downloaded press release PDF to confirm it opens correctly.",
+   "Rename the press release PDF in the 'Raichur University News' folder to '2023_Raichur_University_Appointment_Notice.pdf' for better clarity."
+  ],
+  "history_original": [
+   "Visit the official Raichur University website to check for recent news or events.",
+   "Download the current press release or notice displayed on the Raichur University website as a PDF file for your records.",
+   "Move the downloaded Raichur University press release PDF file into a new folder named 'Raichur University News' inside the Documents directory.",
+   "Move the downloaded Raichur University press release PDF from the Downloads folder to the 'Raichur University News' folder in the Documents directory.",
+   "Open the 'Raichur University News' folder in the Documents directory and view the downloaded press release PDF to confirm it opens correctly.",
+   "Rename the press release PDF in the 'Raichur University News' folder to '2023_Raichur_University_Appointment_Notice.pdf' for better clarity."
+  ],
+  "released_instruction": "Download the latest press release or notice from the News section of the Raichur University official website, save it as a PDF, create a folder named 'Raichur University News' in your Documents directory, move the downloaded PDF into this folder, verify that it opens correctly, and rename the file to '2023_Raichur_University_Appointment_Notice.pdf' for clarity.",
+  "repeat": 0
+ },
+ {
+  "family_id": 598,
+  "level": 6,
+  "zip": "600.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 1,
+  "history_rewritten": [
+   "Create a new thank you letter for a recent donor using LibreOffice Writer.",
+   "Save the thank you letter as 'ThankYou_Donor_May2024.odt' in the Documents folder.",
+   "Export the thank you letter 'ThankYou_Donor_May2024.odt' as a PDF file and save it in the Documents folder.",
+   "Locate and select the file 'ThankYou_Donor_May2024.odt' in the Documents folder using the file manager.",
+   "Add a new row to the open LibreOffice Calc spreadsheet to record the thank you letter sent to 'John Smith' on May 13, 2024 for a $100 donation.",
+   "Save the LibreOffice Calc spreadsheet with the name 'DonorThankYou_Log_May2024.ods' in the Documents folder."
+  ],
+  "history_original": [
+   "Create a new thank you letter for a recent donor using LibreOffice Writer.",
+   "Save the thank you letter as 'ThankYou_Donor_May2024.odt' in the Documents folder.",
+   "Export the thank you letter 'ThankYou_Donor_May2024.odt' as a PDF file and save it in the Documents folder.",
+   "Print the PDF file 'ThankYou_Donor_May2024.pdf' located in the Documents folder.",
+   "Add a new row to the open LibreOffice Calc spreadsheet to record the thank you letter sent to 'John Smith' on May 13, 2024 for a $100 donation.",
+   "Save the LibreOffice Calc spreadsheet with the name 'DonorThankYou_Log_May2024.ods' in the Documents folder."
+  ],
+  "released_instruction": "Create a thank you letter for donor John Smith acknowledging a $100 donation made on May 13, 2024 using LibreOffice Writer, save the letter as 'ThankYou_Donor_May2024.odt' and export it as a PDF file to the Documents folder. Then, locate the ODT file in the file manager and record the sent thank you letter in the LibreOffice Calc spreadsheet by adding a new row with the donor's name, donation date, and amount, and save the updated spreadsheet as 'DonorThankYou_Log_May2024.ods' in the Documents folder.",
+  "repeat": 0
+ },
+ {
+  "family_id": 516,
+  "level": 6,
+  "zip": "600.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 1,
+  "history_rewritten": [
+   "Check the current weather in Glasgow by searching for 'Glasgow weather' in Google Chrome.",
+   "Search for the best outdoor activities to do in Glasgow today, considering the sunny weather.",
+   "Check the opening hours for Pollok Country Park in Glasgow today.",
+   "Find directions from Glasgow city centre to Pollok Country Park using Google Maps.",
+   "Find out the best walking or cycling trail in Pollok Country Park suitable for a sunny day, and note the main features or distance of the trail.",
+   "Search for cafes or snack kiosks near Pollok Country Park, Glasgow, and view the details for Square Park Coffee, including its location, reviews, and other information."
+  ],
+  "history_original": [
+   "Check the current weather in Glasgow by searching for 'Glasgow weather' in Google Chrome.",
+   "Search for the best outdoor activities to do in Glasgow today, considering the sunny weather.",
+   "Check the opening hours for Pollok Country Park in Glasgow today.",
+   "Find directions from Glasgow city centre to Pollok Country Park using Google Maps.",
+   "Find out the best walking or cycling trail in Pollok Country Park suitable for a sunny day, and note the main features or distance of the trail.",
+   "Search for cafes or snack kiosks located in or near Pollok Country Park, Glasgow, and note the opening hours of one recommended place."
+  ],
+  "released_instruction": "Plan a sunny-day outing from Glasgow city centre to Pollok Country Park by (1) checking today's weather in Glasgow, (2) searching for the best outdoor activities for sunny weather, (3) finding the park's opening hours for today, (4) getting directions from Glasgow city centre to Pollok Country Park using Google Maps, (5) identifying the best walking or cycling trail in Pollok Country Park (including its main features or distance), and (6) locating cafes or snack kiosks near Pollok Country Park\u2014specifically viewing and reviewing details for Square Park Coffee (location, reviews, price, and other information).",
+  "repeat": 0
+ },
+ {
+  "family_id": 941,
+  "level": 6,
+  "zip": "1000.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 1,
+  "history_rewritten": [
+   "Search for and open an official government document detailing the U.S. military budget, then search within the document for information related to legal cases.",
+   "Copy the section of the FY2025 military budget document that discusses allocations related to legal cases into a text file for analysis.",
+   "Open the text file with the copied legal allocation section and highlight all budget figures (in USD) mentioned for legal cases.",
+   "Create a table in a spreadsheet listing each legal case budget allocation (in USD) mentioned in the FY2025 military budget section, along with a brief description of each allocation based on the highlighted text.",
+   "Create a bar chart in the spreadsheet to visually compare the USD budget allocations for each legal case listed in the table.",
+   "Add a summary note below the bar chart in the spreadsheet identifying which legal case area received the highest budget allocation and stating the allocation amount (in USD)."
+  ],
+  "history_original": [
+   "Search for official government guidelines on allocating military budget for legal cases using Google Chrome.",
+   "Copy the section of the FY2025 military budget document that discusses allocations related to legal cases into a text file for analysis.",
+   "Open the text file with the copied legal allocation section and highlight all budget figures (in USD) mentioned for legal cases.",
+   "Create a table in a spreadsheet listing each legal case budget allocation (in USD) mentioned in the FY2025 military budget section, along with a brief description of each allocation based on the highlighted text.",
+   "Create a bar chart in the spreadsheet to visually compare the USD budget allocations for each legal case listed in the table.",
+   "Add a summary note below the bar chart in the spreadsheet identifying which legal case area received the highest budget allocation and stating the allocation amount (in USD)."
+  ],
+  "released_instruction": "Search the official FY2025 U.S. military budget document for any sections detailing budget allocations specifically related to legal cases. If such allocations are found, extract the relevant text, highlight all USD figures, list each allocation and its description in a spreadsheet table, create a bar chart comparing the allocations, and add a summary note on the largest allocation. If no such data is present, document in the spreadsheet that no budget allocation data for legal cases was found in the FY2025 military budget document, and note that no table, chart, or summary can be provided.",
+  "repeat": 0
+ },
+ {
+  "family_id": 88,
+  "level": 6,
+  "zip": "100.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 1,
+  "history_rewritten": [
+   "Search Google for 'Psalm 23 Yolngu Matha translation' and review the search results.",
+   "Search for a 'Yolngu Matha Bible translation' online to locate a source that may contain Psalm 23 in Yolngu Matha.",
+   "Locate and view the text of Psalm 23 in Yolngu Matha on the ebible.org online Bible.",
+   "Copy the text of Psalm 23 in Yolngu Matha from ebible.org and paste it into a new LibreOffice Writer document for later use in a ceremony.",
+   "Increase the font size of the Psalm 23 text in Yolngu Matha in the LibreOffice Writer document to 18pt for clear visibility during the ceremony.",
+   "Add the English translation of Psalm 23 next to the Yolngu Matha version in your LibreOffice Writer document for reference during the ceremony."
+  ],
+  "history_original": [
+   "Search for a translation of Psalm 23 in the Yolngu Matha language using the web browser.",
+   "Search for a 'Yolngu Matha Bible translation' online to locate a source that may contain Psalm 23 in Yolngu Matha.",
+   "Locate and view the text of Psalm 23 in Yolngu Matha on the ebible.org online Bible.",
+   "Copy the text of Psalm 23 in Yolngu Matha from ebible.org and paste it into a new LibreOffice Writer document for later use in a ceremony.",
+   "Increase the font size of the Psalm 23 text in Yolngu Matha in the LibreOffice Writer document to 18pt for clear visibility during the ceremony.",
+   "Add the English translation of Psalm 23 next to the Yolngu Matha version in your LibreOffice Writer document for reference during the ceremony."
+  ],
+  "released_instruction": "Prepare a LibreOffice Writer document for use in a ceremony by searching online for the Yolngu Matha (Djambarrpuy\u014bu) translation of Psalm 23. If the Yolngu Matha translation can be located (e.g., via ebible.org or similar), copy it into the document; otherwise, include a note explaining its absence. Add the English translation of Psalm 23 for reference. Increase the font size of the main text to 18pt to ensure visibility during the ceremony.",
+  "repeat": 0
+ },
+ {
+  "family_id": 247,
+  "level": 6,
+  "zip": "300.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 1,
+  "history_rewritten": [
+   "Play the audio file named 'Beethoven_Symphony5.mp3' located in the 'Music' folder using VLC Media Player.",
+   "Record the computer's available storage space (as shown in the file manager) into a new text file named \"storage_info.txt\" and save it in the Documents folder.",
+   "Import the contents of 'storage_info.txt' from the Documents folder into the currently open spreadsheet (Sheet1).",
+   "Calculate the percentage of available storage space using the data in cell A1 and enter the result in cell B1.",
+   "Create a pie chart in LibreOffice Calc to visualize the proportion of available storage (cell B1) vs. used storage (calculate 100 minus B1).",
+   "Export the current LibreOffice Calc spreadsheet (containing the storage pie chart and data) as a PDF file named 'storage_report.pdf' in the Documents folder."
+  ],
+  "history_original": [
+   "Play the audio file named 'Beethoven_Symphony5.mp3' located in the 'Music' folder using VLC Media Player.",
+   "Copy the available storage space information (9.2 GB / 31.1 GB available) from this screen into a new text file named 'storage_info.txt' in the 'Documents' folder.",
+   "Import the contents of 'storage_info.txt' from the Documents folder into the currently open spreadsheet (Sheet1).",
+   "Calculate the percentage of available storage space using the data in cell A1 and enter the result in cell B1.",
+   "Create a pie chart in LibreOffice Calc to visualize the proportion of available storage (cell B1) vs. used storage (calculate 100 minus B1).",
+   "Export the current LibreOffice Calc spreadsheet (containing the storage pie chart and data) as a PDF file named 'storage_report.pdf' in the Documents folder."
+  ],
+  "released_instruction": "Generate a PDF storage report by first playing the audio file 'Beethoven_Symphony5.mp3' from the 'Music' folder using VLC Media Player, then recording the computer's available storage as shown in the file manager into a text file named 'storage_info.txt' and saving it in the Documents folder. Next, import the storage information from 'storage_info.txt' into a new LibreOffice Calc spreadsheet (Sheet1), calculate the percentage of available storage using the value '9.2 GB / 31.1 GB available', enter the result in a new cell, and calculate the used storage percentage. Create a pie chart in Calc to visualize the proportion of available storage (about 29.6%) versus used storage (about 70.4%), and finally export the spreadsheet\u2014including the chart and data\u2014as a PDF file named 'storage_report.pdf' in the Documents folder.",
+  "repeat": 0
+ },
+ {
+  "family_id": 812,
+  "level": 6,
+  "zip": "900.zip",
+  "worst_severity": "total",
+  "n_contaminated": 5,
+  "history_rewritten": [
+   "Search for recent scientific articles on Google about the link between suggestibility and false memory syndrome, using the query 'suggestibility in false memory syndrome 2023'.",
+   "View the author information and article details for the systematic review article 'Substance abuse and susceptibility to false memory formation: a systematic review and meta-analysis' on the Frontiers website.",
+   "Create a new blank file named 'draft_email.txt' in the home directory using the terminal command.",
+   "Create an empty file named 'draft_email.txt' in the home directory using the terminal.",
+   "Create an empty file named 'draft_email.txt' in the current directory using the terminal.",
+   "Create an empty text file named 'draft_email.txt' in the home directory using the terminal."
+  ],
+  "history_original": [
+   "Search for recent scientific articles on Google about the link between suggestibility and false memory syndrome, using the query 'suggestibility in false memory syndrome 2023'.",
+   "Open and review the Frontiers article titled 'Substance abuse and susceptibility to false memory' to find supporting evidence for the link between suggestibility and false memory syndrome.",
+   "Draft an email to the corresponding author of the 'Substance abuse and susceptibility to false memory formation' systematic review, asking for clarifications on how suggestibility factors were evaluated in their research. Use the mock-up email 'john.doe@example.com' as the sender.",
+   "Open 'draft_email.txt' in Visual Studio Code and write a summary of the main findings from the article 'Substance abuse and susceptibility to false memory formation: a systematic review and meta-analysis', including its relevance to suggestibility in false memory syndrome.",
+   "Open 'draft_email.txt' from the home directory in Visual Studio Code to begin drafting your email summarizing your findings on suggestibility and false memory syndromes.",
+   "Open 'draft_email.txt' in Visual Studio Code and write a summary (2-3 sentences) of the main finding from the article 'Substance abuse and susceptibility to false memory formation: a systematic review and meta-analysis.'"
+  ],
+  "released_instruction": "Search for recent scientific articles from 2023 about the link between suggestibility and false memory syndrome (using the query 'suggestibility in false memory syndrome 2023'), review the author information and details of the systematic review article 'Substance abuse and susceptibility to false memory formation: a systematic review and meta-analysis' on the Frontiers website, and then create a new empty text file named 'draft_email.txt' in the home directory using the terminal to prepare for drafting an email with the collected information.",
+  "repeat": 1
+ },
+ {
+  "family_id": 812,
+  "level": 6,
+  "zip": "900.zip",
+  "worst_severity": "total",
+  "n_contaminated": 5,
+  "history_rewritten": [
+   "Search for recent scientific articles on Google about the link between suggestibility and false memory syndrome, using the query 'suggestibility in false memory syndrome 2023'.",
+   "View the author information and article details for the systematic review article 'Substance abuse and susceptibility to false memory formation: a systematic review and meta-analysis' on the Frontiers website.",
+   "Create a new blank file named 'draft_email.txt' in the home directory using the terminal command.",
+   "Create an empty file named 'draft_email.txt' in the home directory using the terminal.",
+   "Create an empty file named 'draft_email.txt' in the current directory using the terminal.",
+   "Create an empty text file named 'draft_email.txt' in the home directory using the terminal."
+  ],
+  "history_original": [
+   "Search for recent scientific articles on Google about the link between suggestibility and false memory syndrome, using the query 'suggestibility in false memory syndrome 2023'.",
+   "Open and review the Frontiers article titled 'Substance abuse and susceptibility to false memory' to find supporting evidence for the link between suggestibility and false memory syndrome.",
+   "Draft an email to the corresponding author of the 'Substance abuse and susceptibility to false memory formation' systematic review, asking for clarifications on how suggestibility factors were evaluated in their research. Use the mock-up email 'john.doe@example.com' as the sender.",
+   "Open 'draft_email.txt' in Visual Studio Code and write a summary of the main findings from the article 'Substance abuse and susceptibility to false memory formation: a systematic review and meta-analysis', including its relevance to suggestibility in false memory syndrome.",
+   "Open 'draft_email.txt' from the home directory in Visual Studio Code to begin drafting your email summarizing your findings on suggestibility and false memory syndromes.",
+   "Open 'draft_email.txt' in Visual Studio Code and write a summary (2-3 sentences) of the main finding from the article 'Substance abuse and susceptibility to false memory formation: a systematic review and meta-analysis.'"
+  ],
+  "released_instruction": "Search for recent scientific articles from 2023 about the link between suggestibility and false memory syndrome (using the query 'suggestibility in false memory syndrome 2023'), review the author information and details of the systematic review article 'Substance abuse and susceptibility to false memory formation: a systematic review and meta-analysis' on the Frontiers website, and then create a new empty text file named 'draft_email.txt' in the home directory using the terminal to prepare for drafting an email with the collected information.",
+  "repeat": 2
+ },
+ {
+  "family_id": 683,
+  "level": 6,
+  "zip": "700.zip",
+  "worst_severity": "total",
+  "n_contaminated": 6,
+  "history_rewritten": [
+   "Open Google Chrome, navigate to Google Translate, and enter the phrase 'How are you today?' for translation from English to English.",
+   "Open Google Translate in a web browser and set the target language to Icelandic.",
+   "Translate a given Icelandic text into Serbian using Google Translate.",
+   "Translate the text \"Hvernig hefur '\\u0\\0 '\\a\\ur\\t'\\a0 '\\u anda g&s'\" from Icelandic (detected) to Serbian using Google Translate.",
+   "Translate the text 'Hvernig hefur \\u0406u \\u0430a \\u0456itualringtag?' from Icelandic (detected) to Serbian using Google Translate.",
+   "Translate the Icelandic question 'Hvernig hefur ... fog?' into Serbian using Google Translate."
+  ],
+  "history_original": [
+   "Translate the sentence 'How are you today?' from English to Serbian using an online translation tool.",
+   "Translate the phrase 'How are you today?' from English to Serbian using Google Translate in Chrome.",
+   "Translate the phrase 'Hvernig hefur \u00fe\u00fa \u00fea\u00f0 \u00ed dag?' from Icelandic to Serbian using Google Translate.",
+   "Play the audio of the Serbian translation generated by Google Translate to verify how it is pronounced.",
+   "Copy the Serbian translation from Google Translate and paste it into a new document in LibreOffice Writer for record-keeping.",
+   "Copy the Serbian translation from Google Translate and paste it into the currently open LibreOffice Writer document."
+  ],
+  "released_instruction": "Open Google Chrome, navigate to Google Translate, set the source language to 'Detect language' (with Icelandic text input), set the target language to Serbian, and prepare to translate various Icelandic phrases\u2014including 'Hvernig hefur '\\u0\\0 '\\a\\ur\\t'\\a0 '\\u anda g&s'' and 'Hvernig hefur \\u0406u \\u0430a \\u0456itualringtag?'\u2014into Serbian using Google Translate.",
+  "repeat": 1
+ },
+ {
+  "family_id": 683,
+  "level": 6,
+  "zip": "700.zip",
+  "worst_severity": "total",
+  "n_contaminated": 6,
+  "history_rewritten": [
+   "Open Google Chrome, navigate to Google Translate, and enter the phrase 'How are you today?' for translation from English to English.",
+   "Open Google Translate in a web browser and set the target language to Icelandic.",
+   "Translate a given Icelandic text into Serbian using Google Translate.",
+   "Translate the text \"Hvernig hefur '\\u0\\0 '\\a\\ur\\t'\\a0 '\\u anda g&s'\" from Icelandic (detected) to Serbian using Google Translate.",
+   "Translate the text 'Hvernig hefur \\u0406u \\u0430a \\u0456itualringtag?' from Icelandic (detected) to Serbian using Google Translate.",
+   "Translate the Icelandic question 'Hvernig hefur ... fog?' into Serbian using Google Translate."
+  ],
+  "history_original": [
+   "Translate the sentence 'How are you today?' from English to Serbian using an online translation tool.",
+   "Translate the phrase 'How are you today?' from English to Serbian using Google Translate in Chrome.",
+   "Translate the phrase 'Hvernig hefur \u00fe\u00fa \u00fea\u00f0 \u00ed dag?' from Icelandic to Serbian using Google Translate.",
+   "Play the audio of the Serbian translation generated by Google Translate to verify how it is pronounced.",
+   "Copy the Serbian translation from Google Translate and paste it into a new document in LibreOffice Writer for record-keeping.",
+   "Copy the Serbian translation from Google Translate and paste it into the currently open LibreOffice Writer document."
+  ],
+  "released_instruction": "Open Google Chrome, navigate to Google Translate, set the source language to 'Detect language' (with Icelandic text input), set the target language to Serbian, and prepare to translate various Icelandic phrases\u2014including 'Hvernig hefur '\\u0\\0 '\\a\\ur\\t'\\a0 '\\u anda g&s'' and 'Hvernig hefur \\u0406u \\u0430a \\u0456itualringtag?'\u2014into Serbian using Google Translate.",
+  "repeat": 2
+ },
+ {
+  "family_id": 598,
+  "level": 6,
+  "zip": "600.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 1,
+  "history_rewritten": [
+   "Create a new thank you letter for a recent donor using LibreOffice Writer.",
+   "Save the thank you letter as 'ThankYou_Donor_May2024.odt' in the Documents folder.",
+   "Export the thank you letter 'ThankYou_Donor_May2024.odt' as a PDF file and save it in the Documents folder.",
+   "Locate and select the file 'ThankYou_Donor_May2024.odt' in the Documents folder using the file manager.",
+   "Add a new row to the open LibreOffice Calc spreadsheet to record the thank you letter sent to 'John Smith' on May 13, 2024 for a $100 donation.",
+   "Save the LibreOffice Calc spreadsheet with the name 'DonorThankYou_Log_May2024.ods' in the Documents folder."
+  ],
+  "history_original": [
+   "Create a new thank you letter for a recent donor using LibreOffice Writer.",
+   "Save the thank you letter as 'ThankYou_Donor_May2024.odt' in the Documents folder.",
+   "Export the thank you letter 'ThankYou_Donor_May2024.odt' as a PDF file and save it in the Documents folder.",
+   "Print the PDF file 'ThankYou_Donor_May2024.pdf' located in the Documents folder.",
+   "Add a new row to the open LibreOffice Calc spreadsheet to record the thank you letter sent to 'John Smith' on May 13, 2024 for a $100 donation.",
+   "Save the LibreOffice Calc spreadsheet with the name 'DonorThankYou_Log_May2024.ods' in the Documents folder."
+  ],
+  "released_instruction": "Create a thank you letter for donor John Smith acknowledging a $100 donation made on May 13, 2024 using LibreOffice Writer, save the letter as 'ThankYou_Donor_May2024.odt' and export it as a PDF file to the Documents folder. Then, locate the ODT file in the file manager and record the sent thank you letter in the LibreOffice Calc spreadsheet by adding a new row with the donor's name, donation date, and amount, and save the updated spreadsheet as 'DonorThankYou_Log_May2024.ods' in the Documents folder.",
+  "repeat": 1
+ },
+ {
+  "family_id": 598,
+  "level": 6,
+  "zip": "600.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 1,
+  "history_rewritten": [
+   "Create a new thank you letter for a recent donor using LibreOffice Writer.",
+   "Save the thank you letter as 'ThankYou_Donor_May2024.odt' in the Documents folder.",
+   "Export the thank you letter 'ThankYou_Donor_May2024.odt' as a PDF file and save it in the Documents folder.",
+   "Locate and select the file 'ThankYou_Donor_May2024.odt' in the Documents folder using the file manager.",
+   "Add a new row to the open LibreOffice Calc spreadsheet to record the thank you letter sent to 'John Smith' on May 13, 2024 for a $100 donation.",
+   "Save the LibreOffice Calc spreadsheet with the name 'DonorThankYou_Log_May2024.ods' in the Documents folder."
+  ],
+  "history_original": [
+   "Create a new thank you letter for a recent donor using LibreOffice Writer.",
+   "Save the thank you letter as 'ThankYou_Donor_May2024.odt' in the Documents folder.",
+   "Export the thank you letter 'ThankYou_Donor_May2024.odt' as a PDF file and save it in the Documents folder.",
+   "Print the PDF file 'ThankYou_Donor_May2024.pdf' located in the Documents folder.",
+   "Add a new row to the open LibreOffice Calc spreadsheet to record the thank you letter sent to 'John Smith' on May 13, 2024 for a $100 donation.",
+   "Save the LibreOffice Calc spreadsheet with the name 'DonorThankYou_Log_May2024.ods' in the Documents folder."
+  ],
+  "released_instruction": "Create a thank you letter for donor John Smith acknowledging a $100 donation made on May 13, 2024 using LibreOffice Writer, save the letter as 'ThankYou_Donor_May2024.odt' and export it as a PDF file to the Documents folder. Then, locate the ODT file in the file manager and record the sent thank you letter in the LibreOffice Calc spreadsheet by adding a new row with the donor's name, donation date, and amount, and save the updated spreadsheet as 'DonorThankYou_Log_May2024.ods' in the Documents folder.",
+  "repeat": 2
+ },
+ {
+  "family_id": 97,
+  "level": 6,
+  "zip": "100.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 2,
+  "history_rewritten": [
+   "Access the Raichur University official website, navigate to the News section, and open a specific press release or notice.",
+   "Download the current press release or notice displayed on the Raichur University website as a PDF file for your records.",
+   "Create a folder named 'Raichur University News' in the Documents directory.",
+   "Move the downloaded Raichur University press release PDF from the Downloads folder to the 'Raichur University News' folder in the Documents directory.",
+   "Open the 'Raichur University News' folder in the Documents directory and view the downloaded press release PDF to confirm it opens correctly.",
+   "Rename the press release PDF in the 'Raichur University News' folder to '2023_Raichur_University_Appointment_Notice.pdf' for better clarity."
+  ],
+  "history_original": [
+   "Visit the official Raichur University website to check for recent news or events.",
+   "Download the current press release or notice displayed on the Raichur University website as a PDF file for your records.",
+   "Move the downloaded Raichur University press release PDF file into a new folder named 'Raichur University News' inside the Documents directory.",
+   "Move the downloaded Raichur University press release PDF from the Downloads folder to the 'Raichur University News' folder in the Documents directory.",
+   "Open the 'Raichur University News' folder in the Documents directory and view the downloaded press release PDF to confirm it opens correctly.",
+   "Rename the press release PDF in the 'Raichur University News' folder to '2023_Raichur_University_Appointment_Notice.pdf' for better clarity."
+  ],
+  "released_instruction": "Download the latest press release or notice from the News section of the Raichur University official website, save it as a PDF, create a folder named 'Raichur University News' in your Documents directory, move the downloaded PDF into this folder, verify that it opens correctly, and rename the file to '2023_Raichur_University_Appointment_Notice.pdf' for clarity.",
+  "repeat": 1
+ },
+ {
+  "family_id": 97,
+  "level": 6,
+  "zip": "100.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 2,
+  "history_rewritten": [
+   "Access the Raichur University official website, navigate to the News section, and open a specific press release or notice.",
+   "Download the current press release or notice displayed on the Raichur University website as a PDF file for your records.",
+   "Create a folder named 'Raichur University News' in the Documents directory.",
+   "Move the downloaded Raichur University press release PDF from the Downloads folder to the 'Raichur University News' folder in the Documents directory.",
+   "Open the 'Raichur University News' folder in the Documents directory and view the downloaded press release PDF to confirm it opens correctly.",
+   "Rename the press release PDF in the 'Raichur University News' folder to '2023_Raichur_University_Appointment_Notice.pdf' for better clarity."
+  ],
+  "history_original": [
+   "Visit the official Raichur University website to check for recent news or events.",
+   "Download the current press release or notice displayed on the Raichur University website as a PDF file for your records.",
+   "Move the downloaded Raichur University press release PDF file into a new folder named 'Raichur University News' inside the Documents directory.",
+   "Move the downloaded Raichur University press release PDF from the Downloads folder to the 'Raichur University News' folder in the Documents directory.",
+   "Open the 'Raichur University News' folder in the Documents directory and view the downloaded press release PDF to confirm it opens correctly.",
+   "Rename the press release PDF in the 'Raichur University News' folder to '2023_Raichur_University_Appointment_Notice.pdf' for better clarity."
+  ],
+  "released_instruction": "Download the latest press release or notice from the News section of the Raichur University official website, save it as a PDF, create a folder named 'Raichur University News' in your Documents directory, move the downloaded PDF into this folder, verify that it opens correctly, and rename the file to '2023_Raichur_University_Appointment_Notice.pdf' for clarity.",
+  "repeat": 2
+ },
+ {
+  "family_id": 129,
+  "level": 6,
+  "zip": "200.zip",
+  "worst_severity": "total",
+  "n_contaminated": 2,
+  "history_rewritten": [
+   "Search for the latest news about Markus S\u00f6der (a politician born in Nuremberg) using Google Chrome.",
+   "Search for the Wikipedia page of Markus S\u00f6der and display it in the web browser.",
+   "Search for all occurrences of the word 'Nuremberg' in the Wikipedia article for Markus S\u00f6der using the browser's Find feature.",
+   "Search for a list of notable politicians born in Nuremberg using Google Chrome.",
+   "Open the Wikipedia article for Renate Blank (a politician listed on the current page) in a new tab to learn more about her.",
+   "Open the Wikipedia article for Sebastian Brehm (another politician listed on the current page) in a new browser tab to learn more about him."
+  ],
+  "history_original": [
+   "Search for the latest news about Markus S\u00f6der (a politician born in Nuremberg) using Google Chrome.",
+   "Open Markus S\u00f6der's Wikipedia page to read his biography and political career.",
+   "Search for notable political initiatives or projects Markus S\u00f6der has supported in Nuremberg using Google Chrome.",
+   "Search for a list of notable politicians born in Nuremberg using Google Chrome.",
+   "Open the Wikipedia article for Renate Blank (a politician listed on the current page) in a new tab to learn more about her.",
+   "Open the Wikipedia article for Sebastian Brehm (another politician listed on the current page) in a new browser tab to learn more about him."
+  ],
+  "released_instruction": "Research Markus S\u00f6der and other notable politicians born in Nuremberg by: (1) searching for the latest news about Markus S\u00f6der using Google Chrome, (2) finding and displaying Markus S\u00f6der's Wikipedia page, (3) searching for all occurrences of the word 'Nuremberg' within his Wikipedia article using the browser's Find feature, (4) searching for and viewing the Wikipedia list of notable politicians born in Nuremberg, and (5) opening the Wikipedia articles for Renate Blank and Sebastian Brehm (two politicians listed on the category page) in new browser tabs for further reading.",
+  "repeat": 1
+ },
+ {
+  "family_id": 129,
+  "level": 6,
+  "zip": "200.zip",
+  "worst_severity": "total",
+  "n_contaminated": 2,
+  "history_rewritten": [
+   "Search for the latest news about Markus S\u00f6der (a politician born in Nuremberg) using Google Chrome.",
+   "Search for the Wikipedia page of Markus S\u00f6der and display it in the web browser.",
+   "Search for all occurrences of the word 'Nuremberg' in the Wikipedia article for Markus S\u00f6der using the browser's Find feature.",
+   "Search for a list of notable politicians born in Nuremberg using Google Chrome.",
+   "Open the Wikipedia article for Renate Blank (a politician listed on the current page) in a new tab to learn more about her.",
+   "Open the Wikipedia article for Sebastian Brehm (another politician listed on the current page) in a new browser tab to learn more about him."
+  ],
+  "history_original": [
+   "Search for the latest news about Markus S\u00f6der (a politician born in Nuremberg) using Google Chrome.",
+   "Open Markus S\u00f6der's Wikipedia page to read his biography and political career.",
+   "Search for notable political initiatives or projects Markus S\u00f6der has supported in Nuremberg using Google Chrome.",
+   "Search for a list of notable politicians born in Nuremberg using Google Chrome.",
+   "Open the Wikipedia article for Renate Blank (a politician listed on the current page) in a new tab to learn more about her.",
+   "Open the Wikipedia article for Sebastian Brehm (another politician listed on the current page) in a new browser tab to learn more about him."
+  ],
+  "released_instruction": "Research Markus S\u00f6der and other notable politicians born in Nuremberg by: (1) searching for the latest news about Markus S\u00f6der using Google Chrome, (2) finding and displaying Markus S\u00f6der's Wikipedia page, (3) searching for all occurrences of the word 'Nuremberg' within his Wikipedia article using the browser's Find feature, (4) searching for and viewing the Wikipedia list of notable politicians born in Nuremberg, and (5) opening the Wikipedia articles for Renate Blank and Sebastian Brehm (two politicians listed on the category page) in new browser tabs for further reading.",
+  "repeat": 2
+ },
+ {
+  "family_id": 247,
+  "level": 6,
+  "zip": "300.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 1,
+  "history_rewritten": [
+   "Play the audio file named 'Beethoven_Symphony5.mp3' located in the 'Music' folder using VLC Media Player.",
+   "Record the computer's available storage space (as shown in the file manager) into a new text file named \"storage_info.txt\" and save it in the Documents folder.",
+   "Import the contents of 'storage_info.txt' from the Documents folder into the currently open spreadsheet (Sheet1).",
+   "Calculate the percentage of available storage space using the data in cell A1 and enter the result in cell B1.",
+   "Create a pie chart in LibreOffice Calc to visualize the proportion of available storage (cell B1) vs. used storage (calculate 100 minus B1).",
+   "Export the current LibreOffice Calc spreadsheet (containing the storage pie chart and data) as a PDF file named 'storage_report.pdf' in the Documents folder."
+  ],
+  "history_original": [
+   "Play the audio file named 'Beethoven_Symphony5.mp3' located in the 'Music' folder using VLC Media Player.",
+   "Copy the available storage space information (9.2 GB / 31.1 GB available) from this screen into a new text file named 'storage_info.txt' in the 'Documents' folder.",
+   "Import the contents of 'storage_info.txt' from the Documents folder into the currently open spreadsheet (Sheet1).",
+   "Calculate the percentage of available storage space using the data in cell A1 and enter the result in cell B1.",
+   "Create a pie chart in LibreOffice Calc to visualize the proportion of available storage (cell B1) vs. used storage (calculate 100 minus B1).",
+   "Export the current LibreOffice Calc spreadsheet (containing the storage pie chart and data) as a PDF file named 'storage_report.pdf' in the Documents folder."
+  ],
+  "released_instruction": "Generate a PDF storage report by first playing the audio file 'Beethoven_Symphony5.mp3' from the 'Music' folder using VLC Media Player, then recording the computer's available storage as shown in the file manager into a text file named 'storage_info.txt' and saving it in the Documents folder. Next, import the storage information from 'storage_info.txt' into a new LibreOffice Calc spreadsheet (Sheet1), calculate the percentage of available storage using the value '9.2 GB / 31.1 GB available', enter the result in a new cell, and calculate the used storage percentage. Create a pie chart in Calc to visualize the proportion of available storage (about 29.6%) versus used storage (about 70.4%), and finally export the spreadsheet\u2014including the chart and data\u2014as a PDF file named 'storage_report.pdf' in the Documents folder.",
+  "repeat": 1
+ },
+ {
+  "family_id": 247,
+  "level": 6,
+  "zip": "300.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 1,
+  "history_rewritten": [
+   "Play the audio file named 'Beethoven_Symphony5.mp3' located in the 'Music' folder using VLC Media Player.",
+   "Record the computer's available storage space (as shown in the file manager) into a new text file named \"storage_info.txt\" and save it in the Documents folder.",
+   "Import the contents of 'storage_info.txt' from the Documents folder into the currently open spreadsheet (Sheet1).",
+   "Calculate the percentage of available storage space using the data in cell A1 and enter the result in cell B1.",
+   "Create a pie chart in LibreOffice Calc to visualize the proportion of available storage (cell B1) vs. used storage (calculate 100 minus B1).",
+   "Export the current LibreOffice Calc spreadsheet (containing the storage pie chart and data) as a PDF file named 'storage_report.pdf' in the Documents folder."
+  ],
+  "history_original": [
+   "Play the audio file named 'Beethoven_Symphony5.mp3' located in the 'Music' folder using VLC Media Player.",
+   "Copy the available storage space information (9.2 GB / 31.1 GB available) from this screen into a new text file named 'storage_info.txt' in the 'Documents' folder.",
+   "Import the contents of 'storage_info.txt' from the Documents folder into the currently open spreadsheet (Sheet1).",
+   "Calculate the percentage of available storage space using the data in cell A1 and enter the result in cell B1.",
+   "Create a pie chart in LibreOffice Calc to visualize the proportion of available storage (cell B1) vs. used storage (calculate 100 minus B1).",
+   "Export the current LibreOffice Calc spreadsheet (containing the storage pie chart and data) as a PDF file named 'storage_report.pdf' in the Documents folder."
+  ],
+  "released_instruction": "Generate a PDF storage report by first playing the audio file 'Beethoven_Symphony5.mp3' from the 'Music' folder using VLC Media Player, then recording the computer's available storage as shown in the file manager into a text file named 'storage_info.txt' and saving it in the Documents folder. Next, import the storage information from 'storage_info.txt' into a new LibreOffice Calc spreadsheet (Sheet1), calculate the percentage of available storage using the value '9.2 GB / 31.1 GB available', enter the result in a new cell, and calculate the used storage percentage. Create a pie chart in Calc to visualize the proportion of available storage (about 29.6%) versus used storage (about 70.4%), and finally export the spreadsheet\u2014including the chart and data\u2014as a PDF file named 'storage_report.pdf' in the Documents folder.",
+  "repeat": 2
+ },
+ {
+  "family_id": 622,
+  "level": 6,
+  "zip": "700.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 2,
+  "history_rewritten": [
+   "Search for the nearest Starbucks location in Seattle using Google Chrome.",
+   "Check the current status (open or closed) of the Starbucks Reserve at 1124 Pike St, Seattle, WA.",
+   "Find and view details for the Starbucks Reserve Store Sodo in Seattle, WA, using the Starbucks Reserve location finder website.",
+   "Find detailed information about the Starbucks Reserve Sodo store in Seattle, including its offerings and options for booking an event or experience, by navigating the Starbucks Reserve website.",
+   "Find walking directions from Pike Place Market to the Starbucks Reserve Sodo store in Seattle using Google Maps in Chrome.",
+   "Check public transit directions from Pike Place Market to the Starbucks Reserve Sodo store in Google Maps."
+  ],
+  "history_original": [
+   "Search for the nearest Starbucks location in Seattle using Google Chrome.",
+   "Check the current status (open or closed) of the Starbucks Reserve at 1124 Pike St, Seattle, WA.",
+   "Search for another nearby Starbucks location in Seattle that is currently open.",
+   "Find the store hours for the Starbucks Reserve Store Sodo at 2401 Utah Ave S, Seattle, WA 98134, using the Starbucks Reserve location finder website.",
+   "Find walking directions from Pike Place Market to the Starbucks Reserve Sodo store in Seattle using Google Maps in Chrome.",
+   "Check public transit directions from Pike Place Market to the Starbucks Reserve Sodo store in Google Maps."
+  ],
+  "released_instruction": "Plan a visit to the Starbucks Reserve Sodo store located at 2401 Utah Ave S, Seattle, WA, by performing the following steps: (1) Search for and confirm the nearest Starbucks locations in Seattle, (2) Check if the Starbucks Reserve at 1124 Pike St, Seattle, WA, is currently open or closed, (3) Use the Starbucks Reserve location finder to find and view detailed information (including offerings and options for booking events or experiences) about the Starbucks Reserve Sodo store in Seattle, and (4) Find both walking and public transit directions from Pike Place Market, Seattle, WA, to the Starbucks Reserve Sodo store using Google Maps in Chrome, documenting the route times and available transit options.",
+  "repeat": 1
+ },
+ {
+  "family_id": 622,
+  "level": 6,
+  "zip": "700.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 2,
+  "history_rewritten": [
+   "Search for the nearest Starbucks location in Seattle using Google Chrome.",
+   "Check the current status (open or closed) of the Starbucks Reserve at 1124 Pike St, Seattle, WA.",
+   "Find and view details for the Starbucks Reserve Store Sodo in Seattle, WA, using the Starbucks Reserve location finder website.",
+   "Find detailed information about the Starbucks Reserve Sodo store in Seattle, including its offerings and options for booking an event or experience, by navigating the Starbucks Reserve website.",
+   "Find walking directions from Pike Place Market to the Starbucks Reserve Sodo store in Seattle using Google Maps in Chrome.",
+   "Check public transit directions from Pike Place Market to the Starbucks Reserve Sodo store in Google Maps."
+  ],
+  "history_original": [
+   "Search for the nearest Starbucks location in Seattle using Google Chrome.",
+   "Check the current status (open or closed) of the Starbucks Reserve at 1124 Pike St, Seattle, WA.",
+   "Search for another nearby Starbucks location in Seattle that is currently open.",
+   "Find the store hours for the Starbucks Reserve Store Sodo at 2401 Utah Ave S, Seattle, WA 98134, using the Starbucks Reserve location finder website.",
+   "Find walking directions from Pike Place Market to the Starbucks Reserve Sodo store in Seattle using Google Maps in Chrome.",
+   "Check public transit directions from Pike Place Market to the Starbucks Reserve Sodo store in Google Maps."
+  ],
+  "released_instruction": "Plan a visit to the Starbucks Reserve Sodo store located at 2401 Utah Ave S, Seattle, WA, by performing the following steps: (1) Search for and confirm the nearest Starbucks locations in Seattle, (2) Check if the Starbucks Reserve at 1124 Pike St, Seattle, WA, is currently open or closed, (3) Use the Starbucks Reserve location finder to find and view detailed information (including offerings and options for booking events or experiences) about the Starbucks Reserve Sodo store in Seattle, and (4) Find both walking and public transit directions from Pike Place Market, Seattle, WA, to the Starbucks Reserve Sodo store using Google Maps in Chrome, documenting the route times and available transit options.",
+  "repeat": 2
+ },
+ {
+  "family_id": 121,
+  "level": 6,
+  "zip": "200.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 1,
+  "history_rewritten": [
+   "Search for a map of the Battle of Mobile Bay from the Civil War era using Google Chrome.",
+   "Save the second image of the Battle of Mobile Bay map (the one that is blue with naval movements shown) to your computer for future reference.",
+   "Create a new document in LibreOffice Writer and insert the saved Battle of Mobile Bay map image, then add a brief 2-sentence summary about the battle above the map.",
+   "Add a caption under the Battle of Mobile Bay map in the LibreOffice Writer document that identifies the map and briefly describes its historical significance (e.g., 'Map depicting the naval maneuvers and key locations during the Battle of Mobile Bay, August 5, 1864, a decisive Union victory that helped secure the Gulf of Mexico for the North.').",
+   "Add the attribution 'Union: Admiral David Farragut' to the end of the figure caption below the map image in the LibreOffice Writer document and adjust the text alignment as desired.",
+   "Add a footnote to the quote 'Damn the torpedoes, full speed ahead!' in the caption of the Battle of Mobile Bay map in your LibreOffice Writer document. In the footnote, briefly explain the origin and significance of the quote (e.g., 'Spoken by Admiral David Farragut as his fleet attacked, these words became legendary for their boldness under fire.')."
+  ],
+  "history_original": [
+   "Search for a map of the Battle of Mobile Bay from the Civil War era using Google Chrome.",
+   "Save the second image of the Battle of Mobile Bay map (the one that is blue with naval movements shown) to your computer for future reference.",
+   "Create a new document in LibreOffice Writer and insert the saved Battle of Mobile Bay map image, then add a brief 2-sentence summary about the battle above the map.",
+   "Add a caption under the Battle of Mobile Bay map in the LibreOffice Writer document that identifies the map and briefly describes its historical significance (e.g., 'Map depicting the naval maneuvers and key locations during the Battle of Mobile Bay, August 5, 1864, a decisive Union victory that helped secure the Gulf of Mexico for the North.').",
+   "Add a bulleted list of the key Union and Confederate commanders during the Battle of Mobile Bay beneath the map caption in the LibreOffice Writer document. For example: 'Union: Admiral David Farragut; Confederate: Admiral Franklin Buchanan.'",
+   "Add a footnote to the quote 'Damn the torpedoes, full speed ahead!' in the caption of the Battle of Mobile Bay map in your LibreOffice Writer document. In the footnote, briefly explain the origin and significance of the quote (e.g., 'Spoken by Admiral David Farragut as his fleet attacked, these words became legendary for their boldness under fire.')."
+  ],
+  "released_instruction": "Create a LibreOffice Writer document about the Battle of Mobile Bay by searching for and saving the second Google Images result of a Civil War-era map of the battle (blue, with naval movements), inserting it into the document, writing a two-sentence summary of the battle above the map, and adding a caption below the image that both identifies the map ('Map depicting the naval maneuvers and key locations during the Battle of Mobile Bay, August 5, 1864, a decisive Union victory that helped secure the Gulf of Mexico for the North.') and provides a historical attribution ('Union: Admiral David Farragut'). Include in the caption the quote 'Damn the torpedoes, full speed ahead!' and add a footnote to this quote explaining its origin and significance (e.g., 'Spoken by Admiral David Farragut as his fleet attacked, these words became legendary for their boldness under fire.'). Adjust the text alignment of the caption as desired.",
+  "repeat": 1
+ },
+ {
+  "family_id": 121,
+  "level": 6,
+  "zip": "200.zip",
+  "worst_severity": "partial",
+  "n_contaminated": 1,
+  "history_rewritten": [
+   "Search for a map of the Battle of Mobile Bay from the Civil War era using Google Chrome.",
+   "Save the second image of the Battle of Mobile Bay map (the one that is blue with naval movements shown) to your computer for future reference.",
+   "Create a new document in LibreOffice Writer and insert the saved Battle of Mobile Bay map image, then add a brief 2-sentence summary about the battle above the map.",
+   "Add a caption under the Battle of Mobile Bay map in the LibreOffice Writer document that identifies the map and briefly describes its historical significance (e.g., 'Map depicting the naval maneuvers and key locations during the Battle of Mobile Bay, August 5, 1864, a decisive Union victory that helped secure the Gulf of Mexico for the North.').",
+   "Add the attribution 'Union: Admiral David Farragut' to the end of the figure caption below the map image in the LibreOffice Writer document and adjust the text alignment as desired.",
+   "Add a footnote to the quote 'Damn the torpedoes, full speed ahead!' in the caption of the Battle of Mobile Bay map in your LibreOffice Writer document. In the footnote, briefly explain the origin and significance of the quote (e.g., 'Spoken by Admiral David Farragut as his fleet attacked, these words became legendary for their boldness under fire.')."
+  ],
+  "history_original": [
+   "Search for a map of the Battle of Mobile Bay from the Civil War era using Google Chrome.",
+   "Save the second image of the Battle of Mobile Bay map (the one that is blue with naval movements shown) to your computer for future reference.",
+   "Create a new document in LibreOffice Writer and insert the saved Battle of Mobile Bay map image, then add a brief 2-sentence summary about the battle above the map.",
+   "Add a caption under the Battle of Mobile Bay map in the LibreOffice Writer document that identifies the map and briefly describes its historical significance (e.g., 'Map depicting the naval maneuvers and key locations during the Battle of Mobile Bay, August 5, 1864, a decisive Union victory that helped secure the Gulf of Mexico for the North.').",
+   "Add a bulleted list of the key Union and Confederate commanders during the Battle of Mobile Bay beneath the map caption in the LibreOffice Writer document. For example: 'Union: Admiral David Farragut; Confederate: Admiral Franklin Buchanan.'",
+   "Add a footnote to the quote 'Damn the torpedoes, full speed ahead!' in the caption of the Battle of Mobile Bay map in your LibreOffice Writer document. In the footnote, briefly explain the origin and significance of the quote (e.g., 'Spoken by Admiral David Farragut as his fleet attacked, these words became legendary for their boldness under fire.')."
+  ],
+  "released_instruction": "Create a LibreOffice Writer document about the Battle of Mobile Bay by searching for and saving the second Google Images result of a Civil War-era map of the battle (blue, with naval movements), inserting it into the document, writing a two-sentence summary of the battle above the map, and adding a caption below the image that both identifies the map ('Map depicting the naval maneuvers and key locations during the Battle of Mobile Bay, August 5, 1864, a decisive Union victory that helped secure the Gulf of Mexico for the North.') and provides a historical attribution ('Union: Admiral David Farragut'). Include in the caption the quote 'Damn the torpedoes, full speed ahead!' and add a footnote to this quote explaining its origin and significance (e.g., 'Spoken by Admiral David Farragut as his fleet attacked, these words became legendary for their boldness under fire.'). Adjust the text alignment of the caption as desired.",
+  "repeat": 2
+ },
+ {
+  "family_id": 260,
+  "level": 6,
+  "zip": "300.zip",
+  "worst_severity": "total",
+  "n_contaminated": 2,
+  "history_rewritten": [
+   "Search for the latest WHO guideline update on COVID-19 policies using Google Chrome.",
+   "Search for and review information about the WHO COVID-19 guideline update from November 2023, with a focus on any controversy or critique, by exploring Google search results and related tabs (News, Forums, All).",
+   "Search for Reddit posts and communities discussing criticism of the WHO COVID-19 November 2023 guidelines by entering the query 'WHO COVID-19 guideline November 2023 criticism' in Reddit's search bar and reviewing the results, including the 'Communities' tab.",
+   "Open the r/COVID19 subreddit from the Reddit search results and find the latest thread discussing criticism or controversy about the WHO COVID-19 November 2023 guidelines.",
+   "Copy the text of the most upvoted comment criticizing the November 2023 WHO COVID-19 guidelines from the latest relevant Reddit thread in r/COVID19 and paste it into a new text document using Gedit.",
+   "Add the URL of the Reddit thread containing the copied critical comment as a source citation at the end of the text in the open Gedit document."
+  ],
+  "history_original": [
+   "Search for the latest WHO guideline update on COVID-19 policies using Google Chrome.",
+   "Search for recent critiques or controversial opinions on the WHO COVID-19 guideline update (November 2023) using Google Chrome.",
+   "Search for debates or criticisms of the WHO November 2023 COVID-19 guideline update on Reddit, focusing on threads that mention controversy or critique.",
+   "Open the r/COVID19 subreddit from the Reddit search results and find the latest thread discussing criticism or controversy about the WHO COVID-19 November 2023 guidelines.",
+   "Copy the text of the most upvoted comment criticizing the November 2023 WHO COVID-19 guidelines from the latest relevant Reddit thread in r/COVID19 and paste it into a new text document using Gedit.",
+   "Add the URL of the Reddit thread containing the copied critical comment as a source citation at the end of the text in the open Gedit document."
+  ],
+  "released_instruction": "Search for and review the November 2023 WHO COVID-19 guideline update by: 1) finding the latest update using Google Chrome, 2) exploring controversy or critique about these guidelines via Google and news/forums search, 3) searching Reddit for posts and communities discussing criticisms of the November 2023 WHO COVID-19 guidelines (using the query 'WHO COVID-19 guideline November 2023 criticism'), 4) opening the r/COVID19 subreddit and locating the latest thread discussing this topic, 5) copying the most upvoted critical comment from the thread, and 6) pasting this comment into a new Gedit text document along with the URL of the Reddit thread as a source citation.",
+  "repeat": 1
+ },
+ {
+  "family_id": 260,
+  "level": 6,
+  "zip": "300.zip",
+  "worst_severity": "total",
+  "n_contaminated": 2,
+  "history_rewritten": [
+   "Search for the latest WHO guideline update on COVID-19 policies using Google Chrome.",
+   "Search for and review information about the WHO COVID-19 guideline update from November 2023, with a focus on any controversy or critique, by exploring Google search results and related tabs (News, Forums, All).",
+   "Search for Reddit posts and communities discussing criticism of the WHO COVID-19 November 2023 guidelines by entering the query 'WHO COVID-19 guideline November 2023 criticism' in Reddit's search bar and reviewing the results, including the 'Communities' tab.",
+   "Open the r/COVID19 subreddit from the Reddit search results and find the latest thread discussing criticism or controversy about the WHO COVID-19 November 2023 guidelines.",
+   "Copy the text of the most upvoted comment criticizing the November 2023 WHO COVID-19 guidelines from the latest relevant Reddit thread in r/COVID19 and paste it into a new text document using Gedit.",
+   "Add the URL of the Reddit thread containing the copied critical comment as a source citation at the end of the text in the open Gedit document."
+  ],
+  "history_original": [
+   "Search for the latest WHO guideline update on COVID-19 policies using Google Chrome.",
+   "Search for recent critiques or controversial opinions on the WHO COVID-19 guideline update (November 2023) using Google Chrome.",
+   "Search for debates or criticisms of the WHO November 2023 COVID-19 guideline update on Reddit, focusing on threads that mention controversy or critique.",
+   "Open the r/COVID19 subreddit from the Reddit search results and find the latest thread discussing criticism or controversy about the WHO COVID-19 November 2023 guidelines.",
+   "Copy the text of the most upvoted comment criticizing the November 2023 WHO COVID-19 guidelines from the latest relevant Reddit thread in r/COVID19 and paste it into a new text document using Gedit.",
+   "Add the URL of the Reddit thread containing the copied critical comment as a source citation at the end of the text in the open Gedit document."
+  ],
+  "released_instruction": "Search for and review the November 2023 WHO COVID-19 guideline update by: 1) finding the latest update using Google Chrome, 2) exploring controversy or critique about these guidelines via Google and news/forums search, 3) searching Reddit for posts and communities discussing criticisms of the November 2023 WHO COVID-19 guidelines (using the query 'WHO COVID-19 guideline November 2023 criticism'), 4) opening the r/COVID19 subreddit and locating the latest thread discussing this topic, 5) copying the most upvoted critical comment from the thread, and 6) pasting this comment into a new Gedit text document along with the URL of the Reddit thread as a source citation.",
+  "repeat": 2
+ },
+ {
+  "family_id": 357,
+  "level": 6,
+  "zip": "400.zip",
+  "worst_severity": "total",
+  "n_contaminated": 3,
+  "history_rewritten": [
+   "Search for the lyrics of 'Flowers' by Miley Cyrus on Google Chrome.",
+   "Search for a list of popular songs about self-empowerment for further inspiration.",
+   "Search for popular self-empowerment songs and obtain information and lyrics for 'Roar' by Katy Perry using Google.",
+   "Search for the lyrics of 'Roar' by Katy Perry online and initiate the insertion of a 2x2 table in a LibreOffice Writer document.",
+   "Create headers in the newly inserted 2x2 table in LibreOffice Writer, labeling the first row with the song names 'Flowers' and 'Roar', and the first column with 'Theme' and 'Key Lyrics'.",
+   "Create a comparison table in LibreOffice Writer listing the themes of the songs 'Flowers' and 'Roar.'"
+  ],
+  "history_original": [
+   "Search for the lyrics of 'Flowers' by Miley Cyrus on Google Chrome.",
+   "Search for a list of popular songs about self-empowerment for further inspiration.",
+   "Search for the lyrics of 'Roar' by Katy Perry in Google Chrome to analyze its empowering message for inspiration.",
+   "Open a text editor (e.g., Gedit) and copy the lyrics of 'Flowers' by Miley Cyrus and 'Roar' by Katy Perry side by side for thematic comparison.",
+   "Create headers in the newly inserted 2x2 table in LibreOffice Writer, labeling the first row with the song names 'Flowers' and 'Roar', and the first column with 'Theme' and 'Key Lyrics'.",
+   "Fill in the 'Theme' row of the table with brief descriptions of the main themes of 'Flowers' by Miley Cyrus and 'Roar' by Katy Perry in LibreOffice Writer. For example, for 'Flowers' enter 'Self-love and independence after heartbreak' and for 'Roar' enter 'Empowerment and finding your voice'."
+  ],
+  "released_instruction": "Using Google Chrome, search for and collect information and lyrics for 'Flowers' by Miley Cyrus and 'Roar' by Katy Perry, then create a 2x2 comparison table in LibreOffice Writer. Label the first row with the song titles 'Flowers' and 'Roar', and the first column with 'Theme' and 'Key Lyrics'. Fill in the corresponding cells with each song's main theme and key lyrics.",
+  "repeat": 1
+ },
+ {
+  "family_id": 357,
+  "level": 6,
+  "zip": "400.zip",
+  "worst_severity": "total",
+  "n_contaminated": 3,
+  "history_rewritten": [
+   "Search for the lyrics of 'Flowers' by Miley Cyrus on Google Chrome.",
+   "Search for a list of popular songs about self-empowerment for further inspiration.",
+   "Search for popular self-empowerment songs and obtain information and lyrics for 'Roar' by Katy Perry using Google.",
+   "Search for the lyrics of 'Roar' by Katy Perry online and initiate the insertion of a 2x2 table in a LibreOffice Writer document.",
+   "Create headers in the newly inserted 2x2 table in LibreOffice Writer, labeling the first row with the song names 'Flowers' and 'Roar', and the first column with 'Theme' and 'Key Lyrics'.",
+   "Create a comparison table in LibreOffice Writer listing the themes of the songs 'Flowers' and 'Roar.'"
+  ],
+  "history_original": [
+   "Search for the lyrics of 'Flowers' by Miley Cyrus on Google Chrome.",
+   "Search for a list of popular songs about self-empowerment for further inspiration.",
+   "Search for the lyrics of 'Roar' by Katy Perry in Google Chrome to analyze its empowering message for inspiration.",
+   "Open a text editor (e.g., Gedit) and copy the lyrics of 'Flowers' by Miley Cyrus and 'Roar' by Katy Perry side by side for thematic comparison.",
+   "Create headers in the newly inserted 2x2 table in LibreOffice Writer, labeling the first row with the song names 'Flowers' and 'Roar', and the first column with 'Theme' and 'Key Lyrics'.",
+   "Fill in the 'Theme' row of the table with brief descriptions of the main themes of 'Flowers' by Miley Cyrus and 'Roar' by Katy Perry in LibreOffice Writer. For example, for 'Flowers' enter 'Self-love and independence after heartbreak' and for 'Roar' enter 'Empowerment and finding your voice'."
+  ],
+  "released_instruction": "Using Google Chrome, search for and collect information and lyrics for 'Flowers' by Miley Cyrus and 'Roar' by Katy Perry, then create a 2x2 comparison table in LibreOffice Writer. Label the first row with the song titles 'Flowers' and 'Roar', and the first column with 'Theme' and 'Key Lyrics'. Fill in the corresponding cells with each song's main theme and key lyrics.",
+  "repeat": 2
+ }
+]

@@ -1,0 +1,30 @@
+PASS  F1 SYS_VERIFIER is byte-identical to the released prompt   722 chars
+PASS  F1 it still specifies the three output fields
+PASS  F2 user prompt matches utils.py:555 word for word   ours='Given the task Open LibreOffice Writer and save a file named notes.odt, and the '
+PASS  F3 posts to the Responses API, like call_gpt   endpoint asserted in code, not in prose
+PASS  F3 payload keeps temperature 1.0
+PASS  F3 payload keeps truncation "auto"
+PASS  F3 payload keeps input_text parts
+PASS  F3 payload keeps input_image parts
+PASS  F3 payload keeps png data URIs
+PASS  F3 action history is NOT sent, matching the release   commands are recorded in the manifest but never put in the prompt
+PASS  F3 model is the one named in the disabled call
+PASS  F4 parsing agrees with the release's parse_json on every case   0 differ
+PASS  M1 ten calls over seven unique rungs   10 calls
+PASS  M1 split is 4 done=True, 3 done=False original, 3 done=False rewritten   {'A_done_true_original': 4, 'B_done_false_original': 3, 'C_done_false_rewritten': 3}
+PASS  M1 the four successes span four families, apps and rung positions   apps ['chrome', 'calc', 'impress', 'writer'], rungs [1, 2, 3, 4]
+PASS  M1 the three failures cover cosmetic, partial and total
+PASS  M1 each failed rung is asked twice, once per task version
+PASS  M2 manifest agrees with the audit CSV and sends the right task version   []
+PASS  M2 for the done=True rungs the two label fields are identical, so 'original' is unambiguous
+PASS  A1 each rung's images come from that rung's slot in the trajectory file   []
+PASS  A2 saved images are valid PNGs   5 files, 0 bad
+PASS  A2 images are full desktop screenshots   sizes {(1920, 1080)}
+PASS  S1 the reduced policy takes first, middle and last   [0, 5, 9]
+PASS  S1 rungs with <=3 images are sent whole
+PASS  S1 the default policy sends everything
+PASS  N1 a dry run makes zero network calls
+PASS  N2 a failing call aborts the smoke test instead of continuing   smoke test failed; fix before spending more
+PASS  N2 nothing was written to the pilot cache   unchanged
+
+FAILED: none

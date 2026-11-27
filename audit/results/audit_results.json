@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "traj_dir": "AgentSynth/trajectory",
+    "n_files": 1016,
+    "n_records": 6096,
+    "bad_files": []
+  },
+  "A": {
+    "n_done_false": 3577,
+    "n_done_true": 2519,
+    "detected_cap_mode_of_action_count_among_done_false": 10,
+    "step_cap_hit_rate_done_false": 1.0,
+    "fail_action_count_distribution": {
+      "10": 3577
+    },
+    "done_action_count_distribution": {
+      "0": 182,
+      "1": 218,
+      "2": 311,
+      "3": 306,
+      "4": 427,
+      "5": 275,
+      "6": 260,
+      "7": 228,
+      "8": 151,
+      "9": 161
+    },
+    "fail_action_count_stats": {
+      "min": 10,
+      "median": 10,
+      "mode": 10,
+      "max": 10,
+      "n": 3577
+    },
+    "done_action_count_stats": {
+      "min": 0,
+      "median": 4,
+      "mode": 4,
+      "max": 9,
+      "n": 2519
+    }
+  },
+  "B": {
+    "contingency_counts": {
+      "done_true_contaminated": 0,
+      "done_true_clean": 2519,
+      "done_false_contaminated": 3577,
+      "done_false_clean": 0
+    },
+    "contingency_pct_of_total": {
+      "done_true_contaminated": 0.0,
+      "done_true_clean": 0.4132217847769029,
+      "done_false_contaminated": 0.5867782152230971,
+      "done_false_clean": 0.0
+    },
+    "p_contaminated_given_done_false": 1.0,
+    "p_contaminated_given_done_true": 0.0,
+    "n_exceptions": 0,
+    "n_none_replacements": 630
+  },
+  "C": {
+    "thresholds": {
+      "cosmetic_combined_sim_gt": 0.7,
+      "partial_combined_sim_range": [
+        0.3,
+        0.7
+      ],
+      "total_combined_sim_lt": 0.3
+    },
+    "n_contaminated": 3577,
+    "severity_counts": {
+      "total": 2198,
+      "partial": 1338,
+      "cosmetic": 41
+    },
+    "severity_pct": {
+      "total": 0.6144814090019569,
+      "partial": 0.37405647190383,
+      "cosmetic": 0.011462119094213028
+    }
+  },
+  "C_extra_info_history_check": {
+    "n_contaminated_with_nonempty_info_history": 3577,
+    "n_rewrite_closer_to_actual_outcome_than_plan": 2307,
+    "rate_rewrite_closer_to_actual_outcome_than_plan": 0.6449538719597429
+  },
+  "D": {
+    "meaningful_overlap_threshold_shared_keywords": 2,
+    "n_contaminated_rungs_with_downstream_rungs": 2926,
+    "n_topic_permanently_lost": 134,
+    "propagation_rate_topic_lost": 0.04579630895420369,
+    "n_topic_reappeared": 2792,
+    "mean_rungs_downstream_to_reappear": 1.0841690544412608,
+    "median_rungs_downstream_to_reappear": 1.0
+  },
+  "E": {
+    "contamination_rate_by_position": {
+      "1": 0.4645669291338583,
+      "2": 0.5728346456692913,
+      "3": 0.610236220472441,
+      "4": 0.6230314960629921,
+      "5": 0.609251968503937,
+      "6": 0.640748031496063
+    },
+    "step_cap_hit_rate_by_position": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 1.0,
+      "6": 1.0
+    },
+    "contamination_trend": "upward (least-squares slope=0.0287 per position step)",
+    "step_cap_hit_rate_trend": "flat (least-squares slope=0.0000 per position step)"
+  },
+  "F": {
+    "n_done_false": 3577,
+    "contingency_counts_among_done_false": {
+      "hit_cap_and_contaminated": 3577,
+      "hit_cap_and_clean": 0,
+      "no_cap_and_contaminated": 0,
+      "no_cap_and_clean": 0
+    },
+    "contingency_pct_among_done_false": {
+      "hit_cap_and_contaminated": 1.0,
+      "hit_cap_and_clean": 0.0,
+      "no_cap_and_contaminated": 0.0,
+      "no_cap_and_clean": 0.0
+    },
+    "fraction_of_all_contaminated_rungs_that_also_hit_cap": 1.0
+  },
+  "G": "SKIPPED: no verifier/success/score field exists anywhere in the released data. Confirmed by a full-corpus key-set scan of all 1016 trajectory files (single consistent 11-key schema: thoughts, actions, commands, screenshots, done, task_history, task_history_original, info_history, persona, summary_task, task_levels -- see _schema_probe.log) and by inspecting all_tasks.jsonl, whose only keys are task_level_1..task_level_6. No substitute field was fabricated; this section is left empty rather than guessing.",
+  "H": {
+    "meaningful_overlap_threshold_shared_keywords": 2,
+    "n_families": 1016,
+    "n_families_with_downstream_trace_to_contaminated_rung": 106,
+    "fraction_of_families_affected": 0.10433070866141732,
+    "n_families_ambiguous_only_no_clear_trace": 869,
+    "n_traced_level_rung_pairs": 585,
+    "n_ambiguous_level_rung_pairs": 9422
+  },
+  "Insight4": {
+    "n_rungs_checked": 6096,
+    "n_flagged": 0,
+    "pct_flagged": 0.0,
+    "flagged_by_status": {}
+  },
+  "Insight5": {
+    "click_radius_px": 150,
+    "click_cluster_min_len": 3,
+    "n_rungs": 6096,
+    "n_rungs_with_duplicate_commands": 509,
+    "duplicate_command_rate": 0.08349737532808399,
+    "duplicate_command_rate_by_done": {
+      "True": 0.027788805081381502,
+      "False": 0.1227285434721834
+    },
+    "n_rungs_with_click_cluster": 1596,
+    "click_cluster_rate": 0.2618110236220472,
+    "click_cluster_rate_by_done": {
+      "True": 0.05160778086542279,
+      "False": 0.4098406485882024
+    }
+  },
+  "Insight6": {
+    "note": "LEXICAL FIRST-PASS ONLY -- requires human review before any bias claim is made. Simple substring matching on a small starter lexicon; no semantic understanding, no negation handling (e.g. a persona saying 'not skeptical' would still count as skeptical).",
+    "n_families": 1016,
+    "n_unique_personas": 1014,
+    "top50_keywords": [
+      [
+        "local",
+        54
+      ],
+      [
+        "student",
+        53
+      ],
+      [
+        "fan",
+        50
+      ],
+      [
+        "history",
+        44
+      ],
+      [
+        "music",
+        41
+      ],
+      [
+        "owner",
+        39
+      ],
+      [
+        "young",
+        33
+      ],
+      [
+        "retired",
+        33
+      ],
+      [
+        "enthusiast",
+        33
+      ],
+      [
+        "political",
+        32
+      ],
+      [
+        "seeking",
+        32
+      ],
+      [
+        "school",
+        30
+      ],
+      [
+        "guidance",
+        29
+      ],
+      [
+        "passionate",
+        26
+      ],
+      [
+        "studying",
+        26
+      ],
+      [
+        "but",
+        25
+      ],
+      [
+        "science",
+        25
+      ],
+      [
+        "teacher",
+        25
+      ],
+      [
+        "fellow",
+        24
+      ],
+      [
+        "provides",
+        24
+      ],
+      [
+        "professor",
+        24
+      ],
+      [
+        "interested",
+        22
+      ],
+      [
+        "high",
+        22
+      ],
+      [
+        "advice",
+        22
+      ],
+      [
+        "art",
+        22
+      ],
+      [
+        "professional",
+        22
+      ],
+      [
+        "often",
+        22
+      ],
+      [
+        "engineer",
+        21
+      ],
+      [
+        "shares",
+        21
+      ],
+      [
+        "specializing",
+        21
+      ],
+      [
+        "health",
+        21
+      ],
+      [
+        "artist",
+        21
+      ],
+      [
+        "known",
+        20
+      ],
+      [
+        "business",
+        20
+      ],
+      [
+        "university",
+        20
+      ],
+      [
+        "traditional",
+        19
+      ],
+      [
+        "research",
+        19
+      ],
+      [
+        "community",
+        18
+      ],
+      [
+        "historian",
+        18
+      ],
+      [
+        "interest",
+        18
+      ],
+      [
+        "expertise",
+        18
+      ],
+      [
+        "experienced",
+        17
+      ],
+      [
+        "historical",
+        17
+      ],
+      [
+        "looking",
+        17
+      ],
+      [
+        "technology",
+        17
+      ],
+      [
+        "experience",
+        17
+      ],
+      [
+        "time",
+        17
+      ],
+      [
+        "believes",
+        17
+      ],
+      [
+        "journalist",
+        17
+      ],
+      [
+        "member",
+        16
+      ]
+    ],
+    "stance_lexicon": {
+      "skeptical/against": [
+        "skeptical",
+        "against",
+        "critic",
+        "critical",
+        "oppose",
+        "opponent",
+        "doubt",
+        "distrust",
+        "questioning"
+      ],
+      "supportive/for": [
+        "support",
+        "advocate",
+        "advocacy",
+        "champion",
+        "favor",
+        "endorse",
+        "believe in",
+        "proponent"
+      ]
+    },
+    "stance_counts": {
+      "skeptical/against": 27,
+      "supportive/for": 62
+    },
+    "stance_pct": {
+      "skeptical/against": 0.0265748031496063,
+      "supportive/for": 0.0610236220472441
+    },
+    "n_both_stance_categories": 3,
+    "n_neither_stance_category": 930
+  },
+  "Insight7": {
+    "note": "LIMITATION/CAVEAT for the paper's discussion section, not a defect to fix: screenshots are the ground truth of what the agent saw, but their size makes independent pixel-level re-verification of the released corpus expensive.",
+    "sample_size": 25,
+    "mean_screenshot_fraction_of_filesize": 0.998550126991627,
+    "median_screenshot_fraction_of_filesize": 0.9994621030558423,
+    "mean_raw_file_size_bytes": 56670294,
+    "mean_stripped_file_size_bytes": 39738.08,
+    "extrapolated_total_files": 1016,
+    "extrapolated_total_raw_gb": 57.577018704,
+    "extrapolated_total_stripped_gb": 0.04037388928
+  }
+}

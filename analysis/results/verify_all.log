@@ -1,0 +1,43 @@
+<site-packages>\statsmodels\discrete\conditional_models.py:80: UserWarning: Dropped 105 groups and 400 observations for having no within-group variance
+  warnings.warn(msg)
+PASS  1  extraction fidelity (reduced parse == full parse)   6 families compared field-by-field
+PASS  2  coverage: 1016 families   got 1016
+PASS  2  coverage: 6096 rungs   got 6096
+PASS  2  coverage: unique (family,position)
+PASS  2  coverage: join kept every row   got 6096
+PASS  2  coverage: every family has 6 rungs
+PASS  3  join: task_history matches CSV preview   0 mismatches
+PASS  3  join: task_history_original matches CSV preview   0 mismatches
+PASS  4  severity buckets reproduce the CSV labels   0 mismatches
+PASS  4  contaminated <=> hit_cap
+PASS  4  no done=True rung is contaminated
+PASS  5  jaccard recomputed from extracted text matches CSV   max|diff|=9.71e-17
+PASS  5  seq_ratio recomputed from extracted text matches CSV   max|diff|=9.71e-17
+PASS  6  MH odds ratio matches statsmodels   mine=0.449613 sm=0.449613
+PASS  6  MH test p matches statsmodels   mine=5.426e-14 sm=5.429e-14
+PASS  7  two-proportion z matches statsmodels   mine=8.6660 sm=8.6660
+PASS  8  cluster-robust SE differs from naive SE   naive=0.00480 clustered=0.00504
+PASS  8  point estimates unchanged by cov_type
+PASS  8  n clusters == n families with a rewrite   1006 clusters
+PASS  9  control pairing is a true derangement (no item paired with itself)   0/3577 index self-pairs
+PASS  9  residual identical-text pairs are rare and explained   113/3577 = 3.16%, which are duplicate rewrite strings (mostly the literal 'NONE'), not an indexing error
+PASS  10 LOOSE definition over-attributes (documented, reported for comparison only)   41.7% of loosely-injected tokens also occur in another proposed label of the same family
+PASS  10 STRICT definition (headline) has zero such leakage   0/6966 leaked tokens
+PASS  11 distances are 1..5, none zero or negative   [1, 2, 3, 4, 5]
+PASS  11 (rung, later level) pair count is exactly sum(6 - i)   expected 8433 got 8433
+PASS  12 pack: no duplicate rungs
+PASS  12 pack: ids align between blinded sheet and key
+PASS  12 pack: blinded sheet leaks no classifier label
+PASS  12 pack: clean controls really have identical labels   0 of 20 differ
+PASS  12 pack: clean controls are all done=True
+PASS  12 pack: sheet shows FULL text, not 80-char previews
+PASS  13 exp4 contrast sample: families with a rewritten rung 1 AND a later one   448 families, 1911 rungs
+PASS  13 exp4 sample contains only rewritten rungs
+PASS  13 exp4 every contrast family really has both sides
+PASS  13 exp4 McNemar discordant counts recompute   later-worse 163, rung1-worse 60
+PASS  13 exp4 McNemar p matches an exact binomial test
+PASS  13 exp4 fixed-effects OR reproduces   2.0520
+PASS  13 exp4 informative-family count equals families with internal outcome variation   343
+PASS  13 exp4 within-family estimate is not smaller than the between-family one   within 2.05 vs between 1.86, so composition does not inflate the result
+
+FAILED CHECKS: none

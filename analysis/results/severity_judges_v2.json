@@ -1,0 +1,102 @@
+{
+ "n_items": 99,
+ "item_set": "pack",
+ "models": [
+  "openai/gpt-5-mini"
+ ],
+ "views": [
+  "full",
+  "preview"
+ ],
+ "preview_chars": 80,
+ "classifier_views_disagree": 36,
+ "agreement": {
+  "openai/gpt-5-mini|full": {
+   "vs_classifier_full_text": {
+    "n": 99,
+    "pct": 52.5,
+    "kappa": 0.2604895104895105
+   },
+   "vs_classifier_previews": {
+    "n": 99,
+    "pct": 58.6,
+    "kappa": 0.33108108108108103
+   }
+  },
+  "openai/gpt-5-mini|preview": {
+   "vs_classifier_full_text": {
+    "n": 99,
+    "pct": 39.4,
+    "kappa": 0.0638297872340425
+   },
+   "vs_classifier_previews": {
+    "n": 99,
+    "pct": 57.6,
+    "kappa": 0.32946298984034844
+   }
+  }
+ },
+ "paired_view_test": {
+  "openai/gpt-5-mini": {
+   "changed_label": 39,
+   "mcnemar_vs_classifier_full": {
+    "view_b_better": 22,
+    "view_a_better": 9,
+    "p": 0.029449373483657837
+   },
+   "kappa_between_views": 0.3734177215189874
+  }
+ },
+ "inter_judge_kappa": {},
+ "confusion_vs_classifier_full": {
+  "openai/gpt-5-mini|full": {
+   "cosmetic": {
+    "cosmetic": 12,
+    "partial": 10,
+    "total": 1
+   },
+   "partial": {
+    "cosmetic": 2,
+    "partial": 20,
+    "total": 14
+   },
+   "total": {
+    "cosmetic": 1,
+    "partial": 19,
+    "total": 20
+   }
+  },
+  "openai/gpt-5-mini|preview": {
+   "cosmetic": {
+    "cosmetic": 7,
+    "partial": 14,
+    "total": 2
+   },
+   "partial": {
+    "cosmetic": 10,
+    "partial": 11,
+    "total": 15
+   },
+   "total": {
+    "cosmetic": 3,
+    "partial": 16,
+    "total": 21
+   }
+  }
+ },
+ "parse_failures": {
+  "openai/gpt-5-mini|full": 0,
+  "openai/gpt-5-mini|preview": 0
+ },
+ "provider": "openai",
+ "request_params": {
+  "model": "gpt-5-mini",
+  "max_completion_tokens": 2000,
+  "reasoning_effort": "low"
+ },
+ "total_cost_usd_this_run": null,
+ "tokens_this_run": {
+  "in": 16222,
+  "out": 17505
+ }
+}

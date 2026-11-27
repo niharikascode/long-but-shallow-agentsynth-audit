@@ -1,0 +1,445 @@
+[
+ {
+  "family": 3,
+  "rung": 3,
+  "level": 5,
+  "distance": 2,
+  "shared": [
+   "series",
+   "tie",
+   "won"
+  ]
+ },
+ {
+  "family": 3,
+  "rung": 3,
+  "level": 6,
+  "distance": 3,
+  "shared": [
+   "series",
+   "tie",
+   "won"
+  ]
+ },
+ {
+  "family": 4,
+  "rung": 2,
+  "level": 4,
+  "distance": 2,
+  "shared": [
+   "changing",
+   "font",
+   "members'",
+   "orange",
+   "phrase",
+   "yellow"
+  ]
+ },
+ {
+  "family": 4,
+  "rung": 2,
+  "level": 5,
+  "distance": 3,
+  "shared": [
+   "font",
+   "orange",
+   "phrase",
+   "yellow"
+  ]
+ },
+ {
+  "family": 4,
+  "rung": 2,
+  "level": 6,
+  "distance": 4,
+  "shared": [
+   "font",
+   "members'",
+   "orange",
+   "phrase",
+   "yellow"
+  ]
+ },
+ {
+  "family": 6,
+  "rung": 3,
+  "level": 6,
+  "distance": 3,
+  "shared": [
+   "motivations'",
+   "x1080"
+  ]
+ },
+ {
+  "family": 7,
+  "rung": 4,
+  "level": 6,
+  "distance": 2,
+  "shared": [
+   "ai'",
+   "authoritative",
+   "confirmation",
+   "external",
+   "seo"
+  ]
+ },
+ {
+  "family": 10,
+  "rung": 4,
+  "level": 6,
+  "distance": 2,
+  "shared": [
+   "client",
+   "completing",
+   "credentials",
+   "gmail"
+  ]
+ },
+ {
+  "family": 14,
+  "rung": 2,
+  "level": 4,
+  "distance": 2,
+  "shared": [
+   "historical",
+   "newsletter'",
+   "team's"
+  ]
+ },
+ {
+  "family": 14,
+  "rung": 2,
+  "level": 5,
+  "distance": 3,
+  "shared": [
+   "historical",
+   "newsletter'",
+   "team's"
+  ]
+ },
+ {
+  "family": 14,
+  "rung": 2,
+  "level": 6,
+  "distance": 4,
+  "shared": [
+   "historical",
+   "people"
+  ]
+ },
+ {
+  "family": 14,
+  "rung": 3,
+  "level": 5,
+  "distance": 2,
+  "shared": [
+   "basic",
+   "historical",
+   "team's"
+  ]
+ },
+ {
+  "family": 14,
+  "rung": 3,
+  "level": 6,
+  "distance": 3,
+  "shared": [
+   "basic",
+   "historical"
+  ]
+ },
+ {
+  "family": 14,
+  "rung": 4,
+  "level": 6,
+  "distance": 2,
+  "shared": [
+   "franchise",
+   "historical"
+  ]
+ },
+ {
+  "family": 15,
+  "rung": 1,
+  "level": 3,
+  "distance": 2,
+  "shared": [
+   "authors",
+   "explorer",
+   "folder's",
+   "trust"
+  ]
+ },
+ {
+  "family": 15,
+  "rung": 1,
+  "level": 4,
+  "distance": 3,
+  "shared": [
+   "authors",
+   "explorer",
+   "folder's",
+   "trust"
+  ]
+ },
+ {
+  "family": 15,
+  "rung": 1,
+  "level": 5,
+  "distance": 4,
+  "shared": [
+   "authors",
+   "explorer",
+   "folder's",
+   "trust"
+  ]
+ },
+ {
+  "family": 15,
+  "rung": 2,
+  "level": 4,
+  "distance": 2,
+  "shared": [
+   "explorer",
+   "ubuntu"
+  ]
+ },
+ {
+  "family": 15,
+  "rung": 2,
+  "level": 5,
+  "distance": 3,
+  "shared": [
+   "explorer",
+   "ubuntu"
+  ]
+ },
+ {
+  "family": 18,
+  "rung": 2,
+  "level": 4,
+  "distance": 2,
+  "shared": [
+   "benefits",
+   "cases",
+   "itransition",
+   "limitations",
+   "limitations'"
+  ]
+ },
+ {
+  "family": 18,
+  "rung": 2,
+  "level": 6,
+  "distance": 4,
+  "shared": [
+   "benefits",
+   "cases",
+   "itransition",
+   "limitations"
+  ]
+ },
+ {
+  "family": 18,
+  "rung": 3,
+  "level": 5,
+  "distance": 2,
+  "shared": [
+   "buildings",
+   "corporate",
+   "indoor"
+  ]
+ },
+ {
+  "family": 18,
+  "rung": 4,
+  "level": 6,
+  "distance": 2,
+  "shared": [
+   "documentation",
+   "guide'"
+  ]
+ },
+ {
+  "family": 21,
+  "rung": 2,
+  "level": 4,
+  "distance": 2,
+  "shared": [
+   "independent",
+   "missouri"
+  ]
+ },
+ {
+  "family": 21,
+  "rung": 2,
+  "level": 5,
+  "distance": 3,
+  "shared": [
+   "independent",
+   "missouri"
+  ]
+ },
+ {
+  "family": 21,
+  "rung": 2,
+  "level": 6,
+  "distance": 4,
+  "shared": [
+   "independent",
+   "missouri"
+  ]
+ },
+ {
+  "family": 24,
+  "rung": 2,
+  "level": 4,
+  "distance": 2,
+  "shared": [
+   "driver",
+   "standings"
+  ]
+ },
+ {
+  "family": 24,
+  "rung": 2,
+  "level": 5,
+  "distance": 3,
+  "shared": [
+   "driver",
+   "standings"
+  ]
+ },
+ {
+  "family": 24,
+  "rung": 2,
+  "level": 6,
+  "distance": 4,
+  "shared": [
+   "driver",
+   "standings"
+  ]
+ },
+ {
+  "family": 24,
+  "rung": 3,
+  "level": 5,
+  "distance": 2,
+  "shared": [
+   "driver",
+   "standings"
+  ]
+ },
+ {
+  "family": 24,
+  "rung": 3,
+  "level": 6,
+  "distance": 3,
+  "shared": [
+   "driver",
+   "standings"
+  ]
+ },
+ {
+  "family": 24,
+  "rung": 4,
+  "level": 6,
+  "distance": 2,
+  "shared": [
+   "bringing",
+   "british",
+   "insight",
+   "level",
+   "prix'",
+   "studies"
+  ]
+ },
+ {
+  "family": 25,
+  "rung": 1,
+  "level": 3,
+  "distance": 2,
+  "shared": [
+   "directories",
+   "locations",
+   "multiple"
+  ]
+ },
+ {
+  "family": 25,
+  "rung": 1,
+  "level": 4,
+  "distance": 3,
+  "shared": [
+   "directories",
+   "locations"
+  ]
+ },
+ {
+  "family": 26,
+  "rung": 2,
+  "level": 4,
+  "distance": 2,
+  "shared": [
+   "expanding",
+   "springfield'"
+  ]
+ },
+ {
+  "family": 29,
+  "rung": 3,
+  "level": 5,
+  "distance": 2,
+  "shared": [
+   "date'",
+   "name'",
+   "status'"
+  ]
+ },
+ {
+  "family": 29,
+  "rung": 3,
+  "level": 6,
+  "distance": 3,
+  "shared": [
+   "date'",
+   "name'",
+   "status'"
+  ]
+ },
+ {
+  "family": 33,
+  "rung": 2,
+  "level": 4,
+  "distance": 2,
+  "shared": [
+   "brush",
+   "draw",
+   "multiple",
+   "strokes",
+   "white"
+  ]
+ },
+ {
+  "family": 33,
+  "rung": 2,
+  "level": 5,
+  "distance": 3,
+  "shared": [
+   "brush",
+   "multiple",
+   "strokes",
+   "white"
+  ]
+ },
+ {
+  "family": 33,
+  "rung": 2,
+  "level": 6,
+  "distance": 4,
+  "shared": [
+   "multiple",
+   "white"
+  ]
+ }
+]

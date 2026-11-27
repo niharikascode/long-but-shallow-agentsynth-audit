@@ -1,0 +1,22 @@
+PASS  T1 severity sheet joins 1:1 to the release with no missing rows   39 items
+PASS  T1 every severity preview is exactly full_text[:80]   0 mismatches
+PASS  T2 ladder sheet carries the FULL rung-1 and rung-6 instructions   31 items compared against all_tasks.jsonl
+PASS  T2 verifiability sheet carries the FULL rung-6 instruction   40 items compared against all_tasks.jsonl
+PASS  T2 so the truncation defect is confined to the severity task
+
+   prompt builders found in validate_audit.py:
+     Task instruction: {it['text']}")
+     Rung-1: {it['l1']} /  / Rung-6: {it['l6']}")
+     Original: {it['task_history_original_preview']} /  / Rewritten: {it['task_history_preview']}",
+PASS  T3 only the severity prompt interpolates preview fields   1 preview-fed prompt, 2 full-text prompts
+PASS  T4 the human annotator saw the same truncated text as the LLM judges   39 items; 13/78 cells differ only by a trailing space the spreadsheet stripped
+PASS  T4 the human sheet has labels for every item   39/39
+PASS  T5 classifier labels in the audit CSV reproduce from full text
+PASS  T5 independent bucketing matches the CSV's severity labels   0 differ
+PASS  T5 preview-vs-full self-disagreement is 9/39 (23%)   9/39 = 23%
+
+   Corpus-wide: previews change our own classifier's label on 22.8% of all 3,577 rewritten rungs
+   (99% of them have at least one label longer than 80 chars)
+PASS  T6 the 39-item figure is not a fluke of the sample   corpus 22.8% vs sample 23%
+
+FAILED: none

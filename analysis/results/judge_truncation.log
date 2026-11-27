@@ -1,0 +1,61 @@
+==============================================================================
+1. COLUMNS EXPOSED BY THE THREE BLINDED SHEETS
+==============================================================================
+
+contamination_severity: n=39
+   task_history_original_preview          len   63-  80    36/39 exactly at the 80-char cap
+   task_history_preview                   len    4-  80    33/39 exactly at the 80-char cap
+
+ladder_escalation_genuineness: n=31
+   l1                                     len   43- 271     0/31 exactly at the 80-char cap
+   l6                                     len   43- 799     0/31 exactly at the 80-char cap
+
+verifiability_tier: n=40
+   text                                   len  197- 812     0/40 exactly at the 80-char cap
+
+==============================================================================
+2. WHAT THE JUDGE PROMPT ACTUALLY CONTAINED
+==============================================================================
+   validate_audit.py:115: # --- verifiability tier: sample from task_level_6, stratified by auto label ---
+   validate_audit.py:118: l6 = t.get("task_level_6", "")
+   validate_audit.py:136: l1, l6 = t.get("task_level_1", ""), t.get("task_level_6", "")
+   validate_audit.py:224: lambda it: f"Original: {it['task_history_original_preview']}\n\nRewritten: {it['task_history_preview
+   validate_audit.py:239: ("contamination_severity", sev_sample, ["family_id", "position", "task_history_original_preview", "t
+   audit_pipeline.py:864: row["task_history_preview"] = r["task_history"][:80]
+   audit_pipeline.py:865: row["task_history_original_preview"] = r["task_history_original"][:80]
+
+==============================================================================
+3. HOW MUCH TEXT WAS HIDDEN (severity task)
+==============================================================================
+   items: 39
+   proposed label truncated:  35/39 (90%)
+   recorded label truncated:  33/39 (85%)
+   at least one truncated:    38/39 (97%)
+   median share of the proposed label visible: 58%
+   median share of the recorded label visible: 62%
+   worst case: 24% of one label visible (longest item 338 chars)
+
+==============================================================================
+4. ITEMS THE JUDGES COULD NOT HAVE DECIDED FROM WHAT THEY SAW
+==============================================================================
+   previews identical but full labels differ: 0/39
+
+   Re-running OUR OWN classifier on the 80-char previews instead of full text
+   changes its label on 9/39 items (23%):
+     family 423 rung 2: full-text cosmetic (sim 0.73) -> preview partial (sim 0.70)
+     family 1012 rung 1: full-text cosmetic (sim 0.85) -> preview partial (sim 0.66)
+     family 304 rung 6: full-text partial (sim 0.36) -> preview total (sim 0.27)
+     family 21 rung 2: full-text partial (sim 0.47) -> preview cosmetic (sim 0.91)
+     family 943 rung 6: full-text total (sim 0.23) -> preview partial (sim 0.36)
+     family 179 rung 4: full-text cosmetic (sim 0.85) -> preview partial (sim 0.69)
+     family 640 rung 3: full-text partial (sim 0.52) -> preview total (sim 0.30)
+     family 370 rung 4: full-text partial (sim 0.31) -> preview total (sim 0.25)
+     family 135 rung 1: full-text cosmetic (sim 0.78) -> preview partial (sim 0.49)
+
+==============================================================================
+VERDICT
+==============================================================================
+   Confirmed. The judges scored truncated text on 97% of items.
+   Our own deterministic classifier, fed the same truncated text, changes its
+   verdict on 23% of them, so a disagreement rate of that
+   order is expected from the truncation alone, before any judge error.

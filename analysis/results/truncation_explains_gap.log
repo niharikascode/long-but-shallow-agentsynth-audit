@@ -1,0 +1,41 @@
+validation_results.json top-level keys: ['verifiability_tier', 'ladder_escalation_genuineness', 'contamination_severity', '_meta']
+severity block keys: ['n', 'auto_label_distribution', 'agreement_vs_automated', 'inter_llm_kappa', 'model_labels', 'auto_labels']
+
+========================================================================
+A/B  agreement with the classifier, full text vs previews
+========================================================================
+judge                   vs full text   vs previews   difference
+human                          53.8%         53.8%        +0.0 pp
+openai/gpt-5-mini              53.8%         48.7%        -5.1 pp
+google/gemini-2.5-flash         56.4%         64.1%        +7.7 pp
+auto_labels                   100.0%         76.9%       -23.1 pp
+
+========================================================================
+C  the 9 items where the classifier's two views disagree
+========================================================================
+family/rung    full       preview    human        openai/gpt-5-mini google/gemini-2.5-flash auto_labels 
+423/2          cosmetic   partial    cosmetic     total        partial      cosmetic    
+1012/1         cosmetic   partial    partial      cosmetic     partial      cosmetic    
+304/6          partial    total      total        total        total        partial     
+21/2           partial    cosmetic   total        cosmetic     cosmetic     partial     
+943/6          total      partial    total        total        total        total       
+179/4          cosmetic   partial    cosmetic     cosmetic     cosmetic     cosmetic    
+640/3          partial    total      total        partial      partial      partial     
+370/4          partial    total      total        total        total        partial     
+135/1          cosmetic   partial    cosmetic     cosmetic     partial      cosmetic    
+
+   human                  sided with preview view 4/9, with full-text view 4/9
+   openai/gpt-5-mini      sided with preview view 3/9, with full-text view 5/9
+   google/gemini-2.5-flash sided with preview view 6/9, with full-text view 3/9
+   auto_labels            sided with preview view 0/9, with full-text view 9/9
+
+========================================================================
+D  what truncation can and cannot explain
+========================================================================
+   Classifier disagrees with itself across the two views on 23% of items,
+   so a judge who applied our exact rule to the visible text would still
+   score only about 77% agreement. That is the CEILING truncation imposes.
+   Reported human agreement is 53.8%, i.e. 23 pp below that ceiling.
+
+   Whether truncation EXPLAINS the observed gap is answered by A/B and C above,
+   not by the 23% figure on its own.

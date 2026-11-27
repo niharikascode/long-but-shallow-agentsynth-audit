@@ -1,0 +1,42 @@
+
+R1  between (all 3,577 rungs)      OR 1.857
+R1  between (448-family sample)    OR 1.854  p=7.2e-06
+R1  within-family (same sample)    OR 2.052
+PASS  R1 the report's 1.86 is the all-rungs between-family estimate   1.857
+PASS  R1 within-family exceeds the between-family estimate ON THE SAME SAMPLE   within 2.052 vs between-on-same-sample 1.854
+
+R2  conditional logit              OR 2.052
+R2  unconditional dummy logit      OR 2.810  (expected to be inflated by the
+    incidental-parameters problem; direction and significance are what matter)
+PASS  R2 dummy-variable logit agrees in sign and significance   OR 2.81, p=1.4e-08
+
+R3  LPM with family dummies        +13.80 pp (reported)
+R3  within-transformed OLS         +13.80 pp
+PASS  R3 the two algebraically equivalent LPM routes agree   difference 1.67e-15
+
+R4  later rung = first  rung1 41.1% vs later 64.1%, discordant 163/60, p=3.5e-12
+
+R4  later rung = last   rung1 41.1% vs later 69.0%, discordant 176/51, p=2.7e-17
+
+R4  later rung = rand   rung1 41.1% vs later 65.2%, discordant 168/60, p=5e-13
+R4  Wilcoxon (family later-share minus rung-1) p=6.5e-18
+PASS  R4 the direction does not depend on which later rung is picked
+PASS  R4 distribution-free Wilcoxon agrees
+
+R5  McNemar exact p 3.48e-12 (reported 3.48e-12), chi2 p 8.47e-12
+PASS  R5 statsmodels exact McNemar matches the reported p
+
+R6  observed gap +23.0 pp; permutation null mean -0.02 pp, p=0.0000 (2000 permutations)
+PASS  R6 permutation test rejects the null   p=0.0
+
+R7  family bootstrap OR median 2.058, 95% CI [1.512, 2.850] over 300 resamples
+    analytic CI [1.5228252619003406, 2.765027023306368]
+PASS  R7 bootstrap CI excludes 1 and brackets the point estimate   [1.51, 2.85] vs 2.05
+PASS  R8 the conditional model converged with a finite, sane SE   se=0.1522, informative families=343
+
+R9  contrast families: 448, TOTAL share 60.8%, 4.3 rewrites/family
+    other families:   558, TOTAL share 62.2%, 3.0 rewrites/family
+    (the contrast sample requires a rewritten rung 1, so it over-represents
+     failure-prone families; this is a scope limit on S3.6, stated in the report)
+
+FAILED: none
