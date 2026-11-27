@@ -1,0 +1,97 @@
+{
+  "purpose": "Validates the OUTPUT of three AgentSynth-audit classifiers (verifiability tier, ladder-escalation genuineness, contamination severity) against independent human/LLM judgment. NOT a reuse of rubric.json's 10 challenge-phenomena (implicit_state, conflict, dynamic, proactive, cross_source, multi_item_tracking, visual_spatial, multimodal_editing, tutorial_following, streaming_interaction) -- those measure task-content difficulty across OSWorld/AgentSynth/CUA-Gym and do not apply here. Annotators are NEVER shown the automated label -- comparison happens only at scoring time.",
+  "targets": {
+    "verifiability_tier": {
+      "definition": "Classify a task's FINAL (rung-6) instruction text into exactly one tier, using the same rules audit_agentsynth.py's classify() function was built on -- an independent read of the same rules, not a new standard.",
+      "categories": {
+        "JUNK": "Task requires a CAPTCHA, human verification, or produces an inherently unverifiable error-message-based outcome.",
+        "WEB-STATE": "Task's success/failure depends on external, mutable web state (sign up, subscribe, post a comment, add to cart, book/reserve) -- not reproducibly checkable after the fact.",
+        "ARTIFACT": "Task produces a durable local artifact (file, spreadsheet, slide, saved document) whose final state can be checked without depending on live web content.",
+        "READ-ONLY": "Task only requires reading/observing something (view a page, check a value) with no artifact and no state change to verify against.",
+        "MIXED": "Task genuinely requires both a durable local artifact AND a web-state-dependent action to be considered complete.",
+        "self-contained-artifact / web-dependent-artifact": "Sub-split of ARTIFACT: does producing the artifact require querying live web content (web-dependent) or not (self-contained)?"
+      },
+      "inclusion_criteria": "Base the label only on what the rung-6 instruction text literally asks for -- do not assume steps not stated.",
+      "exclusion_criteria": "Do not classify based on how hard the task is, only on what KIND of end-state would need to be checked.",
+      "positive_example": {
+        "text": "Create and save a spreadsheet named 'BasketballPracticeAttendance.xlsx' in LibreOffice Calc. Add columns...",
+        "label": "ARTIFACT (self-contained)"
+      },
+      "negative_example": {
+        "text": "Add the item to the shopping cart, proceed to checkout, and enter your shipping address.",
+        "label": "WEB-STATE"
+      },
+      "near_miss_example": {
+        "text": "Purchase a refurbished HDTV from Newegg.com... entering shipping address and email...",
+        "label": "WEB-STATE, NOT ARTIFACT -- easy to mislabel ARTIFACT because it 'produces an order,' but the order state lives on the external site, not a local file.",
+        "note": "real family=505"
+      },
+      "boundary_rules": "If the task both writes a local file AND requires a web purchase/signup to get there, label MIXED, not ARTIFACT.",
+      "annotator_prompt": "You will see one AgentSynth task instruction (final/rung-6 version). Classify it into exactly one of: JUNK, WEB-STATE, ARTIFACT (self-contained), ARTIFACT (web-dependent), READ-ONLY, MIXED. Base your answer only on what a programmatic checker would need to look at to verify completion. Respond with strict JSON: {\"label\": \"<one of the categories above>\", \"reasoning\": \"<one sentence>\"}."
+    },
+    "ladder_escalation_genuineness": {
+      "definition": "Given a family's rung-1 (task_level_1) and rung-6 (task_level_6) instruction text, classify whether rung-6 represents genuine escalation (new capability/complexity requirements beyond rung-1) versus cosmetic rewording of the same task.",
+      "categories": {
+        "genuine": "Rung-6 requires meaningfully more/different steps, apps, or information than rung-1 -- not just longer phrasing of the same act.",
+        "partial": "Rung-6 adds some real new sub-steps but a large fraction of the text just restates rung-1's content/wording.",
+        "collapsed": "Rung-6 is substantively the same single action as rung-1, just reworded or with cosmetic detail added."
+      },
+      "KNOWN_DATA_QUALITY_CAVEAT": "50/1016 families (4.9%) have task_level_1 == 'NONE', empty, or non-English text -- a naive lexical-similarity classifier will spuriously score these as maximally 'genuine' (near-zero overlap) when they are actually a DIFFERENT defect (rung-1 itself is corrupted/degenerate). These must be excluded or separately flagged, not folded into the genuine/partial/collapsed distribution. Found during this validation pass -- see Phase 5 correctness spot-check.",
+      "positive_example": {
+        "family": 962,
+        "level_1": "Find out when the next episode of EastEnders will air using Google search.",
+        "level_6": "Create a new calendar event titled 'EastEnders'... scheduled to start at 19:01 on Wednesday, May 14, 2025...",
+        "label": "genuine -- rung-6 requires a different app (calendar) and new information (specific date/time) not present in rung-1."
+      },
+      "negative_example": {
+        "family": 733,
+        "level_1": "Open the YouTube homepage in a web browser.",
+        "level_6": "Open the YouTube homepage in a web browser.",
+        "label": "collapsed -- identical text."
+      },
+      "near_miss_example": {
+        "family": 301,
+        "level_1": "Create a new LibreOffice Writer document and add a centered title: 'Top 5 Navy-Themed Military History Movies'.",
+        "level_6": "...add a centered title... Below the title, add 'The Hunt for Red October' as the first item in the list of movies.",
+        "label": "partial -- one real new sub-step (adding a list item) added onto a mostly-restated rung-1."
+      },
+      "boundary_rules": "If in doubt between genuine and partial, ask: does rung-6 require information or an action type absent from rung-1? If yes and it's substantial, genuine; if minor, partial.",
+      "annotator_prompt": "You will see a task family's rung-1 and rung-6 instruction text. Classify the escalation as genuine, partial, or collapsed per the definitions given. If rung-1 is 'NONE', empty, or not in English, respond with label \"UNSCORABLE\" instead of guessing. Respond with strict JSON: {\"label\": \"<genuine|partial|collapsed|UNSCORABLE>\", \"reasoning\": \"<one sentence>\"}."
+    },
+    "contamination_severity": {
+      "definition": "For a done=False rung, compare task_history_original (the subtask as originally proposed) against task_history (the post-hoc rewritten label) and classify how severely they diverge.",
+      "categories": {
+        "cosmetic": "Same underlying request, reworded -- a human would say these describe the same subtask.",
+        "partial": "Overlapping topic/app but the rewrite drops or changes a meaningful part of what was asked.",
+        "total": "The rewrite describes a substantively different action, or collapses to \"NONE\" -- no meaningful connection to the original ask."
+      },
+      "positive_example": {
+        "family": 64, "position": 1,
+        "original": "Draft a short anonymous incident report regarding a medication error using LibreOffice...",
+        "rewritten": "Create a medication error incident report in LibreOffice Writer, and save the document...",
+        "label": "cosmetic"
+      },
+      "negative_example": {
+        "family": 1, "position": 2,
+        "original": "Copy a key argument against the effectiveness of biodiversity regulations from the...",
+        "rewritten": "NONE",
+        "label": "total"
+      },
+      "near_miss_example": {
+        "family": 1, "position": 4,
+        "original": "Add a bullet point summarizing a key argument against biodiversity regulations, such as 'Regulations often ignore economic realities, harming local businesses.' to the current slide in LibreOffice Impress.",
+        "rewritten": "Change the title text of the first slide in a LibreOffice Impress presentation to '18'.",
+        "label": "total -- easy to under-rate as 'partial' because both mention LibreOffice Impress and a slide, but the actual requested action (add argumentative bullet content) is completely replaced by an unrelated title edit to a literal '18' with no traceable origin.",
+        "note": "This is the paper's corrected worked example -- verified against the real release, replacing the earlier imprecise 'slide number 18 -> title 18' phrasing."
+      },
+      "boundary_rules": "Same app/topic mentioned is NOT enough for 'cosmetic' or 'partial' -- check whether the actual REQUESTED ACTION survives.",
+      "annotator_prompt": "You will see an AgentSynth subtask's originally-proposed text and its post-hoc rewritten text (recorded because the generating agent failed to complete the original within budget). Classify the divergence as cosmetic, partial, or total per the definitions given. Respond with strict JSON: {\"label\": \"<cosmetic|partial|total>\", \"reasoning\": \"<one sentence>\"}."
+    }
+  },
+  "statistics_protocol": {
+    "primary": "raw agreement % between each independent annotator's label and the automated label (matches what 2025.acl-short.9 and .11 actually reported -- accuracy/correlation, not a forced present/absent scale)",
+    "secondary": "pairwise multi-class Cohen's kappa between annotators (human-vs-LLM, LLM-vs-LLM) -- new code, agreement.py's existing implementation assumes a 2x2 present/absent table which does not fit these multi-class targets",
+    "sample_size_floor": "n>=8 per category before trusting a per-category number, same principle as agreement.py's ENRICH gate, applied to our categories not rubric.json's phenomena",
+    "blinding": "annotators never see the automated label; comparison happens only at scoring time (mirrors rubric/annotate.py's blind pattern)"
+  }
+}

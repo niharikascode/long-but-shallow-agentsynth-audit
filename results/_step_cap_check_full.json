@@ -1,0 +1,27 @@
+{
+  "total_rungs": 6096,
+  "n_done_true": 2519,
+  "n_done_false": 3577,
+  "fail_cmd_counts": {
+    "10": 3577
+  },
+  "done_cmd_counts": {
+    "0": 182,
+    "1": 218,
+    "2": 311,
+    "3": 306,
+    "4": 427,
+    "5": 275,
+    "6": 260,
+    "7": 228,
+    "8": 151,
+    "9": 161
+  },
+  "inferred_max_cap": 10,
+  "step_cap_hit_rate": 1.0,
+  "max_done_true_commands": 9,
+  "done_true_10_count": 0,
+  "done_true_10_rate": 0.0,
+  "done_true_10_entries": [],
+  "bad_files": []
+}
